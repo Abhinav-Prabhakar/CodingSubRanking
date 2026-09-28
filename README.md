@@ -394,7 +394,7 @@ When paid annually, subscriptions with discounts become significantly more cost-
 
 3. **Coverage Flip vs CursorBench**:
    - DeepSWE covers **22 model families with subscription plans** (vs 11 under CursorBench 4.0): DeepSeek V4, Kimi K3 / K2.7 Code, GLM-5.2 / 5.3, Qwen3.8 Max, Claude Opus 4.8 / Opus 5 / Fable 5, GPT-5.5 / 5.6 / 6 Astra, Gemini 3.1–3.8 Flash, Grok 4.5 / 4.6 and Muse Spark 1.2 all enter the ranking.
-   - New-model rows without a DeepSWE evaluation — **Claude Opus 5.5 / Fable 5.1, GPT-6 Sol, Grok 4.7, MiMo v2.5/v2.6, Step-5 Preview, DeepSeek V4.1 Flash, SWE-2** — are flagged `[Pending DeepSWE]`; their plan rows carry quota/pricing data but no task-adjusted rank until evaluated.
+   - New-model rows without a DeepSWE evaluation — **Claude Opus 5.5 / Fable 5.1, GPT-6 Sol / GPT-6 Luna, Grok 4.7, MiMo v2.5/v2.6, Step-5 Preview, DeepSeek V4.1 Flash, SWE-2** — are flagged `[Pending DeepSWE]`; their plan rows carry quota/pricing data but no task-adjusted rank until evaluated.
 
 ---
 
@@ -573,6 +573,7 @@ The following models from the `real-api-pricing` dataset have **no DeepSWE v1.1 
 | `deepseek-v4.1-flash`        | Command Code GOAT, DeepSeek V4.1 Flash API 忙时, DeepSeek V4.1 Flash API 闲... | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
 | `glm-5.1`                    | Ollama Max, Ollama Pro, OpenCode Go                                         | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
 | `glm-5.2-fast`               | Command Code GOAT                                                           | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
+| `gpt-6-luna`                 | ChatGPT Plus                                                                | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
 | `gpt-6-sol`                  | ChatGPT Plus                                                                | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
 | `grok-4.7`                   | Command Code GOAT, Grok 4.7 API (<200k), OpenCode Go, SuperGrok, SuperGr... | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
 | `hy3`                        | Command Code GOAT, OpenCode Go                                              | ⚠️ [Pending DeepSWE] | Awaiting evaluation in DeepSWE or community saturation run |
@@ -628,7 +629,7 @@ CodingSubRanks/
 ├── BUILD.md                       # Instructions to reproduce the calculations
 ├── LICENSE                        # MIT License
 ├── data/
-│   ├── adopted.csv                # Upstream subscription data (284 plan × model points: 265 subscription + 19 metered API)
+│   ├── adopted.csv                # Upstream subscription data (285 plan × model points: 266 subscription + 19 metered API)
 │   ├── deepswe.json               # Raw DeepSWE v1.1 leaderboard artifact (70 configs)
 │   ├── deepswe-configs.json       # Normalized per-config records (tokens, score, cost, steps)
 │   ├── model-token-consumption.json # Canonical mapping with reasoning tiers & null placeholders

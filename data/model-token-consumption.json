@@ -394,6 +394,17 @@
     },
     "note": "DeepSWE v1.1 data available across 5 tier(s); baseline = Medium"
   },
+  "gpt-6-luna": {
+    "model_id": "gpt-6-luna",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "gpt-6-sol": {
     "model_id": "gpt-6-sol",
     "deepswe_status": "pending",

@@ -1,6 +1,6 @@
 # Building and Reproducing the Rankings
 
-This repository contains the complete reproducible pipeline to compute task-adjusted coding subscription rankings from raw quota data and DeepSWE benchmarks.
+This repository contains the complete reproducible pipeline to compute task-adjusted coding subscription rankings from raw quota data and DeepSWE benchmarks. For the recurring refresh workflow (upstream sync, benchmark cache refresh, what needs manual research), see [UPDATING.md](UPDATING.md).
 
 ## Prerequisites
 
@@ -35,7 +35,7 @@ python3 scripts/build_web_data.py
 
 ## Generated Assets
 
-- `data/adopted.csv`: 284 plan × model points (265 subscription + 19 metered API); 19-column schema incl. `unmetered`/`promo_until`/`plan_gen`/`workload`/`plan_name_en`.
+- `data/adopted.csv`: 285 plan × model points (266 subscription + 19 metered API); 19-column schema incl. `unmetered`/`promo_until`/`plan_gen`/`workload`/`plan_name_en`.
 - `data/deepswe.json`: Verbatim DeepSWE v1.1 leaderboard artifact (70 configurations, 28 models).
 - `data/deepswe-configs.json`: Normalized per-config records — median output tokens/task, Pass@1, mean cost, mean steps — with repo-convention model ids and effort labels.
 - `data/model-token-consumption.json`: Canonical model mapping with reasoning tiers and unbenchmarked placeholders (baseline = Medium tier, or nearest available).

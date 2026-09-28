@@ -206,6 +206,10 @@ def compute_task_rankings():
             benchmarked_points.append(entry)
         else:
             ann_fee_usd, eff_monthly_usd, ann_disc_pct = get_annual_pricing(plan_id, p_usd) if p_usd > 0 else (0, 0, 0)
+            # Metered API rows of DeepSWE-evaluated models are unrankable only because they
+            # carry no monthly quota — the model itself is NOT pending evaluation.
+            benchmark_note = ("[Metered API — no monthly quota]" if status == "available"
+                              else "[Pending DeepSWE]")
             entry = {
                 "plan_id": plan_id,
                 "plan_name": r["plan_name"],
@@ -218,7 +222,9 @@ def compute_task_rankings():
                 "annual_discount_pct": ann_disc_pct if p_usd > 0 else None,
                 "served_model": model,
                 "benchmark_status": "pending",
-                "benchmark_note": "[Pending DeepSWE]",
+                "benchmarked_model_name": m_info.get("benchmarked_name"),
+                "benchmark_score_pct": m_info.get("default_score_pct"),
+                "benchmark_note": benchmark_note,
                 "output_tokens_per_task": None,
                 "monthly_tokens": int(m_tokens) if m_tokens else None,
                 "monthly_tasks": None,

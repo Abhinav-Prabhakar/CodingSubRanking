@@ -127,7 +127,7 @@ When paid annually, subscriptions with discounts become significantly more cost-
 
 3. **Coverage Flip vs CursorBench**:
    - DeepSWE covers **22 model families with subscription plans** (vs 11 under CursorBench 4.0): DeepSeek V4, Kimi K3 / K2.7 Code, GLM-5.2 / 5.3, Qwen3.8 Max, Claude Opus 4.8 / Opus 5 / Fable 5, GPT-5.5 / 5.6 / 6 Astra, Gemini 3.1–3.8 Flash, Grok 4.5 / 4.6 and Muse Spark 1.2 all enter the ranking.
-   - New-model rows without a DeepSWE evaluation — **Claude Opus 5.5 / Fable 5.1, GPT-6 Sol, Grok 4.7, MiMo v2.5/v2.6, Step-5 Preview, DeepSeek V4.1 Flash, SWE-2** — are flagged `[Pending DeepSWE]`; their plan rows carry quota/pricing data but no task-adjusted rank until evaluated.
+   - New-model rows without a DeepSWE evaluation — **Claude Opus 5.5 / Fable 5.1, GPT-6 Sol / GPT-6 Luna, Grok 4.7, MiMo v2.5/v2.6, Step-5 Preview, DeepSeek V4.1 Flash, SWE-2** — are flagged `[Pending DeepSWE]`; their plan rows carry quota/pricing data but no task-adjusted rank until evaluated.
 
 ---
 

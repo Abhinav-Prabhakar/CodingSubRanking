@@ -8,8 +8,8 @@ This project builds directly on data, research, and insights from foundational c
 - **License**: MIT License
 - **Contribution**:
   - Pioneered the concept of *Real Unit Price* (`subscription fee ÷ usable tokens`).
-  - Comprehensive empirical data on monthly token quotas, saturation tests, subscription tiers, and standard token workload normalization (`97.5% cache read, 2.15% fresh input, 0.35% output`).
-  - Curated baseline mappings for 196 subscription and API points across major providers (OpenAI, Anthropic, Cursor, xAI, Google, StepFun, Zhipu, Kimi, Alibaba, DeepSeek, etc.).
+  - Comprehensive empirical data on monthly token quotas, saturation tests, subscription tiers, and standard token workload normalization (`97% cache read, 2.5% fresh input, 0.5% output`).
+  - Curated baseline mappings for 267 subscription and API points across major providers (OpenAI, Anthropic, Cursor, xAI, Google, StepFun, Zhipu, Kimi, Alibaba, DeepSeek, Xiaomi MiMo, MiniMax, Ollama, Command Code, OpenCode, etc.).
 
 ## 2. DeepSWE by Datacurve (`deepswe.datacurve.ai`)
 - **Website**: [https://deepswe.datacurve.ai](https://deepswe.datacurve.ai)
