@@ -1,0 +1,440 @@
+{
+  "collectedAt": "2026-12-23",
+  "collectionMethod": "Manual capture around 10:36 Beijing time / 02:36Z on 2026-12-23 (response date Wed, 23 Dec 2026 02:36:45 GMT) of the official OpenCode Go documentation (https://opencode.ai/docs/console/go), the documentation markdown export (https://opencode.ai/docs/console/go.md), the Go landing page (https://opencode.ai/console/go), the OpenCode console changelog RSS feed (https://opencode.ai/console/changelog/rss.xml) and the model catalog endpoint (https://opencode.ai/inference/go/v1/models). https://opencode.ai/docs/go redirects to /docs/console/go/ and https://opencode.ai/go redirects to /console/go. https://opencode.ai/v1/docs/v2/docs/console/go still returns 404. All surfaces were compared against the 2026-12-22 captures of the same URLs. Every price, limit, estimate and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://opencode.ai/console/go",
+    "https://opencode.ai/docs/console/go",
+    "https://opencode.ai/docs/console/go.md",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/console/changelog/rss.xml"
+  ],
+  "scope": "OpenCode Go official catalog only. On 2026-12-23 the models API catalog grows from 40 to 41 entries with one new paid chat model and no removals: id 'kimi-k3.2-flash' (name 'Kimi K3.2 Flash', canonical_id moonshotai/kimi-k3.2-flash, family kimi-flash, open_weights false, release_date / last_updated 2026-12-22, limit context 1048576 / output 1048576, cost input $0.30 / output $1.20 / cache read $0.006 / cache write $0.30 per 1M tokens, go.monthly_usage go 15 / go-plus 60 / go-teams 20, go.training false, go.zdr true, go.limited_regions false, go.featured true). The same model appears on the /console/go landing page (banner 'New Kimi K3.2 Flash is now available in Go', row 'Kimi K3.2 Flash New', 5-hour estimates 2,650 / 10,600, monthly limits $15 / $60) and in the official documentation data-retention table ('Kimi K3.2 Flash | 0 days'). Three existing API Fast variants appear on the /console/go landing page for the first time — glm-5.3-fast, kimi-k3.1-pro-fast and deepseek-v4.1-flash-fast — with unchanged cost and unchanged go.monthly_usage go 20 / go-plus 80 / go-teams 25. grok-4.7 changes go.limited_regions false → true with unchanged price and unchanged limits. The Muse Spark 1.2 Contributor and Muse Spark 1.3 Contributor rows are removed from the landing page; both have already been absent from the models API since 2026-12-17. The models API catalog count moves 40 → 41 and the landing page model counter moves 31 → 33. Research-only — not adopted.",
+  "previousCapture": {
+    "capturedAt": "2026-12-22",
+    "file": "opencode-go-step5-limit-round2-2026-12-22.json",
+    "note": "The most recent OpenCode Go research file in data/research/ is opencode-go-step5-limit-round2-2026-12-22.json. The comparison baseline used for today's capture is the 2026-12-22 official capture of the same URLs: on that capture the models API had 40 entries with no kimi-k3.2-flash, the landing page had 31 data-model rows with the counters 'Go · Go Plus · 31 models' and 'View all 31 models' and with no glm-5.3-fast, no kimi-k3.1-pro-fast and no deepseek-v4.1-flash-fast row, grok-4.7 was published with go.limited_regions false, and the Muse Spark 1.2 Contributor and Muse Spark 1.3 Contributor rows were still on the landing page.",
+    "baselineValues": {
+      "kimiK32FlashInModelsApi": false,
+      "modelsApiCatalogCount": 40,
+      "landingPageModelRowCount": 31,
+      "landingPageCounters": [
+        "Go · Go Plus · 31 models",
+        "View all 31 models"
+      ],
+      "fastVariantsOnLandingPage": false,
+      "grok47LimitedRegions": false,
+      "museSparkContributorsOnLandingPage": true
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; adopted.csv has no opencode_go × kimi-k3.2-flash row and no opencode_go rows for glm-5.3-fast, kimi-k3.1-pro-fast or deepseek-v4.1-flash-fast — adding one would require maintainer review. The adopted opencode_go × grok-4.7 row (0.265 亿, 26,500,000 tokens) is unaffected because the price and the limits are unchanged. The adopted opencode_go × muse-spark-1.2-contributor and opencode_go × muse-spark-1.3-contributor rows (110.294 亿 each) are left to upstream for any delisting decision. This file changes no adopted row.",
+  "observed": {
+    "newModelKimiK32Flash": {
+      "change": "The official models API publishes one new paid chat model on 2026-12-23: 'kimi-k3.2-flash'. The same model appears on the /console/go landing page and in the official documentation data-retention table.",
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "canonicalId": "moonshotai/kimi-k3.2-flash",
+      "ownedBy": "opencode",
+      "type": "chat",
+      "family": "kimi-flash",
+      "openWeights": false,
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "releaseDate": "2026-12-22",
+      "lastUpdated": "2026-12-22",
+      "created": 1797993406,
+      "createdNote": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field.",
+      "modalities": {
+        "input": [
+          "text",
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/bmp",
+          "image/heic",
+          "image/heif",
+          "video/mp4",
+          "video/mpeg",
+          "video/mov",
+          "video/avi",
+          "video/x-flv",
+          "video/mpg",
+          "video/webm",
+          "video/wmv",
+          "video/3gpp"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "default": {
+            "type": "effort",
+            "value": "high"
+          },
+          "effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        },
+        "structured_output": true,
+        "temperature": false,
+        "top_p": false,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "recommendedApi": "chat-completions",
+      "fourPartPrice": {
+        "unit": "USD / MTok",
+        "inputPerMTokUsd": 0.3,
+        "outputPerMTokUsd": 1.2,
+        "cachedReadPerMTokUsd": 0.006,
+        "cachedWritePerMTokUsd": 0.3,
+        "note": "Transcribed from the models API cost block; no multipliers entry is published."
+      },
+      "monthlyUsage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "goFlags": {
+        "training": false,
+        "zdr": true,
+        "limitedRegions": false,
+        "featured": true
+      },
+      "landingPage": {
+        "banner": "New Kimi K3.2 Flash is now available in Go",
+        "rowLabel": "Kimi K3.2 Flash New",
+        "rowAsPublished": "Kimi K3.2 Flash New | 2,650 10,600 | Go: 2,650; Go Plus: 10,600 | $15 $60 | Go: $15; Go Plus: $60",
+        "landingEstimatedRequests5h": {
+          "go": 2650,
+          "goPlus": 10600
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        },
+        "rowPosition": "Between the GLM-5.3 row and the Hy4 row.",
+        "note": "The landing page publishes the Go and Go Plus columns only; the Go Teams figure is published on the models API."
+      },
+      "documentation": {
+        "retentionRow": "Kimi K3.2 Flash | 0 days",
+        "retentionRowMarkdown": "| Kimi K3.2 Flash            | 0 days         |",
+        "retentionRowHtml": "<tr><td>Kimi K3.2 Flash</td><td>0 days</td></tr>",
+        "files": [
+          "https://opencode.ai/docs/console/go.md",
+          "https://opencode.ai/docs/go.md"
+        ],
+        "rowPosition": "Between the GLM-5.3 row and the Kimi K3.1 Pro row in the data-retention table.",
+        "note": "The retention row is the only documentation change; the model has no documentation note or setup section, and the documentation markdown export contains no occurrence of 'Fast'."
+      },
+      "listedOn": {
+        "modelsApi": true,
+        "landingPage": true,
+        "documentation": true
+      },
+      "listedOnNote": "The documentation listing is the data-retention table row only.",
+      "sources": [
+        "https://opencode.ai/inference/go/v1/models — full entry for kimi-k3.2-flash",
+        "https://opencode.ai/console/go — banner and Kimi K3.2 Flash row",
+        "https://opencode.ai/docs/console/go.md — Kimi K3.2 Flash retention row"
+      ]
+    },
+    "fastVariantsSurfacedOnLandingPage": [
+      {
+        "id": "glm-5.3-fast",
+        "name": "GLM-5.3 Fast",
+        "canonicalId": "zhipuai/glm-5.3",
+        "firstPresentInModelsApi": "2026-12-21",
+        "firstPresentNote": "Added to the official models API on 2026-12-21 and recorded research-only in opencode-go-glm53-kimi-fast-round1-2026-12-21.json (research PR #335). On that date it was published in the models API only, with no row on the /console/go landing page.",
+        "modelsApiCost": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 2.8,
+          "outputPerMTokUsd": 8.8,
+          "cachedReadPerMTokUsd": 0.52,
+          "note": "Transcribed from the 2026-12-23 models API cost block; no cache write price and no multipliers entry are published."
+        },
+        "modelsApiMonthlyUsage": {
+          "go": 20,
+          "go-plus": 80,
+          "go-teams": 25
+        },
+        "unchangedVs20261222": true,
+        "unchangedNote": "Cost and go.monthly_usage are unchanged against the 2026-12-22 models API capture; only the landing-page listing is new.",
+        "landingRowLabel": "GLM-5.3 Fast New",
+        "landingRowAsPublished": "GLM-5.3 Fast New | 105 418 | Go: 105; Go Plus: 418 | $20 $80 | Go: $20; Go Plus: $80",
+        "landingEstimatedRequests5h": {
+          "go": 105,
+          "goPlus": 418
+        },
+        "landingMonthlyLimit": {
+          "go": 20,
+          "goPlus": 80
+        },
+        "landingRowPosition": "Immediately after the Kimi K3 row, before the Kimi K3.1 Pro Fast row.",
+        "listedInDocumentation": false,
+        "documentationNote": "The documentation markdown export contains no occurrence of 'Fast' and no retention row for this model.",
+        "sources": [
+          "https://opencode.ai/inference/go/v1/models — entry for glm-5.3-fast",
+          "https://opencode.ai/console/go — GLM-5.3 Fast row"
+        ]
+      },
+      {
+        "id": "kimi-k3.1-pro-fast",
+        "name": "Kimi K3.1 Pro Fast",
+        "canonicalId": "moonshotai/kimi-k3.1-pro",
+        "firstPresentInModelsApi": "2026-12-21",
+        "firstPresentNote": "Added to the official models API on 2026-12-21 and recorded research-only in opencode-go-glm53-kimi-fast-round1-2026-12-21.json (research PR #335). On that date it was published in the models API only, with no row on the /console/go landing page.",
+        "modelsApiCost": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 4,
+          "outputPerMTokUsd": 20,
+          "cachedReadPerMTokUsd": 0.4,
+          "cachedWritePerMTokUsd": 4,
+          "note": "Transcribed from the 2026-12-23 models API cost block; no multipliers entry is published."
+        },
+        "modelsApiMonthlyUsage": {
+          "go": 20,
+          "go-plus": 80,
+          "go-teams": 25
+        },
+        "unchangedVs20261222": true,
+        "unchangedNote": "Cost and go.monthly_usage are unchanged against the 2026-12-22 models API capture; only the landing-page listing is new.",
+        "landingRowLabel": "Kimi K3.1 Pro Fast New",
+        "landingRowAsPublished": "Kimi K3.1 Pro Fast New | 117 468 | Go: 117; Go Plus: 468 | $20 $80 | Go: $20; Go Plus: $80",
+        "landingEstimatedRequests5h": {
+          "go": 117,
+          "goPlus": 468
+        },
+        "landingMonthlyLimit": {
+          "go": 20,
+          "goPlus": 80
+        },
+        "landingRowPosition": "Immediately after the GLM-5.3 Fast row, before the Gemini 4 Argon row.",
+        "listedInDocumentation": false,
+        "documentationNote": "The documentation markdown export contains no occurrence of 'Fast' and no retention row for this model.",
+        "sources": [
+          "https://opencode.ai/inference/go/v1/models — entry for kimi-k3.1-pro-fast",
+          "https://opencode.ai/console/go — Kimi K3.1 Pro Fast row"
+        ]
+      },
+      {
+        "id": "deepseek-v4.1-flash-fast",
+        "name": "DeepSeek V4.1 Flash 1214 Fast",
+        "canonicalId": "deepseek/deepseek-v4.1-flash-1214",
+        "firstPresentInModelsApi": "2026-12-16",
+        "firstPresentNote": "Present in the official models API since 2026-12-16 and recorded research-only in opencode-go-dsv41-flash-fast-round2-2026-12-16.json. It was published in the models API only, with no row on the /console/go landing page until 2026-12-23.",
+        "modelsApiCost": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 0.3,
+          "outputPerMTokUsd": 1.2,
+          "cachedReadPerMTokUsd": 0.006,
+          "multipliers": [
+            {
+              "when": "utc_days in mon, tue, wed, thu, fri and any of (utc_hours gte 01:00 lt 04:00) or (utc_hours gte 06:00 lt 10:00)",
+              "factor": 2
+            }
+          ],
+          "note": "Transcribed from the 2026-12-23 models API cost block, including the published weekday peak-hour multiplier entry; no cache write price is published."
+        },
+        "modelsApiMonthlyUsage": {
+          "go": 20,
+          "go-plus": 80,
+          "go-teams": 25
+        },
+        "unchangedVs20261222": true,
+        "unchangedNote": "Cost, the published multiplier entry and go.monthly_usage are unchanged against the 2026-12-22 models API capture; only the landing-page listing is new.",
+        "landingRowLabel": "DeepSeek V4.1 Flash 1214 Fast New",
+        "landingRowAsPublished": "DeepSeek V4.1 Flash 1214 Fast New | 4,300 17,200 | Go: 4,300; Go Plus: 17,200 | $20 $80 | Go: $20; Go Plus: $80",
+        "landingEstimatedRequests5h": {
+          "go": 4300,
+          "goPlus": 17200
+        },
+        "landingMonthlyLimit": {
+          "go": 20,
+          "goPlus": 80
+        },
+        "landingRowPosition": "Immediately after the GPT-6 Luna row, before the Qwen3.7 Plus row.",
+        "listedInDocumentation": false,
+        "documentationNote": "The documentation markdown export contains no occurrence of 'Fast' and no retention row for this model; the retention table lists only the base 'DeepSeek V4.1 Flash 1214'.",
+        "sources": [
+          "https://opencode.ai/inference/go/v1/models — entry for deepseek-v4.1-flash-fast",
+          "https://opencode.ai/console/go — DeepSeek V4.1 Flash 1214 Fast row"
+        ]
+      }
+    ],
+    "grok47LimitedRegions": {
+      "change": "The official models API publishes grok-4.7 with go.limited_regions true on 2026-12-23, against go.limited_regions false in the 2026-12-22 capture. Price, monthly usage and every other go flag are unchanged.",
+      "modelId": "grok-4.7",
+      "displayName": "Grok 4.7",
+      "canonicalId": "xai/grok-4.7",
+      "family": "grok",
+      "previous": {
+        "capturedAt": "2026-12-22",
+        "goLimitedRegions": false,
+        "goFlags": {
+          "training": false,
+          "zdr": false,
+          "limitedRegions": false,
+          "featured": false
+        },
+        "modelsApiMonthlyUsage": {
+          "go": 15,
+          "go-plus": 60,
+          "go-teams": 20
+        },
+        "modelsApiCost": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 2,
+          "outputPerMTokUsd": 6,
+          "cachedReadPerMTokUsd": 0.5
+        },
+        "landingRowLabel": "Grok 4.7",
+        "landingRowAsPublished": "Grok 4.7 | 169 676 | Go: 169; Go Plus: 676 | $15 $60 | Go: $15; Go Plus: $60",
+        "landingEstimatedRequests5h": {
+          "go": 169,
+          "goPlus": 676
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        }
+      },
+      "current": {
+        "capturedAt": "2026-12-23",
+        "goLimitedRegions": true,
+        "goFlags": {
+          "training": false,
+          "zdr": false,
+          "limitedRegions": true,
+          "featured": false
+        },
+        "modelsApiMonthlyUsage": {
+          "go": 15,
+          "go-plus": 60,
+          "go-teams": 20
+        },
+        "modelsApiCost": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 2,
+          "outputPerMTokUsd": 6,
+          "cachedReadPerMTokUsd": 0.5
+        },
+        "landingRowLabel": "Grok 4.7 Limited regions",
+        "landingRowAsPublished": "Grok 4.7 Limited regions | 169 676 | Go: 169; Go Plus: 676 | $15 $60 | Go: $15; Go Plus: $60",
+        "landingEstimatedRequests5h": {
+          "go": 169,
+          "goPlus": 676
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        }
+      },
+      "costNote": "List price is unchanged at input $2 / output $6 / cache read $0.5 per 1M tokens, with the published overrides above 200,000 context tokens at input $4 / output $12 / cache read $1. The landing row is published between the Qwen3.8 Max row and the GLM-5.4 row on both days.",
+      "teamsNote": "The Teams $20 figure is published on the models API and is not shown on the landing page, which only lists Go and Go Plus.",
+      "sources": [
+        "https://opencode.ai/inference/go/v1/models — entry for grok-4.7",
+        "https://opencode.ai/console/go — Grok 4.7 row"
+      ]
+    },
+    "museSparkContributorsRemovedFromLandingPage": {
+      "change": "The two Muse Spark Contributor rows published on the 2026-12-22 landing page are absent from the 2026-12-23 landing page.",
+      "rowsAsPublishedOn20261222": [
+        {
+          "id": "muse-spark-1.2-contributor",
+          "landingRowLabel": "Muse Spark 1.2 Contributor Limited regions",
+          "landingRowAsPublished": "Muse Spark 1.2 Contributor Limited regions | 45,300 90,600 | Go: 45,300; Go Plus: 90,600 | $60 $120 | Go: $60; Go Plus: $120",
+          "landingEstimatedRequests5h": {
+            "go": 45300,
+            "goPlus": 90600
+          },
+          "landingMonthlyLimit": {
+            "go": 60,
+            "goPlus": 120
+          },
+          "landingRowPosition": "Immediately after the DeepSeek V4.1 Flash 1214 row, before the Muse Spark 1.3 Contributor row.",
+          "presentOn20261223LandingPage": false
+        },
+        {
+          "id": "muse-spark-1.3-contributor",
+          "landingRowLabel": "Muse Spark 1.3 Contributor Limited regions",
+          "landingRowAsPublished": "Muse Spark 1.3 Contributor Limited regions | 45,300 90,600 | Go: 45,300; Go Plus: 90,600 | $60 $120 | Go: $60; Go Plus: $120",
+          "landingEstimatedRequests5h": {
+            "go": 45300,
+            "goPlus": 90600
+          },
+          "landingMonthlyLimit": {
+            "go": 60,
+            "goPlus": 120
+          },
+          "landingRowPosition": "Immediately after the Muse Spark 1.2 Contributor row, before the Hy4 flash row.",
+          "presentOn20261223LandingPage": false
+        }
+      ],
+      "modelsApiNote": "Both models were already absent from the official models API on 2026-12-23, and they had already been removed from the models API on 2026-12-17 — the 2026-12-16 models API capture still carried muse-spark-1.2-contributor and muse-spark-1.3-contributor. No price or limit is published for either model in the 2026-12-23 capture.",
+      "adoptedNote": "The adopted opencode_go × muse-spark-1.2-contributor and opencode_go × muse-spark-1.3-contributor rows (110.294 亿 each) are left to upstream for any delisting decision; this file changes no adopted row.",
+      "sources": [
+        "https://opencode.ai/console/go — Muse Spark rows present on 2026-12-22 and absent on 2026-12-23",
+        "https://opencode.ai/inference/go/v1/models — no muse-spark entry on 2026-12-23"
+      ]
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Landing page model count and build hash",
+      "observation": "The Go landing page counters move from 'Go · Go Plus · 31 models' to 'Go · Go Plus · 33 models' and from 'View all 31 models' to 'View all 33 models'. The landing page carries 33 data-model rows on 2026-12-23 against 31 on 2026-12-22: four rows are added (kimi-k3.2-flash, glm-5.3-fast, kimi-k3.1-pro-fast and deepseek-v4.1-flash-fast) and two rows are removed (muse-spark-1.2-contributor and muse-spark-1.3-contributor). The front-end build hash moves data-build db1b7055696f → 8a2005cf1aa2.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Landing page 'New' badges cleared",
+      "observation": "The 'New' badge is cleared on GLM-5.4, Step 5, MiniMax M4, Beam Contributor and SubQ Savant 1.4 Free: the row labels change from 'GLM-5.4 New' to 'GLM-5.4', from 'Step 5 New' to 'Step 5', from 'MiniMax M4 New' to 'MiniMax M4', from 'Beam Contributor New Limited regions Limited time' to 'Beam Contributor Limited regions Limited time' and from 'SubQ Savant 1.4 Free New Limited regions Limited time' to 'SubQ Savant 1.4 Free Limited regions Limited time'. The four rows added on 2026-12-23 all carry a 'New' badge.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Models API catalog count and field changes",
+      "observation": "The models API catalog moves from 40 to 41 entries, with kimi-k3.2-flash as the only addition and no removals. The catalog-wide created timestamp moves 1797906989 → 1797993406; after stripping that catalog-wide field, the only field change on any same-id model is grok-4.7 go.limited_regions false → true.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Changelog RSS added item",
+      "observation": "The OpenCode console changelog RSS adds one item: title 'Personal spend alerts', link https://opencode.ai/console/changelog/personal-spend-alerts, pubDate Tue, 22 Dec 2026 00:00:00 GMT, description 'Opt in to email and Slack DM alerts for budget limits, daily spend thresholds, and unusual spikes from My usage or the Management API.' The feed lastBuildDate moves from Sat, 14 Nov 2026 00:00:00 GMT to Tue, 22 Dec 2026 00:00:00 GMT. The item is not a pricing or allowance change.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Documentation otherwise unchanged",
+      "observation": "The documentation is otherwise unchanged from the 2026-12-22 capture: the only difference in the documentation markdown export (docs/console/go.md) is the added retention row '| Kimi K3.2 Flash            | 0 days         |', and the only difference in the /docs/console/go/ HTML page served for docs/go.md is the matching '<tr><td>Kimi K3.2 Flash</td><td>0 days</td></tr>' table row. The documentation markdown export still contains no occurrence of 'Fast'.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "docs/v2/docs/console/go still 404",
+      "observation": "https://opencode.ai/docs/v2/docs/console/go still returns 404 — HTTP/2 302 to /v1/docs/v2/docs/console/go followed by HTTP/2 404 'Not found'. https://opencode.ai/docs/go redirects with HTTP/2 301 to /docs/console/go/.",
+      "note": "Recorded only; no adopted value changed."
+    }
+  ],
+  "notAdopted": {
+    "reason": "Research-only; no adopted.csv change. Kimi K3.2 Flash is a new paid OpenCode Go chat model published consistently by the official models API, the Go landing page and the official documentation retention table, and the three Fast variants are already published in the models API and now surface on the landing page; whether and how to adopt Kimi K3.2 Flash and the Fast variants is left to maintainer review. The adopted opencode_go × grok-4.7 row is unaffected because its price and limits are unchanged, and the Muse Spark Contributor delisting is left to upstream.",
+    "scriptsChangeRequired": false,
+    "adoptedValueWouldChange": false
+  },
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no derived allowance and no adopted value; all numbers are transcribed as published in the official OpenCode Go models API, the Go landing page and the official documentation.",
+  "relatedFiles": [
+    "opencode-go-glm53-kimi-fast-round1-2026-12-21.json",
+    "opencode-go-step5-limit-round2-2026-12-22.json",
+    "opencode-go-dsv41-flash-fast-round2-2026-12-16.json"
+  ],
+  "confidence": "medium",
+  "confidenceNote": "The new model is published consistently by the official models API, the official Go landing page and the official documentation retention table. Medium because Kimi K3.2 Flash is a new paid model whose adoption treatment is left to maintainer review, and because whether the Fast landing-page listings change any allowance interpretation is left to maintainer review.",
+  "basis": "official"
+}

@@ -1,0 +1,409 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-22",
+  "observation_cutoff": "2026-12-22T06:14:00Z",
+  "statistical_window": {
+    "start_utc": "2026-12-07T01:49:55Z",
+    "end_utc": "2026-12-22T06:14:00Z",
+    "reporting_window_cst": "2026-12-08 00:00 to 2026-12-22 14:14 Asia/Shanghai (first Kimi Code pure run begins 2026-12-07 09:49 Asia/Shanghai inside the cycle resetting 2026-12-12 21:19 Asia/Shanghai)"
+  },
+  "title": "Magpie single-model weekly capacity, round5 (Kimi Code k3.1-pro)",
+  "series": "magpie-single-model-weekly",
+  "round": 5,
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; does not modify data/adopted.csv, derived outputs, or charts. Tier is Allegro (user-confirmed 2026-12-22; not recorded in telemetry logs).",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "gap_fraction_medium_cap": 0.25,
+    "interpretation": "Local evidence rubric; thresholds are not vendor rules or confidence probabilities."
+  },
+  "methodology": {
+    "equation": "weekly_official_api_equivalent_usd = 100 * sum(sample official API value USD) / sum(delta percentage points)",
+    "unit": "USD per week for one anonymous account using only kimi-k3.1-pro until 100% of the 7-day quota, valued at official API list prices at the observed cache mix.",
+    "effective_segments": "(sum(delta_pp))^2 / sum(delta_pp^2) across contiguous pure-model runs.",
+    "weighted_cv": "sqrt(sum(delta_pp * (run_value_per_100pp / pooled_value_per_100pp - 1)^2) / sum(delta_pp))",
+    "leave_one_out": "Maximum relative change in pooled weekly_official_api_equivalent_usd after dropping one whole contiguous run.",
+    "rounding": "Conservative 1pp remaining-difference uncertainty per contiguous run divided by total delta_pp. Note: Kimi Code telemetry reports remaining_pct to 0.01pp precision, so 1pp/run is conservative.",
+    "rounding_sensitivity_is_confidence_interval": false,
+    "token_semantics": "input excludes cache_read; output includes reasoning tokens (not double-counted); cache_write is 0 in telemetry.",
+    "official_rates_usd_per_million_tokens": {
+      "kimi-k3.1-pro": {
+        "input": 2.0,
+        "cache_read": 0.2,
+        "output": 10.0,
+        "source_in_repo": "data/research/opencode-go-kimi-k31-pro-limit-round2-2026-11-25.json and scripts/build_adopted.py"
+      }
+    },
+    "not_used": [
+      "Project standardTokenMix (97/2.5/0.5) is not used to fit the weekly USD figure (reported as reference conversion only).",
+      "No subscription price was used to fit or validate the estimate.",
+      "Accounts and free pools are not merged."
+    ]
+  },
+  "measurements": [
+    {
+      "id": "kimi-code-k01-k31-pro-weekly-2026-12-22",
+      "account_ref": "K01",
+      "provider": "Kimi Code",
+      "plan": "Allegro (user-confirmed 2026-12-22; not recorded in logs)",
+      "model": "kimi-k3.1-pro",
+      "telemetry_model": "k3.1-pro",
+      "quota_window": "7 days",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "medium",
+      "scope": "conditional_account_single_model_weekly_capacity",
+      "plan_identity": {
+        "basis": "user-confirmed",
+        "vendor_tier_label": "Allegro",
+        "note": "The account owner confirmed on 2026-12-22 that this Kimi Code subscription is Kimi Allegro (Kimi membership CNY 699 / USD 99 list price). Magpie telemetry logs do not record a tier string. Cross-checking all 5 pure runs against the Allegretto 7-day LP coefficients in kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json gives an implied scale of 2.98x-3.00x Allegretto across every run, consistent with Allegro. No subscription price was used to fit or validate the estimate."
+      },
+      "weekly_official_api_equivalent_usd": 195.180838,
+      "sample_value_usd": 183.235771,
+      "sensitivity_range_usd": [
+        185.3113,
+        206.1609
+      ],
+      "delta_pp": 93.88,
+      "calls": 3392,
+      "gap_fraction_unlogged_quota_drops": 0.0,
+      "period_start": "2026-12-07T01:49:55Z",
+      "period_end": "2026-12-20T01:44:51Z",
+      "reference_rates_usd_per_MTok": {
+        "input": 2.0,
+        "cache_read": 0.2,
+        "output": 10.0
+      },
+      "observed_token_counts": {
+        "input": 27660385,
+        "cache_read": 516326103,
+        "cache_write": 0,
+        "output": 2464978,
+        "reasoning": 1091211,
+        "total_in_cache_out": 546451466
+      },
+      "observed_token_mix": {
+        "input": 0.050618,
+        "cache_read": 0.944871,
+        "cache_write": 0.0,
+        "output": 0.004511
+      },
+      "confidence_assessment": {
+        "policy_version": "delta_sample_stability_v1",
+        "base_grade": "medium",
+        "grade": "medium",
+        "delta_pp": 93.88,
+        "model_calls": 3392,
+        "segments": 5,
+        "effective_segments": 2.365718,
+        "weighted_cv": 0.200184,
+        "leave_one_out_max_relative_change": 0.240293,
+        "rounding_delta_relative_error": 0.053259,
+        "gap_fraction": 0.0,
+        "criteria": {
+          "medium": {
+            "delta": true,
+            "sample_count": true,
+            "effective_segments": true,
+            "stability": true,
+            "leave_one_out": true,
+            "rounding": true,
+            "gap_fraction": true
+          }
+        },
+        "is_probability": false,
+        "misses_high": "effective_segments 2.366<4, leave_one_out 0.240>0.15"
+      },
+      "workload_sensitivity_note": "Per-run official API USD/100pp ranges from $124.03 (76.4% cache read) to $224.96 (96.2% cache read) because Kimi Code internal quota deduction weights cache_read at ~1/200 of uncached input (kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json) whereas official API list prices weight cache_read at 1/10 of uncached input ($0.20 vs $2.00). Thus higher cache-hit workloads yield higher official-API-equivalent USD per 100pp.",
+      "sensitivity_checks": {
+        "runs_ge_5pp_only": {
+          "segments": 4,
+          "delta_pp": 92.37,
+          "model_calls": 3366,
+          "sample_value_usd": 181.227229,
+          "weekly_official_api_equivalent_usd": 196.197065,
+          "effective_segments": 2.29163,
+          "weighted_cv": 0.196571,
+          "leave_one_out_max_relative_change": 0.240867,
+          "rounding_delta_relative_error": 0.043304,
+          "sensitivity_range_usd": [
+            188.0536,
+            205.0778
+          ]
+        },
+        "pre_anomaly_cycles_only_excluding_cycle3": {
+          "segments": 4,
+          "delta_pp": 79.31,
+          "model_calls": 2932,
+          "sample_value_usd": 160.198504,
+          "weekly_official_api_equivalent_usd": 201.990296,
+          "effective_segments": 1.79041,
+          "weighted_cv": 0.192272,
+          "leave_one_out_max_relative_change": 0.298309,
+          "rounding_delta_relative_error": 0.050435,
+          "sensitivity_range_usd": [
+            192.292,
+            212.7188
+          ]
+        }
+      },
+      "standard_mix_reference_not_adopted": {
+        "mix": "97% cache_read / 2.5% input / 0.5% output",
+        "blended_usd_per_MTok": 0.294,
+        "implied_weekly_mtok": 663.88,
+        "implied_monthly_yi_4wk": 26.56,
+        "implied_monthly_yi_5wk_kimi_month": 33.19
+      },
+      "cycle_anomaly_note": "After all 5 included runs ended (last included run ended 2026-12-20T01:44Z), interval 2026-12-21T01:52Z -> 2026-12-22T01:52Z inside Cycle 3 (reset 2026-12-26T13:19:33Z) showed remaining_pct jumping from 47.05% back to 100% without a reset-timestamp change (after 17 HTTP 429s on 2026-12-21 evening). That interval is excluded; excluding all of Cycle 3 (C5) still passes medium ($201.99/week, LOO 0.2983).",
+      "clusters": [
+        {
+          "id": "K01-kimi-k3.1-pro-C1",
+          "account_ref": "K01",
+          "model": "kimi-k3.1-pro",
+          "telemetry_model": "k3.1-pro",
+          "window": "7 days",
+          "cycle_reset_at": "2026-12-12T13:19:31Z",
+          "start": "2026-12-07T01:49:55Z",
+          "end": "2026-12-09T01:47:23Z",
+          "remaining_start": 93.08,
+          "remaining_end": 84.65,
+          "delta_pp": 8.43,
+          "requests": 87,
+          "tokens": {
+            "input": 3774090,
+            "cache_read": 29649964,
+            "cache_write": 0,
+            "output": 71714,
+            "reasoning": 45314,
+            "total_in_cache_out": 33495768
+          },
+          "cache_read_share": 0.885185,
+          "sample_value_usd": 14.195313,
+          "per_100pp_usd": 168.390425,
+          "allegretto_lp_predicted_7d_pp": 25.2676,
+          "implied_scale_vs_allegretto": 2.9973
+        },
+        {
+          "id": "K01-kimi-k3.1-pro-C2",
+          "account_ref": "K01",
+          "model": "kimi-k3.1-pro",
+          "telemetry_model": "k3.1-pro",
+          "window": "7 days",
+          "cycle_reset_at": "2026-12-12T13:19:31Z",
+          "start": "2026-12-11T01:47:19Z",
+          "end": "2026-12-11T13:47:07Z",
+          "remaining_start": 83.42,
+          "remaining_end": 81.91,
+          "delta_pp": 1.51,
+          "requests": 26,
+          "tokens": {
+            "input": 549101,
+            "cache_read": 3048398,
+            "cache_write": 0,
+            "output": 30066,
+            "reasoning": 21962,
+            "total_in_cache_out": 3627565
+          },
+          "cache_read_share": 0.840343,
+          "sample_value_usd": 2.008542,
+          "per_100pp_usd": 133.016,
+          "allegretto_lp_predicted_7d_pp": 4.5229,
+          "implied_scale_vs_allegretto": 2.9953
+        },
+        {
+          "id": "K01-kimi-k3.1-pro-C3",
+          "account_ref": "K01",
+          "model": "kimi-k3.1-pro",
+          "telemetry_model": "k3.1-pro",
+          "window": "7 days",
+          "cycle_reset_at": "2026-12-19T13:19:32Z",
+          "start": "2026-12-13T08:50:24Z",
+          "end": "2026-12-14T12:58:01Z",
+          "remaining_start": 100,
+          "remaining_end": 88.05,
+          "delta_pp": 11.95,
+          "requests": 73,
+          "tokens": {
+            "input": 4897055,
+            "cache_read": 16410880,
+            "cache_write": 0,
+            "output": 174558,
+            "reasoning": 166503,
+            "total_in_cache_out": 21482493
+          },
+          "cache_read_share": 0.763919,
+          "sample_value_usd": 14.821866,
+          "per_100pp_usd": 124.032351,
+          "allegretto_lp_predicted_7d_pp": 35.8279,
+          "implied_scale_vs_allegretto": 2.9981
+        },
+        {
+          "id": "K01-kimi-k3.1-pro-C4",
+          "account_ref": "K01",
+          "model": "kimi-k3.1-pro",
+          "telemetry_model": "k3.1-pro",
+          "window": "7 days",
+          "cycle_reset_at": "2026-12-19T13:19:32Z",
+          "start": "2026-12-16T11:31:57Z",
+          "end": "2026-12-19T01:48:01Z",
+          "remaining_start": 76.9,
+          "remaining_end": 19.48,
+          "delta_pp": 57.42,
+          "requests": 2746,
+          "tokens": {
+            "input": 14721232,
+            "cache_read": 412513848,
+            "cache_write": 0,
+            "output": 1722755,
+            "reasoning": 655878,
+            "total_in_cache_out": 428957835
+          },
+          "cache_read_share": 0.961665,
+          "sample_value_usd": 129.172784,
+          "per_100pp_usd": 224.961309,
+          "allegretto_lp_predicted_7d_pp": 171.7621,
+          "implied_scale_vs_allegretto": 2.9913
+        },
+        {
+          "id": "K01-kimi-k3.1-pro-C5",
+          "account_ref": "K01",
+          "model": "kimi-k3.1-pro",
+          "telemetry_model": "k3.1-pro",
+          "window": "7 days",
+          "cycle_reset_at": "2026-12-26T13:19:33Z",
+          "start": "2026-12-19T17:08:02Z",
+          "end": "2026-12-20T01:44:51Z",
+          "remaining_start": 93.45,
+          "remaining_end": 78.88,
+          "delta_pp": 14.57,
+          "requests": 460,
+          "tokens": {
+            "input": 3718907,
+            "cache_read": 54703013,
+            "cache_write": 0,
+            "output": 465885,
+            "reasoning": 201554,
+            "total_in_cache_out": 58887805
+          },
+          "cache_read_share": 0.928936,
+          "sample_value_usd": 23.037267,
+          "per_100pp_usd": 158.11439,
+          "allegretto_lp_predicted_7d_pp": 43.3765,
+          "implied_scale_vs_allegretto": 2.9771
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "account_ref": "K01",
+      "provider": "Kimi Code",
+      "model": "kimi-k3",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Only 2 pure runs totaling 8.73pp (<10pp), n_eff=1.32 (<1.5), 70 calls."
+    },
+    {
+      "account_ref": "MM01",
+      "provider": "MiniMax Code (M Plan Build - annual)",
+      "model": "minimax-m4",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Whole-account unlogged quota drops (off-gateway usage) are 81/315pp (25.7% > 25% gap cap) plus two early weekly resets. Splitting strictly into daytime (09:00-23:00 CST, 6 segs, 138pp, $22.05/100pp) still fails stability (wCV=0.545>0.50 due to off-gateway contamination on 12-12/12-14); nighttime off-peak 0.5x (23:00-09:00 CST, 3 segs, 62pp, $54.89/100pp) fails n_eff=1.14<1.5 and LOO=0.734>0.35."
+    },
+    {
+      "account_ref": "MM02",
+      "provider": "MiniMax (international)",
+      "model": "minimax-m4 / deepseek-v4.1-flash",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Sparse snapshots; 107/111pp consumed in mixed-model intervals; only 1 small pure run."
+    },
+    {
+      "account_ref": "OCG01",
+      "provider": "OpenCode Go",
+      "model": "deepseek-v4.1-flash",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Monthly pool has only 1 pure run (47pp, $87.75/100pp, n_eff=1.0, LOO undefined); 7-day pool has only 1pp pure."
+    },
+    {
+      "account_ref": "WBAI01/02/03",
+      "provider": "WorkBuddy AI (international)",
+      "model": "deepseek-v4.1-flash (daily free pool)",
+      "grade": "out_of_scope_free_pool",
+      "included_in_measurements": false,
+      "reason": "Free daily token allowance (logged credits=0), not a paid weekly subscription pool. All 3 accounts (2 Free, 1 Pro) consistently measure ~100M tokens/day (99.95M, 100.85M, 99.92M per 100pp; wCV 0.8%-3.6% on token basis, $1.47-$1.60/day at off-peak API rates). Recorded as reference-only exclusion per free-plan policy."
+    },
+    {
+      "account_ref": "WBAI01/03",
+      "provider": "WorkBuddy AI (international, Free plan)",
+      "model": "minimax-m4 (Total credits)",
+      "grade": "out_of_scope_free_plan",
+      "included_in_measurements": false,
+      "reason": "Free plan accounts whose Total credits pool receives mid-cycle daily check-in/grant refills (7 refill events each), changing the pool denominator across runs. WBAI01 also fails USD-basis stability (wCV=0.577>0.50; $0.83-$18.26/100pp)."
+    },
+    {
+      "account_ref": "WBAI02",
+      "provider": "WorkBuddy AI (international, Pro)",
+      "model": "minimax-m4 / deepseek-v4.1-flash-sg (Total credits)",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Paid Pro account, but insufficient pure delta and high rounding ratio (minimax-m4: 11.05pp, n_eff=1.34<1.5, rnd=0.272>0.25, ~$73.71/100pp; deepseek-v4.1-flash-sg: 12.15pp, rnd=0.412>0.25, ~$62.09/100pp) plus 11 mid-cycle credit refills."
+    },
+    {
+      "account_ref": "WBCN01/02/03",
+      "provider": "WorkBuddy (CN, Free plan)",
+      "model": "deepseek-v4.1-flash (Total credits)",
+      "grade": "out_of_scope_free_plan",
+      "included_in_measurements": false,
+      "reason": "Free plan accounts with changing credit pool denominators (refills) and rounding error 0.254-0.278 > 0.25."
+    },
+    {
+      "account_ref": "SG01",
+      "provider": "SuperGrok Heavy",
+      "model": "grok-4.6-build",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Severe off-gateway consumption (~98/112pp dropped with no logged tokens); pure runs only 14pp, wCV=0.979, rnd=0.571."
+    },
+    {
+      "account_ref": "CUR01",
+      "provider": "Cursor",
+      "model": "multiple",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Fragmented small pure deltas (rounding 0.61-5.84 >> 0.25) and unverifiable deduplication between reporting and proxy streams."
+    },
+    {
+      "account_ref": "DEV01/03",
+      "provider": "Devin (expired 2026-12-21)",
+      "model": "swe-2-1 / claude-opus-5.5",
+      "grade": "below_medium",
+      "included_in_measurements": false,
+      "reason": "Heavy off-gateway quota drops; swe-2-1 fails stability (wCV=0.634>0.50) and rounding (0.382>0.25); claude-opus-5.5 has only 1 pure run."
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "Recomputed from raw 14-day gateway telemetry export. K01 k3.1-pro sample total USD 183.235771 / 93.88pp = USD 195.1808/week. Stability gates under delta_sample_stability_v1: delta=93.88pp, calls=3392, n_eff=2.365718, wCV=0.200184, LOO=0.240293, rnd=0.053259, gap=0.0 - all medium gates pass.",
+    "pii_scan": "Zero emails, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

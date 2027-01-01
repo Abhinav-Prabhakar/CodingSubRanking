@@ -1,0 +1,148 @@
+{
+  "collectedAt": "2026-12-19",
+  "collectionMethod": "Manual capture around 10:34 Beijing time / 02:33:58Z on 2026-12-19 (model page re-read at 02:34:52Z) of the official Command Code GOAT plan page (https://commandcode.ai/docs/plans/goat), the pricing-limits resource page (https://commandcode.ai/docs/resources/pricing-limits), the public pricing page (https://commandcode.ai/pricing), plus /moat, docs/moat and the model page https://commandcode.ai/models/gemini-helium. Compared against the 2026-12-18 capture of the same URLs. Every price, credit amount, estimate, limit, term and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://commandcode.ai/pricing",
+    "https://commandcode.ai/docs/moat",
+    "https://commandcode.ai/moat",
+    "https://commandcode.ai/models/gemini-helium"
+  ],
+  "scope": "Command Code GOAT paid catalog additions on 2026-12-19: Gemini Helium ($15 monthly GOAT credits; pricing-limits go $6 / goat $15 / pro $25). All 73 previously existing paid budgetUsd rows are unchanged.",
+  "previousCapture": "2026-12-18 (data/research/goat-mistral-5-flash-nano-round1-2026-12-18.json)",
+  "adoptionStatus": "research-only — no adopted.csv row added or changed; left to upstream pipeline and maintainer review.",
+  "observed": {
+    "newPaidModels": [
+      {
+        "name": "Gemini Helium",
+        "slug": "gemini-helium",
+        "idVariants": {
+          "planPageId": "google/gemini-helium",
+          "apiId": "google/gemini-helium",
+          "pricingLimitsId": "gemini-helium"
+        },
+        "vendor": "Google",
+        "category": "opensource",
+        "blurb": "fast reasoning for high-volume work & parallel subagents",
+        "launchedAt": "2026-12-18",
+        "releaseDate": null,
+        "releaseDateNote": "The plan-page RSC releaseDate for this row is unpublished ($undefined); the model page displays Released \"December 18, 2026\".",
+        "minPlanName": "GOAT",
+        "minPlanNameNote": "The plan-page RSC minPlanName for this row is \"GOAT\"; pricing-limits still lists the shared plan amounts go $6 / goat $15 / pro $25 for this model.",
+        "contextWindow": 1000000,
+        "contextWindowNote": "1M tokens; the model page displays \"1M tokens\".",
+        "caps": {
+          "reasoning": true,
+          "text": true,
+          "vision": true
+        },
+        "intelligenceIndex": null,
+        "intelligenceIndexNote": "The plan-page RSC intelligenceIndex is unpublished ($undefined); the model page shows Intelligence as \"not yet scored\" for this newly launched model.",
+        "deal": null,
+        "dealNote": "The plan-page RSC deal object for this row is unpublished ($undefined).",
+        "scheduledChange": null,
+        "scheduledChangeNote": "The plan-page RSC scheduledChange object for this model is unpublished ($undefined).",
+        "timeOfDay": null,
+        "timeOfDayNote": "The plan-page RSC timeOfDay object for this model is unpublished ($undefined).",
+        "threePartPrice": {
+          "unit": "USD / MTok",
+          "input": 1.5,
+          "output": 7.5,
+          "cachedRead": 0.075,
+          "cacheWritePerMTokUsd": null,
+          "cacheWriteNote": "cacheWriteCost is \"$undefined\"."
+        },
+        "rscExtraCostFields": {
+          "blendedCostPerMTok": 3,
+          "agentLoopInputPerMTok": 0.5025000000000001,
+          "note": "Transcribed from the plan-page RSC payload as published; no blended price is derived here."
+        },
+        "monthlyCredits": {
+          "goatBudgetUsd": 15,
+          "creditsColumnDisplay": "$15",
+          "planPageProse": "GLM-5.4, SubQ Savant 1.4, Mistral 5 Flash, Mistral 5 Nano and Gemini Helium start at $15."
+        },
+        "pricingLimitsPlanBudgetUsd": {
+          "go": 6,
+          "goat": 15,
+          "pro": 25
+        },
+        "pricingLimitsPlanAllowanceUsd": {
+          "go": 6,
+          "goat": 15,
+          "pro": 25
+        },
+        "estimatedRequests": {
+          "per5Hours": 465,
+          "perWeek": 1160,
+          "perMonth": 2330
+        },
+        "pageRequestShape": {
+          "inputTokens": 800,
+          "outputTokens": 200,
+          "cacheReadTokens": 50000
+        },
+        "listedOn": {
+          "planPage": true,
+          "pricingLimits": true,
+          "pricing": true,
+          "moatLanding": true,
+          "moatDocs": null
+        },
+        "listedOnNote": "The GOAT plan page and pricing-limits list the new paid row; the /pricing GOAT card model count rises 40 → 41 and the /moat landing model count rises 114 → 115, both consistent with Gemini Helium being added there. Whether the row appears in the docs/moat model list is not stated in this capture.",
+        "modelPage": {
+          "url": "https://commandcode.ai/models/gemini-helium",
+          "released": "December 18, 2026",
+          "contextWindowDisplay": "1M tokens",
+          "intelligence": null,
+          "intelligenceNote": "Shown as \"not yet scored\" on the model page.",
+          "terminalBench": null,
+          "terminalBenchNote": "Shown as \"not yet scored\" on the model page.",
+          "cacheReadDisplay": "$0.07 /M",
+          "cacheReadDisplayNote": "The model page rounds the cache-read display to \"$0.07 /M\" (published cached read $0.075).",
+          "agentLoopCostDisplay": "$0.50 /M in",
+          "agentLoopCostDisplayNote": "The model page rounds the agent-loop input cost to \"$0.50 /M in\" (RSC agentLoopInputPerMTok 0.5025000000000001).",
+          "apiIdShown": "google / gemini-helium",
+          "cliCommand": "cmd --model google/gemini-helium"
+        }
+      }
+    ]
+  },
+  "notAdopted": {
+    "reason": "Gemini Helium is not added to data/adopted.csv (it is a newly launched model with \"not yet scored\" Intelligence / Terminal-Bench on the model page, and research-only PRs do not modify adopted.csv).",
+    "note": "No paid row was delisted and no free SKU changed on this capture; only the new Gemini Helium row was added. Adoption is left to the upstream pipeline and maintainer review.",
+    "scriptsChangeRequired": "A new adopted row would need maintainer review; this file does not touch scripts.",
+    "adoptedValueWouldChange": false
+  },
+  "otherObservations": [
+    {
+      "topic": "Paid row count and plan counters",
+      "observation": "Paid budgetUsd rows on /docs/plans/goat increased 73 → 74 (all 73 existing paid rows unchanged). Plan table counters: GOAT plan 85 → 86, All plans 117 → 118, Deals 5 and Free 4 unchanged. pricing-limits listed entries 113 → 114 (+1 Gemini Helium).",
+      "note": "Recorded only. The pricing-limits counter basis differs from the 2026-12-18 capture's \"object count 142 → 143\", so the two counts are not directly comparable."
+    },
+    {
+      "topic": "/pricing card and changelog",
+      "observation": "/pricing GOAT card model count 40 → 41 models (Gemini Helium added to the card). Bottom changelog v1.99.1 → v1.100.0 (453 → 454 releases shipped).",
+      "note": "Recorded only."
+    },
+    {
+      "topic": "MOAT membership display",
+      "observation": "/moat model count 114 → 115 models; Gemini Helium on the MOAT list pays list price today ($7.50 /M output, $1.50 /M in, $0.07 /M cache) — no member discount.",
+      "note": "MOAT is an untracked PAYG discount channel, not GOAT quota; not a GOAT quota change. Recorded only."
+    },
+    {
+      "topic": "Free SKU Crux Alpha",
+      "observation": "Free stealth Crux Alpha unchanged (\"until 00:00 UTC on December 22\").",
+      "note": "Recorded only."
+    }
+  ],
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no per-model token allowance and no adopted value. All numbers are transcribed as published. Official request estimates are recorded as published and are not used to derive an adopted allowance.",
+  "relatedFiles": [
+    "data/research/goat-mistral-5-flash-nano-round1-2026-12-18.json",
+    "data/research/goat-glm53-kimi-k31-pro-credits-round1-2026-12-17.json"
+  ],
+  "confidence": "high",
+  "confidenceNote": "Directly transcribed from official Command Code pages (docs/plans/goat, docs/resources/pricing-limits, /pricing, /moat, docs/moat and the Gemini Helium model page) captured on 2026-12-19 at 02:33:58Z (model page re-read 02:34:52Z); the entry is a standard non-deal $15 GOAT allowance consistent across plan RSC data, pricing-limits JSON and visible tables.",
+  "basis": "official pages"
+}

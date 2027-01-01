@@ -1,0 +1,140 @@
+{
+  "collectedAt": "2026-12-08",
+  "collectionMethod": "Manual capture around 10:38 Beijing time / 02:38Z on 2026-12-08 of the official OpenCode Go landing page (https://opencode.ai/go and https://opencode.ai/console/go, both resolve to /console/go), the models API (https://opencode.ai/inference/go/v1/models), the documentation page (https://opencode.ai/docs/go/, 301 to /docs/console/go/), the documentation markdown export (https://opencode.ai/docs/console/go.md), the v2 documentation page (https://opencode.ai/docs/v2/docs/console/go, 302 then 404) and the console changelog RSS (https://opencode.ai/console/changelog/rss.xml). Compared against the 2026-12-07 captures of the same URLs. Every price, limit, estimate and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://opencode.ai/docs/go/",
+    "https://opencode.ai/go",
+    "https://opencode.ai/console/go",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/docs/console/go.md",
+    "https://opencode.ai/console/changelog/rss.xml"
+  ],
+  "scope": "OpenCode Go official catalog only. On 2026-12-08 the official models API and the Go landing page both raised Step 5's monthly limits, and the landing page announced it with a new banner \"New Step 5 gets higher usage limits for a limited time\" and added a \"Limited time\" label to the Step 5 row. models-API go.monthly_usage moved Go $15 -> $60, Go Plus $60 -> $180, Go Teams $20 -> $65. Landing monthly limits moved Go $15 / Plus $60 -> Go $60 / Plus $180. Landing 5-hour estimates moved 426 / 1,700 -> 1,700 / 5,110. The three-part list price is unchanged at $1 / $2.70 / cached $0.10. Separately, the models API catalog moved 38 -> 36 because two entries, hy3 (Hy3) and hy4-preview (Hy4 preview), were removed; the landing counters moved \"View all 32 models\" -> \"View all 30 models\". After stripping the catalog-wide created timestamp (1796610611 -> 1796697518), step-5 go.monthly_usage is the only field change on any same-id model. The documentation markdown only lost the two privacy-table rows for Hy4 preview and Hy3. Research-only — not adopted; no computed allowance, no monthlyYi, no blended price, no script change, no leaderboard/score data.",
+  "previousCapture": {
+    "capturedAt": "2026-12-07",
+    "file": "opencode-go-subq-savant-free-round1-2026-12-06.json",
+    "relatedPriorStep5File": "opencode-go-hy4-flash-step5-round1-2026-12-01.json",
+    "note": "The immediately preceding official-page capture used for today's comparison is the 2026-12-07 snapshot, on which Step 5 was still Go $15 / Go Plus $60 / Teams $20 with landing 5-hour estimates 426 / 1,700 and row label \"Step 5 New\". The 2026-12-01 research file recorded the paid Step 5 row replacing step-5-preview at the same $15 monthly usage.",
+    "baselineValues": {
+      "step5": {
+        "modelsApiMonthlyUsage": {
+          "go": 15,
+          "go-plus": 60,
+          "go-teams": 20
+        },
+        "modelsApiCost": {
+          "inputPerMTokUsd": 1,
+          "outputPerMTokUsd": 2.7,
+          "cachedReadPerMTokUsd": 0.1
+        },
+        "landingEstimatedRequests5h": {
+          "go": 426,
+          "goPlus": 1700
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        }
+      }
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; the existing opencode_go × step-5 adopted row remains at its $15-based value of 1.107 亿 (110,700,000 tokens, standard workload, data_date 2026-12-01), left to maintainer review",
+  "observed": {
+    "step5MonthlyLimitIncrease": {
+      "change": "Official Step 5 monthly limits were raised on the models API and the Go landing page, announced as limited-time. models-API go.monthly_usage moved $15 / $60 / $20 -> $60 / $180 / $65. Landing monthly limits moved $15 / $60 -> $60 / $180. Landing 5-hour estimates moved 426 / 1,700 -> 1,700 / 5,110. List prices are unchanged.",
+      "modelId": "step-5",
+      "displayName": "Step 5",
+      "family": "step",
+      "releaseDate": "2026-11-30",
+      "lastUpdated": "2026-11-30",
+      "previous": {
+        "capturedAt": "2026-12-07",
+        "modelsApiMonthlyUsage": {
+          "go": 15,
+          "go-plus": 60,
+          "go-teams": 20
+        },
+        "modelsApiCost": {
+          "inputPerMTokUsd": 1,
+          "outputPerMTokUsd": 2.7,
+          "cachedReadPerMTokUsd": 0.1
+        },
+        "landingRowAsPublished": "Step 5 New | Est. requests / 5 hr: Go: 426; Go Plus: 1,700 | Monthly limit: Go: $15; Go Plus: $60",
+        "landingEstimatedRequests5h": {
+          "go": 426,
+          "goPlus": 1700
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        }
+      },
+      "current": {
+        "capturedAt": "2026-12-08",
+        "modelsApiMonthlyUsage": {
+          "go": 60,
+          "go-plus": 180,
+          "go-teams": 65
+        },
+        "modelsApiCost": {
+          "inputPerMTokUsd": 1,
+          "outputPerMTokUsd": 2.7,
+          "cachedReadPerMTokUsd": 0.1
+        },
+        "landingRowAsPublished": "Step 5 New Limited time | Est. requests / 5 hr: Go: 1,700; Go Plus: 5,110 | Monthly limit: Go: $60; Go Plus: $180",
+        "landingEstimatedRequests5h": {
+          "go": 1700,
+          "goPlus": 5110
+        },
+        "landingMonthlyLimit": {
+          "go": 60,
+          "goPlus": 180
+        }
+      },
+      "landingBanner": "New Step 5 gets higher usage limits for a limited time",
+      "landingBannerNote": "New hero banner on the Go landing page, not present on 2026-12-07.",
+      "landingRowLabels": {
+        "previous": "New",
+        "current": "New Limited time"
+      },
+      "limitedTimeNote": "The landing page says the higher limits are \"for a limited time\" but publishes no end date. No end date is inferred here.",
+      "teamsNote": "The Teams $65 figure is published on the models API and is not shown on the landing page, which only lists Go and Go Plus.",
+      "otherFieldsUnchanged": "go.training false, go.zdr true, go.limited_regions false, go.featured true; context 1,000,000; no canonical_id is published for step-5 on either day.",
+      "sources": [
+        "https://opencode.ai/console/go",
+        "https://opencode.ai/inference/go/v1/models — cost and go.monthly_usage for step-5"
+      ]
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Catalog removals: Hy3 and Hy4 preview",
+      "observation": "The models API catalog moved 38 -> 36 entries. Removed: hy3 (Hy3, canonical_id tencent/hy3; cost $0.14 / $0.58 / cached $0.035; go.monthly_usage Go $60 / Plus $240 / Teams $65) and hy4-preview (Hy4 preview, canonical_id tencent/hy4-preview; cost $0.834 / $2.501 / cached $0.042; go.monthly_usage Go $30 / Plus $120 / Teams $35). Both rows also disappeared from the Go landing page (Hy3: 5h 4,300 / 17,200, monthly $60 / $240; Hy4 preview: 5h 1,350 / 5,410, monthly $30 / $120) and their 0-day rows disappeared from the documentation privacy table. The separate hy4 (Hy4) entry remains. Landing counters moved \"Go · Go Plus · 32 models\" -> \"Go · Go Plus · 30 models\" and \"View all 32 models\" -> \"View all 30 models\".",
+      "note": "Recorded only. The opencode_go × hy3 and opencode_go × hy4-preview adopted rows are not deleted or changed by this file; removal of delisted rows is left to upstream per standing decision."
+    },
+    {
+      "topic": "RSS unchanged; docs markdown only lost the Hy4 preview and Hy3 privacy rows",
+      "observation": "The console changelog RSS is byte-identical to the 2026-12-07 capture (newest item still 2026-11-14 'Pay for Go with WeChat Pay'); no RSS entry announces the Step 5 limit increase. The documentation markdown export differs from 2026-12-07 only by the removal of the '| Hy4 preview | 0 days |' and '| Hy3 | 0 days |' privacy-table rows; it does not mention the Step 5 limited-time increase. Plan prices are unchanged: Go $10/month, Go Plus $40/month, Go Teams $20/member/month. The documentation still says '**SubQ Savant 1.4 Free:** Free for a limited time.' and DeepSeek ZDR is still through December 31, 2026. https://opencode.ai/docs/v2/docs/console/go is still 302 then 404.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Other landing rows unchanged",
+      "observation": "Every other landing-page model row keeps the same 5-hour estimates and monthly limits as on 2026-12-07, for example GLM-5.3 5h 2,640 / 5,280 and monthly $200 / $400, Kimi K3.1 Pro 5h 588 / 1,180 and monthly $60 / $120, Gemini 4 Argon 5h 142 / 566 and monthly $15 / $60. Step 5 moved down the landing table because rows are ordered by the 5-hour estimate.",
+      "note": "Recorded only; no adopted value changed."
+    }
+  ],
+  "notAdopted": {
+    "reason": "The existing opencode_go × step-5 adopted row is still based on the $15 monthly usage (1.107 亿). Updating it to the new $60 official limit would change adopted.csv / scripts and is left to maintainer review. Because the increase is announced as limited-time, adoption is left to the maintainer.",
+    "scriptsChangeRequired": false,
+    "adoptedValueWouldChange": true
+  },
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no per-model token allowance and no adopted value; all numbers are transcribed as published on the models API and the Go landing page. The existing opencode_go × step-5 adopted row remains at its $15-based value of 1.107 亿.",
+  "relatedFiles": [
+    "opencode-go-hy4-flash-step5-round1-2026-12-01.json",
+    "opencode-go-gemini4-argon-round4-2026-12-03.json",
+    "opencode-go-subq-savant-free-round1-2026-12-06.json"
+  ],
+  "confidence": "medium",
+  "confidenceNote": "Official OpenCode models API and Go landing page captured on 2026-12-08 and compared with the 2026-12-07 captures of the same URLs. Medium because subscription catalogs can change without a durable official changelog for each model row, and the higher limits are announced as limited-time without an end date. The limit increase is published on both the models API and the landing page at the unchanged list price.",
+  "basis": "official"
+}

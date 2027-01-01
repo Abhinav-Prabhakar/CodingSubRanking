@@ -13,10 +13,15 @@ DERIVED_DIR.mkdir(exist_ok=True)
 
 
 ANNUAL_DISCOUNT_RULES = {
-    # Anthropic
+    # Anthropic (Pro $200/yr; Team Premium $100/mo annual vs $125/mo monthly)
     "claude_pro": {"annual_usd": 200.0, "effective_monthly_usd": 200.0 / 12.0, "discount_pct": round((1.0 - (200.0 / 12.0) / 20.0) * 100, 1)},
-    # xAI
+    "claude_team": {"annual_usd": 1200.0, "effective_monthly_usd": 100.0, "discount_pct": 20.0},
+    # Google (AI Pro bills $199.99/yr vs $19.99/mo; Ultra 5x/20x are monthly only)
+    "google_ai_pro_us": {"annual_usd": 199.99, "effective_monthly_usd": 199.99 / 12.0, "discount_pct": round((1.0 - (199.99 / 12.0) / 19.99) * 100, 1)},
+    # xAI (all four SuperGrok tiers bill annual at 10x monthly = 2 months free)
+    "supergrok_lite": {"annual_usd": 100.0, "effective_monthly_usd": 100.0 / 12.0, "discount_pct": round((1.0 - (100.0 / 12.0) / 10.0) * 100, 1)},
     "supergrok": {"annual_usd": 300.0, "effective_monthly_usd": 300.0 / 12.0, "discount_pct": round((1.0 - (300.0 / 12.0) / 30.0) * 100, 1)},
+    "supergrok_plus": {"annual_usd": 1000.0, "effective_monthly_usd": 1000.0 / 12.0, "discount_pct": round((1.0 - (1000.0 / 12.0) / 100.0) * 100, 1)},
     "supergrok_heavy": {"annual_usd": 3000.0, "effective_monthly_usd": 3000.0 / 12.0, "discount_pct": round((1.0 - (3000.0 / 12.0) / 300.0) * 100, 1)},
     # Ollama (Pro has $200/yr discount; Max offers NO annual discount, billed at standard 12x monthly)
     "ollama_pro": {"annual_usd": 200.0, "effective_monthly_usd": 200.0 / 12.0, "discount_pct": round((1.0 - (200.0 / 12.0) / 20.0) * 100, 1)},
@@ -28,11 +33,17 @@ ANNUAL_DISCOUNT_RULES = {
     "cursor_ultra": {"annual_usd": 1920.0, "effective_monthly_usd": 160.0, "discount_pct": 20.0},
     "cursor_ultra_composer_fast": {"annual_usd": 1920.0, "effective_monthly_usd": 160.0, "discount_pct": 20.0},
     "cursor_ultra_fast": {"annual_usd": 1920.0, "effective_monthly_usd": 160.0, "discount_pct": 20.0},
-    # Kimi / Moonshot AI (20% annual discount / 8折 on continuous annual across all tiers, saving up to ¥1,680 on Allegro)
+    # Kimi / Moonshot AI (20% annual discount / 8折 across v1 and v2 tiers; v2 Plus/Pro/Max/Ultra include Kimi Code)
     "kimi_andante_cn": {"discount_pct": 20.0},
     "kimi_moderato_cn": {"discount_pct": 20.0},
     "kimi_allegretto_cn": {"discount_pct": 20.0},
     "kimi_allegro_cn": {"discount_pct": 20.0},
+    "kimi_plus_cn": {"discount_pct": 20.0},
+    "kimi_pro_cn": {"discount_pct": 20.0},
+    "kimi_max_cn": {"discount_pct": 20.0},
+    "kimi_ultra_cn": {"discount_pct": 20.0},
+    # OpenDesign Go: $84 billed yearly ($7/mo) vs $10/mo monthly
+    "opendesign_go": {"annual_usd": 84.0, "effective_monthly_usd": 7.0, "discount_pct": 30.0},
 }
 
 
@@ -55,8 +66,42 @@ def get_annual_pricing(plan_id: str, price_usd: float):
         eff_m = price_usd * 0.8  # 20% discount (8折包年)
         ann_usd = eff_m * 12.0
         return ann_usd, eff_m, 20.0
+    # MiniMax M Plan CN monthly rows: annual price equals 10 monthly payments (exact 1/6 off;
+    # Go ¥49→¥490, Explore ¥119→¥1190, Build ¥469→¥4690, Scale ¥1299→¥12990). Explicit
+    # *_annual rows already store annual/12 as their monthly-equivalent price and fall through.
+    if plan_id.startswith("minimax_m_plan_") and "_annual" not in plan_id and ("_cn_" in plan_id or plan_id.endswith("_cn")):
+        ann_usd = price_usd * 10.0
+        eff_m = ann_usd / 12.0
+        return ann_usd, eff_m, round((1.0 - 10.0 / 12.0) * 100, 1)
+    # StepFun Step Plan CN exact official annual prices (CNY/yr): Plus 936, Pro 1860,
+    # Max ¥399 4266, legacy Mini ¥49 456, legacy Max ¥699 6666. Off-peak/peak rows are
+    # the same tier, so match by base plan id.
+    stepfun_annual_cny = {
+        "stepfun_mini_cn": 456.0,
+        "stepfun_plus_cn": 936.0,
+        "stepfun_pro_cn": 1860.0,
+        "stepfun_max_cn": 4266.0,
+        "stepfun_max_old_cn": 6666.0,
+    }
+    if plan_id.startswith("stepfun_"):
+        base_id = plan_id
+        for suffix in ("_offpeak", "_peak"):
+            if base_id.endswith(suffix):
+                base_id = base_id[: -len(suffix)]
+        if base_id in stepfun_annual_cny:
+            monthly_cny = {
+                "stepfun_mini_cn": 49.0,
+                "stepfun_plus_cn": 99.0,
+                "stepfun_pro_cn": 199.0,
+                "stepfun_max_cn": 399.0,
+                "stepfun_max_old_cn": 699.0,
+            }[base_id]
+            ratio = stepfun_annual_cny[base_id] / (monthly_cny * 12.0)
+            eff_m = price_usd * ratio
+            ann_usd = eff_m * 12.0
+            return ann_usd, eff_m, round((1.0 - ratio) * 100, 1)
     # Other Chinese subscriptions offering 20% annual discount (8折)
-    if plan_id.startswith("aliyun_coding_") or plan_id.startswith("minimax_token_") or plan_id.startswith("stepfun_"):
+    if plan_id.startswith("aliyun_coding_") or plan_id.startswith("minimax_token_"):
         eff_m = price_usd * 0.8
         ann_usd = eff_m * 12.0
         return ann_usd, eff_m, 20.0
@@ -263,7 +308,7 @@ def compute_task_rankings():
         p["annual_rank_shift"] = p["task_rank"] - rank
 
     # Compute All-Efforts dataset (all combinations of benchmarked plans x available effort tiers)
-    tier_order = ["Low", "Medium", "High", "Extra High", "Max"]
+    tier_order = ["Low", "Medium", "High", "Extra High", "Max", "Standard"]
     all_efforts_points = []
     for p in benchmarked_points:
         m_info = model_map.get(p["served_model"], {})
@@ -337,7 +382,7 @@ def compute_task_rankings():
                 "metric": "Output token consumption (median output tokens / task)",
                 "default_reasoning_tier": "Medium / nearest available",
                 "reference_data": "FeiZhuLulu/real-api-pricing",
-                "annual_pricing_rules": "12x monthly default; Claude Pro $200/yr, SuperGrok $300/yr, SuperGrok Heavy $3000/yr, Ollama Pro $200/yr, Cursor Pro/Pro+/Ultra 20% off, Kimi all tiers 20% off, GLM Global USD 30% off ($56/mo Pro), GLM CN 20% off, Aliyun/MiniMax/StepFun CN 20% off; MiMo 88折/annual-first-purchase deliberately NOT adopted upstream",
+                "annual_pricing_rules": "12x monthly default; Claude Pro $200/yr, Claude Team Premium $100/mo annual (20% off), Google AI Pro $199.99/yr (16.6% off; Ultra 5x/20x monthly only), SuperGrok Lite/SuperGrok/SuperGrok Plus/SuperGrok Heavy annual at 10x monthly (16.7% off), Ollama Pro $200/yr, Cursor Pro/Pro+/Ultra 20% off, Kimi v1+v2 all tiers 20% off, GLM Global USD 30% off ($56/mo Pro), GLM CN 20% off, Aliyun Coding/MiniMax Token 20% off, StepFun official annual prices (CNY/yr: Plus 936, Pro 1860, Max 4266, legacy Mini 456, legacy Max 6666), MiniMax M Plan CN 1/6 off on monthly rows (10 monthly payments; explicit annual rows also present), OpenDesign Go $84/yr (30% off); MiMo 88折/annual-first-purchase deliberately NOT adopted upstream",
                 "total_benchmarked_plans": len(benchmarked_points),
                 "total_unbenchmarked_plans": len(unbenchmarked_points),
                 "total_all_efforts_configurations": len(all_efforts_points)

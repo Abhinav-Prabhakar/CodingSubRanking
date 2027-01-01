@@ -1,0 +1,339 @@
+{
+  "collectedAt": "2026-12-22",
+  "collectionMethod": "Manual capture around 10:36 Beijing time / 02:36Z on 2026-12-22 of the official Command Code GOAT plan page (https://commandcode.ai/docs/plans/goat), the pricing-limits resource page (https://commandcode.ai/docs/resources/pricing-limits), the public pricing page (https://commandcode.ai/pricing), plus /moat, docs/moat and the model pages https://commandcode.ai/models/claude-sonnet-5-6, https://commandcode.ai/models/subq-savant-1-5, https://commandcode.ai/models/claude-opus-5-6 and https://commandcode.ai/models/ergo-1-0. https://commandcode.ai/plans/goat still resolves to /docs/plans/goat. Compared against the 2026-12-21 captures of the same URLs. Every price, credit amount, estimate, limit, term and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://commandcode.ai/pricing",
+    "https://commandcode.ai/docs/moat",
+    "https://commandcode.ai/moat",
+    "https://commandcode.ai/models/claude-sonnet-5-6",
+    "https://commandcode.ai/models/subq-savant-1-5",
+    "https://commandcode.ai/models/claude-opus-5-6",
+    "https://commandcode.ai/models/ergo-1-0"
+  ],
+  "scope": "Command Code GOAT changes on 2026-12-22: two new paid models available on GOAT, Claude Sonnet 5.6 ($10 monthly GOAT credits; pricing-limits go $6 / goat $10 / pro $20) and SubQ Savant 1.5 ($30 monthly GOAT credits; pricing-limits go $6 / goat $30 / pro $40), and Ergo 1.0 publishes its cache write price $1.25 again (removed on 2026-12-05) while its GOAT credits stay $20. Claude Opus 5.6 was also added to the catalog but is restricted to Max and up (individual-goat false), so it is recorded only as an observation.",
+  "previousCapture": "2026-12-21 (no GOAT change on 2026-12-21; the most recent GOAT research file is data/research/goat-gemini-helium-round1-2026-12-19.json). Note the byte-level comparison baseline is the 2026-12-21 official capture.",
+  "adoptionStatus": "research-only — no adopted.csv row added or changed; left to upstream pipeline and maintainer review.",
+  "observed": {
+    "newPaidModels": [
+      {
+        "name": "Claude Sonnet 5.6",
+        "slug": "claude-sonnet-5-6",
+        "idVariants": {
+          "planPageId": "claude-sonnet-5-6",
+          "apiId": "claude-sonnet-5-6",
+          "pricingLimitsId": "claude-sonnet-5-6"
+        },
+        "vendor": "Anthropic",
+        "provider": "Anthropic",
+        "category": "opensource",
+        "blurb": "best combo of speed & intelligence (recommended)",
+        "launchedAt": "2026-12-22",
+        "releaseDate": null,
+        "releaseDateNote": "The plan-page RSC releaseDate for this row is unpublished ($undefined); the model page displays Released \"December 22, 2026\".",
+        "minPlanName": "GOAT",
+        "minPlanNameNote": "The plan-page RSC minPlanName for this row is \"GOAT\"; pricing-limits lists the plan amounts go $6 / goat $10 / pro $20 for this model.",
+        "contextWindow": 1000000,
+        "contextWindowNote": "1M tokens; the model page displays \"1M tokens\".",
+        "caps": {
+          "reasoning": true,
+          "text": true,
+          "vision": true
+        },
+        "intelligenceIndex": null,
+        "intelligenceIndexNote": "The plan-page RSC intelligenceIndex is unpublished ($undefined); the model page shows Intelligence as \"not yet scored\" for this newly launched model.",
+        "availability": {
+          "individualGo": false,
+          "individualGoat": true,
+          "individualPro": true,
+          "note": "pricing-limits availability flags: individual-go false, individual-goat true, individual-pro true."
+        },
+        "deal": null,
+        "dealNote": "The plan-page RSC deal object for this row is unpublished ($undefined).",
+        "scheduledChange": null,
+        "scheduledChangeNote": "The plan-page RSC scheduledChange object for this model is unpublished ($undefined).",
+        "timeOfDay": null,
+        "timeOfDayNote": "The plan-page RSC timeOfDay object for this model is unpublished ($undefined).",
+        "threePartPrice": {
+          "unit": "USD / MTok",
+          "input": 2,
+          "output": 10,
+          "cachedRead": 0.1,
+          "cacheWritePerMTokUsd": 2.5,
+          "cacheWrite1hCostPerMTokUsd": 4,
+          "cacheWriteNote": "cacheWriteCost is $2.50; the plan-page budgetUsd rates row and the pricing-limits entry also list cacheWrite1hCost 4."
+        },
+        "rscExtraCostFields": {
+          "blendedCostPerMTok": 4,
+          "agentLoopInputPerMTok": 0.67,
+          "note": "Transcribed from the plan-page RSC payload as published; no blended price is derived here."
+        },
+        "monthlyCredits": {
+          "goatBudgetUsd": 10,
+          "creditsColumnDisplay": "$10",
+          "planPageProse": "Premium models on GOAT carry $10 in monthly credits at public API prices. Claude Haiku 5.5 gets $20. The rest of the premium lineup needs Pro or Max."
+        },
+        "pricingLimitsPlanBudgetUsd": {
+          "go": 6,
+          "goat": 10,
+          "pro": 20
+        },
+        "pricingLimitsPlanAllowanceUsd": {
+          "go": 6,
+          "goat": 10,
+          "pro": 20
+        },
+        "estimatedRequests": {
+          "per5Hours": 238,
+          "perWeek": 595,
+          "perMonth": 1190
+        },
+        "pageRequestShape": {
+          "inputTokens": 800,
+          "outputTokens": 180,
+          "cacheReadTokens": 50000
+        },
+        "listedOn": {
+          "planPage": true,
+          "pricingLimits": true,
+          "pricing": null,
+          "moatLanding": null,
+          "moatDocs": true
+        },
+        "listedOnNote": "The GOAT plan page and pricing-limits list the new paid row, and docs/moat lists Claude Sonnet 5.6 as a new row without a discount label; the /pricing GOAT card model count rises 41 → 43 and the /moat landing model count rises 115 → 117, both consistent with the new models being added there.",
+        "comparisonNote": "Prices, credits and official request estimates are identical to Claude Sonnet 5.5 (also $10 GOAT credits, 238 / 595 / 1,190).",
+        "moatNote": "MOAT (untracked channel): the model page says members pay list today.",
+        "modelPage": {
+          "url": "https://commandcode.ai/models/claude-sonnet-5-6",
+          "released": "December 22, 2026",
+          "contextWindowDisplay": "1M tokens",
+          "intelligence": null,
+          "intelligenceNote": "Shown as \"not yet scored\" on the model page.",
+          "terminalBench": null,
+          "terminalBenchNote": "Shown as \"not yet scored\" on the model page.",
+          "planLine": "Claude Sonnet 5.6 runs on GOAT and up — from $ 10 /mo .",
+          "cacheReadDisplay": "$0.10 /M",
+          "agentLoopCostDisplay": "$0.67 /M in",
+          "apiIdShown": "anthropic / claude-sonnet-5-6",
+          "cliCommand": "cmd --model claude-sonnet-5-6"
+        }
+      },
+      {
+        "name": "SubQ Savant 1.5",
+        "slug": "subq-savant-1-5",
+        "idVariants": {
+          "planPageId": "subquadratic/subq-savant-1.5",
+          "apiId": "subquadratic/subq-savant-1.5",
+          "pricingLimitsId": "subq-savant-1.5"
+        },
+        "vendor": "Subquadratic",
+        "provider": "Subquadratic",
+        "category": "opensource",
+        "blurb": "long-context reasoning model with 4M context",
+        "launchedAt": "2026-12-21",
+        "releaseDate": null,
+        "releaseDateNote": "The plan-page RSC releaseDate for this row is unpublished ($undefined); the model page displays Released \"December 21, 2026\".",
+        "minPlanName": "Go",
+        "minPlanNameNote": "The plan-page RSC minPlanName for this row is \"Go\"; pricing-limits lists the plan amounts go $6 / goat $30 / pro $40 for this model.",
+        "contextWindow": 4194304,
+        "contextWindowNote": "4.2M; the plan page displays \"4.2M\" and the model page displays \"4.19M tokens\".",
+        "caps": {
+          "reasoning": true,
+          "text": true,
+          "vision": true
+        },
+        "intelligenceIndex": null,
+        "intelligenceIndexNote": "The plan-page RSC intelligenceIndex is unpublished ($undefined); the model page shows Intelligence as \"not yet scored\" for this newly launched model.",
+        "availability": {
+          "individualGo": true,
+          "individualGoat": true,
+          "note": "pricing-limits availability flags: individual-go true, individual-goat true."
+        },
+        "deal": null,
+        "dealNote": "The plan-page RSC deal object for this row is unpublished ($undefined).",
+        "scheduledChange": null,
+        "scheduledChangeNote": "The plan-page RSC scheduledChange object for this model is unpublished ($undefined).",
+        "timeOfDay": null,
+        "timeOfDayNote": "The plan-page RSC timeOfDay object for this model is unpublished ($undefined).",
+        "threePartPrice": {
+          "unit": "USD / MTok",
+          "input": 0.1,
+          "output": 0.5,
+          "cachedRead": 0.01,
+          "cacheWritePerMTokUsd": null,
+          "cacheWriteNote": "cacheWriteCost is \"$undefined\"; no cache-write price is published for this model."
+        },
+        "rscExtraCostFields": {
+          "blendedCostPerMTok": 0.2,
+          "agentLoopInputPerMTok": 0.037,
+          "note": "Transcribed from the plan-page RSC payload as published; no blended price is derived here."
+        },
+        "monthlyCredits": {
+          "goatBudgetUsd": 30,
+          "creditsColumnDisplay": "$30",
+          "planPageProse": "Every model on the GOAT plan is listed below:",
+          "planPageProseNote": "This row is in the main GOAT models table, whose intro line is \"Every model on the GOAT plan is listed below:\". The separate \"New models\" table carries the prose \"New models start at 2x credits i.e. $20 credits on the $10/mo GOAT plan until we negotiate better deals.\" and lists SubQ Savant 1.4 (not 1.5) among the models that \"start at $15\"."
+        },
+        "pricingLimitsPlanBudgetUsd": {
+          "go": 6,
+          "goat": 30,
+          "pro": 40
+        },
+        "pricingLimitsPlanAllowanceUsd": {
+          "go": 6,
+          "goat": 30,
+          "pro": 40
+        },
+        "estimatedRequests": {
+          "per5Hours": 8820,
+          "perWeek": 22100,
+          "perMonth": 44100
+        },
+        "pageRequestShape": {
+          "inputTokens": 800,
+          "outputTokens": 200,
+          "cacheReadTokens": 50000
+        },
+        "listedOn": {
+          "planPage": true,
+          "pricingLimits": true,
+          "pricing": null,
+          "moatLanding": null,
+          "moatDocs": true
+        },
+        "listedOnNote": "The GOAT plan page and pricing-limits list the new paid row, and docs/moat lists the model with a \"-50%\" label; the /pricing GOAT card model count rises 41 → 43 and the /moat landing model count rises 115 → 117, both consistent with the new models being added there.",
+        "comparisonNote": "Prices are the same as SubQ Savant 1.4, whose pricing-limits allowance is go 6 / goat 15 / pro 25.",
+        "moatNote": "MOAT (untracked channel, recorded only): docs/moat lists \"SubQ Savant 1.5 -50%\".",
+        "modelPage": {
+          "url": "https://commandcode.ai/models/subq-savant-1-5",
+          "released": "December 21, 2026",
+          "contextWindowDisplay": "4.19M tokens",
+          "intelligence": null,
+          "intelligenceNote": "Shown as \"not yet scored\" on the model page.",
+          "terminalBench": null,
+          "terminalBenchNote": "Shown as \"not yet scored\" on the model page.",
+          "cacheReadDisplay": "$0.01 /M",
+          "agentLoopCostDisplay": "$0.04 /M in",
+          "apiIdShown": "subquadratic / subq-savant-1-5",
+          "cliCommand": "cmd --model subquadratic/subq-savant-1.5"
+        }
+      }
+    ],
+    "ergoCacheWriteRestored": {
+      "name": "Ergo 1.0",
+      "slug": "ergo-1-0",
+      "modelId": "amazon/ergo-1.0",
+      "idVariants": {
+        "planPageId": "amazon/ergo-1.0",
+        "apiId": "amazon/ergo-1.0",
+        "pricingLimitsId": "ergo-1.0"
+      },
+      "vendor": "Amazon",
+      "provider": "Amazon",
+      "category": "opensource",
+      "blurb": "1M context, reasoning, tool calling",
+      "launchedAt": "2026-12-01",
+      "minPlanName": "Go",
+      "change": {
+        "summary": "On 2026-12-21 the plan-page rendered table showed cache write \"—\" and the pricing-limits entry had no cacheWriteCost; on 2026-12-22 both show cache write $1.25 again.",
+        "planPageRsc": "The plan-page RSC model object lists cacheWriteCost 1.25 and the budgetUsd rates row lists cacheWriteCost 1.25.",
+        "pricingLimits": "The pricing-limits entry lists cacheWriteCost 1.25 and the availability tiers include cacheWrite 1.25.",
+        "renderedTableRow": "Plan-page rendered models table row for this model, read field by field on 2026-12-22.",
+        "previousCaptureDetail": "On 2026-12-21 the same rendered row showed \"—\" in the cache-write column and the pricing-limits entry omitted cacheWriteCost entirely."
+      },
+      "threePartPrice": {
+        "unit": "USD / MTok",
+        "inputPerMTokUsd": 1,
+        "outputPerMTokUsd": 3,
+        "cachedReadPerMTokUsd": 0.03,
+        "cacheWritePerMTokUsd": 1.25,
+        "cacheWriteNote": "The $1.25 per MTok cache-write list price is published again on 2026-12-22, after being unpublished on 2026-12-05.",
+        "rscBlendedCostPerMTok": 1.5,
+        "blendedNote": "blendedCostPerMTok is transcribed from the plan-page RSC payload as published on 2026-12-22 (1.5). This file does not recompute it."
+      },
+      "renderedTableRow": {
+        "note": "Plan-page rendered models table row for this model, read field by field on 2026-12-22.",
+        "input": "$1.00",
+        "output": "$3.00",
+        "cachedRead": "$0.03",
+        "cacheWrite": "$1.25",
+        "credits": "$20"
+      },
+      "monthlyCredits": {
+        "goatBudgetUsd": 20,
+        "creditsColumnDisplay": "$20",
+        "planBudgetUsd": {
+          "go": 6,
+          "goat": 20,
+          "pro": 30
+        },
+        "planAllowanceUsd": {
+          "go": 6,
+          "goat": 20,
+          "pro": 30
+        }
+      },
+      "requestShape": {
+        "inputTokens": 800,
+        "outputTokens": 200,
+        "cacheReadTokens": 50000,
+        "source": "plan-page RSC budgetUsd row shape block"
+      },
+      "officialRequestEstimates": {
+        "note": "Official estimated-requests table on the GOAT plan page. This file does not label the three columns beyond the repository's usual 5h / week / month reading of that table, and does not recompute them from the three-part price.",
+        "per5h": 1380,
+        "perWeek": 3450,
+        "perMonth": 6900,
+        "rowAsPublished": "Ergo 1.0 1,380 3,450 6,900"
+      },
+      "unchangedNote": "Input / output / cache read list prices stay $1.00 / $3.00 / $0.03; budgetUsd stays 20 (credits column still \"$20\"); pricing-limits planBudgetUsd / planAllowanceUsd stay go 6 / goat 20 / pro 30; official estimates stay 1,380 / 3,450 / 6,900.",
+      "history": "The $1.25 cache-write price was published when Ergo 1.0 was added on 2026-12-02 and removed on 2026-12-05 (data/research/goat-ergo-cache-write-round2-2026-12-05.json). It is published again on 2026-12-22.",
+      "moatNote": "MOAT (untracked channel, recorded only): the \"Ergo 1.0 -10%\" MOAT member discount label present on 2026-12-21 is gone on 2026-12-22."
+    }
+  },
+  "notAdopted": {
+    "reason": "Claude Sonnet 5.6 and SubQ Savant 1.5 are not added to data/adopted.csv (both are newly launched models with \"not yet scored\" Intelligence / Terminal-Bench on the model pages, and research-only PRs do not modify adopted.csv).",
+    "note": "adopted.csv has command_code_goat × claude-sonnet-5.5 (0.508 亿) and command_code_goat × ergo-1.0 (2.894 亿); there is no command_code_goat × subq-savant row. Whether the Ergo cache write restoration affects the adopted ergo-1.0 value is left to the upstream pipeline and maintainer review.",
+    "notGoatModels": "Claude Opus 5.6 is not a GOAT model (Max and up).",
+    "scriptsChangeRequired": "A new adopted row would need maintainer review; this file does not touch scripts.",
+    "adoptedValueWouldChange": false
+  },
+  "otherObservations": [
+    {
+      "topic": "Claude Opus 5.6 catalog addition",
+      "observation": "Claude Opus 5.6 (slug claude-opus-5-6, launchedAt 2026-12-22, model page Released \"December 22, 2026\"): $4 / $20 / cache read $0.20 / cache write $5; minPlanName \"Max\"; availability individual-goat false, individual-max true, individual-ultra true; model page \"Claude Opus 5.6 runs on Max and up — from $ 100 /mo .\"; pricing-limits planBudgetUsd go 6 / goat 20 / pro 20 (same as Claude Opus 5.5).",
+      "note": "Not listed in the GOAT plan page tables. Not a GOAT quota change. Recorded only."
+    },
+    {
+      "topic": "DeepSeek duplicate rows merged",
+      "observation": "Plan page rows \"DeepSeek V4.1 Flash (latest)\" and \"DeepSeek V4.1 Flash 1214\" became one row \"DeepSeek V4.1 Flash 1214 (latest)\"; pricing-limits removed id deepseek-v4.1-flash-1214 and renamed deepseek-v4.1-flash to \"DeepSeek V4.1 Flash 1214 (latest)\". Prices (off-peak $0.15 / $0.60 / cache read $0.003, peak 2×) and allowances (go 10 / goat 100 / pro 110) unchanged.",
+      "note": "Not a quota change. Recorded only."
+    },
+    {
+      "topic": "Free SKU Crux Alpha delisted",
+      "observation": "Limited-time free stealth Crux Alpha (crux-alpha:free, \"until 00:00 UTC on December 22\" = 08:00 Beijing time on 2026-12-22) expired and was removed from the plan page, pricing-limits, /pricing and docs/moat.",
+      "note": "Free stealth model, not tracked; delisting left to upstream. Recorded only."
+    },
+    {
+      "topic": "Paid row count and plan counters",
+      "observation": "Paid budgetUsd rows 74 → 75; plan page \"GOAT plan 86\" unchanged, \"All plans 118 → 119\", \"Deals 5 → 4\", \"Free 4 → 3\"; pricing-limits 114 → 116 (+claude-opus-5-6, +claude-sonnet-5-6, +subq-savant-1.5, −deepseek-v4.1-flash-1214); docs/moat \"All 117 → 119\", \"Free 4 → 3\"; /moat \"[show all 115 models]\" → \"[show all 117 models]\". /pricing dollar set unchanged (\"up to $10\" / \"up to $100\" / \"up to $110\"); Go card \"24 models\" → \"25 models\", GOAT card \"41 models\" → \"43 models\".",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Existing paid GOAT rows unchanged",
+      "observation": "All other existing paid models keep the same prices and credits (Jev 1.14.0 and MiniMax M3 differ only by RSC reference indices). The plan-page prose listing models that \"start at $15\" is unchanged.",
+      "note": "Recorded only; no adopted value changed."
+    }
+  ],
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no per-model token allowance and no adopted value. All numbers are transcribed as published. Official request estimates are recorded as published and are not used to derive an adopted allowance.",
+  "relatedFiles": [
+    "data/research/goat-gemini-helium-round1-2026-12-19.json",
+    "data/research/goat-mistral-5-flash-nano-round1-2026-12-18.json",
+    "data/research/goat-ergo-cache-write-round2-2026-12-05.json",
+    "data/research/goat-ergo-round1-2026-12-02.json"
+  ],
+  "confidence": "high",
+  "confidenceNote": "Directly transcribed from official Command Code pages (docs/plans/goat, docs/resources/pricing-limits and the model pages) captured on 2026-12-22; the new entries and the Ergo cache write price are consistent across plan-page RSC data, pricing-limits JSON and visible tables. No deal or end date is published for either new model.",
+  "basis": "official pages"
+}

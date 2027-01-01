@@ -48,7 +48,7 @@ Subscription prices, plan tiers, and quota changes require web research. When so
 
 1. Gather evidence (vendor docs, panel screenshots, community saturation tests) and drop a dated JSON into `data/research/` following the existing naming/style (`<topic>-round<N>-<date>.json`).
 2. Encode the adopted value in `scripts/build_adopted.py` — a `SUBS` row for measured pools, a `DERIVED` ratio for same-plan model variants, `METERED` for API baselines, or a per-plan helper (`opencode_go_rows`, `mimo_rows`, …). Write `source`/`decision_note` in the existing Chinese style citing the research file.
-3. New subscription plans need a `plan_id`, possibly a `KIMI_INTL`-style merge rule, `MAIN_PLANS`/`is_main` chart-tier membership, and (if it bills annually at a discount) an entry in `ANNUAL_DISCOUNT_RULES` in `compute_task_ranking.py`.
+3. New subscription plans need a `plan_id`, possibly a `KIMI_INTL`-style merge rule, `MAIN_PLANS`/`is_main` chart-tier membership, and (if it bills annually at a discount) an entry in `ANNUAL_DISCOUNT_RULES` or a plan-specific branch of `get_annual_pricing()` in `compute_task_ranking.py`.
 
 ## 5. Rebuild everything
 
@@ -67,9 +67,11 @@ Then re-run `check_upstream.py` — expect `IN SYNC` (0 missing, 0 value diffs; 
 
 Generated docs auto-update, but a few hardcoded spots don't:
 
-- `BUILD.md` — adopted.csv row counts in "Generated Assets".
-- `scripts/build_readme.py` — the pending-models name list ("New-model rows without a DeepSWE evaluation — …") in section 5 and the important-note list in section 6.
-- `CREDITS.md` — upstream coverage figures (point counts, standard workload).
+- `BUILD.md` — adopted.csv row counts and derived counts in "Generated Assets".
+- `scripts/build_readme.py` — annual-pricing bullets, verbosity/workhorse takeaways, the pending-models name lists in sections 5 and 7, and the unmetered/IMPORTANT notes.
+- `CREDITS.md` — upstream coverage figures (point counts, token workload tiers).
+- `web/index.html` — hero badge date, showcase leaderboard rows, takeaway numbers/names, pending-model note, coverage chips and unmetered note. `build_web_data.py` auto-updates configuration/config/model counts, terra shift, and chips; the rest is manual.
+- `SOURCES.md` — snapshot date, row counts, conversion tiers and pending-model summary.
 
 ## 7. Verify & ship
 
@@ -80,5 +82,5 @@ Generated docs auto-update, but a few hardcoded spots don't:
 ## Cadence & traps
 
 - Upstream snapshots move roughly weekly; the DeepSWE artifact regenerates sporadically. A weekly `check_upstream.py` + cache refresh is a reasonable rhythm.
-- **Promo expiry:** `devin_pro × swe-2` is unmetered (`≈$0/MTok`) under a promotion recorded as ending **2026-10-31** (`conventions.json → promotions.devin_swe2`). After that date the row must be re-verified and likely repriced.
+- **Unmetered row:** `devin_pro × swe-2` is unmetered (`≈$0/MTok`) under Devin’s standing Desktop/CLI policy (`conventions.json → promotions.devin_swe2.endDate = null`; a stale docs page still mentions 2026-11-30). Re-verify if the policy changes; if a finite promo end date reappears, populate `promo_until` and re-check after expiry.
 - Metered API rows can never be task-ranked (no monthly pool); they're labeled `[Metered API — no monthly quota]` when the model is evaluated, `[Pending DeepSWE]` when it isn't.

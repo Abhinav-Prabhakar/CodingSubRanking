@@ -1,0 +1,235 @@
+{
+  "collectedAt": "2026-12-24",
+  "checkedAt": "2026-12-24",
+  "status": "adopted",
+  "adopted": true,
+  "collectionMethod": "Direct fetch of StepFun Step Plan pricing docs and MiniMax M Plan FAQ/intro/off-peak docs and MiniMax CN charge combo product API on 2026-12-23; MiniMax M Plan quota rule corrected on 2026-12-24 based on maintainer-provided X post by @klarkxy dated 2026-12-13 with a 469 Build-plan DeepSeek Flash usage table, plus official tier multipliers.",
+  "model": "deepseek-v4.1-flash",
+  "modelVersion": "DeepSeek-V4.1-Flash-1214",
+  "sources": [
+    {
+      "id": "stepfun_step_plan_pricing",
+      "url": "https://platform.stepfun.com/docs/zh/step-plan/pricing.md",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "Step Plan CN monthly Credit pools: Plus 1,600M / Pro 8,000M / Max 20,000M; legacy Mini 400M and legacy Max 40,000M",
+        "DeepSeek V4.1 Flash monthly cap is 10% of total Credit: 160M / 800M / 2,000M / 40M / 4,000M Credit",
+        "DeepSeek shares the Credit balance with Step models but has an independent model cap",
+        "All Credit plans use peak/off-peak 2x/1x deduction with no legacy exemption"
+      ]
+    },
+    {
+      "id": "stepfun_api_pricing",
+      "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details.md",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "StepFun CN list prices for DeepSeek V4.1 Flash: off-peak cached CNY 0.02/M, input CNY 1.00/M, output CNY 4.00/M",
+        "Peak list price is 2x: cached CNY 0.04/M, input CNY 2.00/M, output CNY 8.00/M",
+        "1M Credit = CNY 1"
+      ]
+    },
+    {
+      "id": "minimax_m_plan_faq",
+      "url": "https://platform.minimax.cn/docs/m-plan/faq",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "M Plan tiers Go/Explore/Build/Scale relative usage 1x/3x/12x/33x",
+        "M Plan deducts API list price worth from shared weekly quota",
+        "All four tiers support DeepSeek V4.1 Flash; Go/Explore/Build DeepSeek consumes weekly quota only with no 5h limit; Scale is weekly-only for all models"
+      ]
+    },
+    {
+      "id": "minimax_m_plan_intro",
+      "url": "https://platform.minimax.cn/docs/m-plan/intro",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "Tier table: Go 1x, Explore 3x, Build 12x, Scale 33x",
+        "Scale tier CNY 1,299/month or CNY 12,990/year",
+        "Go CNY 49/month or CNY 490/year; Explore CNY 119/month or CNY 1,190/year; Build CNY 469/month or CNY 4,690/year"
+      ]
+    },
+    {
+      "id": "minimax_m_plan_off_peak",
+      "url": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "DeepSeek V4.1 Flash follows the official peak/off-peak rule: peak is Mon-Fri 09:00-12:00 and 14:00-18:00 Beijing time, excluding holidays; off-peak is 1x",
+        "Peak price is 2x off-peak price"
+      ]
+    },
+    {
+      "id": "minimax_paygo_cn",
+      "url": "https://platform.minimax.cn/docs/guides/pricing-paygo",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "MiniMax CN M3.1 Flash API prices: cached CNY 0.10/M, input CNY 1.00/M, output CNY 4.00/M",
+        "MiniMax CN DeepSeek-Flash off-peak prices: cached CNY 0.02/M, input CNY 1.00/M, output CNY 4.00/M; peak 2x: CNY 0.04/2.00/8.00"
+      ]
+    },
+    {
+      "id": "minimax_cn_combo_products_monthly",
+      "url": "https://www.minimax.cn/public/api/openplatform/charge/combo/products?biz_line=2&cycle_type=1&resource_package_type=7",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "M Plan monthly prices Go 49 / Explore 119 / Build 469 / Scale 1299 CNY",
+        "Go mentions DeepSeek V4.1 Flash has no 5-hour quota"
+      ]
+    },
+    {
+      "id": "minimax_cn_combo_products_annual",
+      "url": "https://www.minimax.cn/public/api/openplatform/charge/combo/products?biz_line=2&cycle_type=3&resource_package_type=7",
+      "checkedAt": "2026-12-23",
+      "supports": [
+        "M Plan annual prices Go 490 / Explore 1190 / Build 4690 / Scale 12990 CNY"
+      ]
+    },
+    {
+      "id": "x_klarkxy_2026_12_13",
+      "url": "https://x.com/klarkxy",
+      "author": "无能的艾薇娜 (@klarkxy)",
+      "postedAt": "2026-12-13",
+      "checkedAt": "2026-12-24",
+      "evidenceFile": "data/research/evidence/minimax-m-plan-build-deepseek-flash-x-2026-12-13.png",
+      "sha256": "8db0efa82c23ac6b45cb0ab3d9ac4f797973723853c04004668aa29857e25605",
+      "quote": "469的Minimax套餐，使用Deepseek Flash是直接扣周额。缓存命中率99.3%，速度227token/s，API价值约5.21元，约消耗周额2.3%，由此推算周额约为226.5元。根据我之前的数据，Minimax的周额为套餐价值的一半，也就是我469的套餐，周额为234.5元，数据接近，可以认为是可信的。所以Minimax的Deepseek Flash等效于0.5x官方API。",
+      "usageTable": {
+        "hours": ["18", "21", "22"],
+        "rows": [
+          {"hour": "18", "requests": 33, "newInputTokens": 90000, "outputTokens": 84000, "cacheReadTokens": 3890000, "apiCostUsd": 0.076},
+          {"hour": "21", "requests": 121, "newInputTokens": 81000, "outputTokens": 223000, "cacheReadTokens": 44290000, "apiCostUsd": 0.279},
+          {"hour": "22", "requests": 140, "newInputTokens": 734000, "outputTokens": 124000, "cacheReadTokens": 81180000, "apiCostUsd": 0.428}
+        ],
+        "total": {"requests": 294, "newInputTokens": 905000, "outputTokens": 431000, "cacheReadTokens": 129400000, "apiCostUsd": 0.78},
+        "apiCostCny": 5.21,
+        "weeklyUsedPercent": 2.3,
+        "impliedWeeklyQuotaCny": 226.5,
+        "cacheHitRate": 0.993
+      }
+    }
+  ],
+  "officialRules": {
+    "stepPlan": {
+      "creditConversion": "1M Credit = CNY 1",
+      "deepseekMonthlyCapFractionOfPool": 0.1,
+      "sharedBalanceWithStepModels": true,
+      "independentModelCap": true,
+      "peakWindow": "Mon-Fri 09:00-12:00 and 14:00-18:00 Beijing time",
+      "offPeakMultiplier": 1,
+      "peakMultiplier": 2,
+      "legacyExemption": false
+    },
+    "minimaxMPlan": {
+      "quotaMechanism": "Shared weekly quota deducted by API list-price worth",
+      "tiers": [
+        {"tier": "Go", "monthlyCny": 49, "annualCny": 490, "officialUsageMultiplier": 1},
+        {"tier": "Explore", "monthlyCny": 119, "annualCny": 1190, "officialUsageMultiplier": 3},
+        {"tier": "Build", "monthlyCny": 469, "annualCny": 4690, "officialUsageMultiplier": 12},
+        {"tier": "Scale", "monthlyCny": 1299, "annualCny": 12990, "officialUsageMultiplier": 33}
+      ],
+      "fiveHourLimit": "Go/Explore/Build DeepSeek V4.1 Flash consumes weekly quota only with no 5-hour quota limit; Scale has weekly quota only for all models",
+      "deepseekV41FlashSupportedOnAllFourTiers": true,
+      "peakWindow": "Mon-Fri 09:00-12:00 and 14:00-18:00 Beijing time, excluding holidays",
+      "offPeakMultiplier": 1,
+      "peakMultiplier": 2
+    },
+    "pricesCnyPerMTok": {
+      "deepseek-v4.1-flash": {
+        "offPeak": {"cached": 0.02, "input": 1.0, "output": 4.0},
+        "peak": {"cached": 0.04, "input": 2.0, "output": 8.0}
+      },
+      "minimax-m3.1-flash": {
+        "cached": 0.10,
+        "input": 1.0,
+        "output": 4.0
+      }
+    },
+    "standardTokenMix": {"cache": 0.97, "input": 0.025, "output": 0.005},
+    "blendedDeepseekCnyPerMTok": {
+      "offPeak": 0.0644,
+      "peak": 0.1288
+    }
+  },
+  "adoptedMinimaxQuotaAnchor": {
+    "evidence": "2026-12-13 @klarkxy X post: Build CNY 469 plan, DeepSeek Flash is deducted directly from weekly quota; CNY 5.21 API worth consumed about 2.3% weekly quota, implying weekly quota about CNY 226.5; prior data says weekly quota is half the plan price, i.e. CNY 469 * 0.5 = CNY 234.5, values are close and considered credible.",
+    "buildWeeklyQuotaCny": 234.5,
+    "buildMonthlyWorthCny": 938.0,
+    "formula": "Build monthly worth = CNY 469 * 0.5 * 4 weeks = CNY 938; each tier monthly worth = CNY 938 * officialUsageMultiplier / 12; monthly allowance = monthly worth / DeepSeek standard-mix blended price (0.0644 off-peak, 0.1288 peak) / 1e8",
+    "tierMonthlyWorthCny": {
+      "Go": 78.16666666666667,
+      "Explore": 234.5,
+      "Build": 938.0,
+      "Scale": 2579.5
+    },
+    "tierMonthlyWorthToPriceRatio": {
+      "Go": 1.5952380952380953,
+      "Explore": 1.9705882352941178,
+      "Build": 2.0,
+      "Scale": 1.9857582755966127
+    },
+    "equivalentListPriceFraction": 0.5,
+    "equivalentListPriceNote": "Build monthly worth is exactly 2x Build monthly fee (weekly quota half the monthly fee), so DeepSeek Flash is equivalent to 0.5x official API list for that quota; Explore/Scale are ~1.97x/1.99x their prices; Go is 1.60x because official Go 1x vs Build 12x while Build/Go price ratio is 9.57x.",
+    "sensitivityBuildMeasured226_5": {
+      "adopted": false,
+      "buildWeeklyQuotaCny": 226.5,
+      "buildMonthlyWorthCny": 906.0,
+      "tierMonthlyWorthCny": {
+        "Go": 75.5,
+        "Explore": 226.5,
+        "Build": 906.0,
+        "Scale": 2491.5
+      },
+      "valuesYi": {
+        "Go": {"offPeak": 11.724, "peak": 5.862},
+        "Explore": {"offPeak": 35.171, "peak": 17.585},
+        "Build": {"offPeak": 140.683, "peak": 70.342},
+        "Scale": {"offPeak": 386.879, "peak": 193.439}
+      },
+      "note": "2.3% is a one-decimal panel reading; using the author-confirmed half-price quota CNY 234.5 instead avoids the 3.4% rounding gap."
+    },
+    "rejectedM31DerivedAnchor": {
+      "evidenceFile": "minimax-m31-flash-preview-cn-round1-2026-10-01.json",
+      "weeklyUsedPercentStart": 4,
+      "weeklyUsedPercentEnd": 10,
+      "endBucketCumulative": {"input": 835462, "output": 319359, "cacheRead": 22815630, "total": 23970451},
+      "m31EndBucketWorthCny": 4.394461,
+      "impliedGoMonthlyWorthCny": 292.9640666666667,
+      "impliedGoRatioToPrice": 5.978858503401361,
+      "reason": "The 2026-10-01 M3.1 Go measurement implies Go monthly API-worth about CNY 293 (about 6x the CNY 49 fee), conflicting with the 2026-12-13 direct Build DeepSeek Flash measurement and half-price weekly quota rule. The old anchor is not used for the new DeepSeek rows; the six existing M3.1 raw/measured rows are left unchanged.",
+      "previousAdoptedDeepSeekValuesYi": {
+        "Go": {"offPeak": 45.491, "peak": 22.746},
+        "Explore": {"offPeak": 136.474, "peak": 68.237},
+        "Build": {"offPeak": 545.896, "peak": 272.948},
+        "Scale": {"offPeak": 1501.213, "peak": 750.607}
+      }
+    }
+  },
+  "stepPlanCalculations": [
+    {"tier": "Plus", "monthlyCny": 99, "creditM": 1600, "deepseekCapCreditM": 160, "offPeakYi": 24.845, "peakYi": 12.422},
+    {"tier": "Pro", "monthlyCny": 199, "creditM": 8000, "deepseekCapCreditM": 800, "offPeakYi": 124.224, "peakYi": 62.112},
+    {"tier": "Max", "monthlyCny": 399, "creditM": 20000, "deepseekCapCreditM": 2000, "offPeakYi": 310.559, "peakYi": 155.28},
+    {"tier": "Mini (legacy)", "monthlyCny": 49, "creditM": 400, "deepseekCapCreditM": 40, "offPeakYi": 6.211, "peakYi": 3.106},
+    {"tier": "Max 40,000M (legacy)", "monthlyCny": 699, "creditM": 40000, "deepseekCapCreditM": 4000, "offPeakYi": 621.118, "peakYi": 310.559}
+  ],
+  "stepPlanFormula": "round((creditM * 0.10) / (0.0644 * multiplier) / 100, 3) yi; multiplier 1 off-peak, 2 peak",
+  "minimaxMPlanCalculations": [
+    {"tier": "Go", "monthlyCny": 49, "annualCny": 490, "officialUsageMultiplier": 1, "monthlyWorthCny": 78.16666666666667, "offPeakYi": 12.138, "peakYi": 6.069},
+    {"tier": "Explore", "monthlyCny": 119, "annualCny": 1190, "officialUsageMultiplier": 3, "monthlyWorthCny": 234.5, "offPeakYi": 36.413, "peakYi": 18.207},
+    {"tier": "Build", "monthlyCny": 469, "annualCny": 4690, "officialUsageMultiplier": 12, "monthlyWorthCny": 938.0, "offPeakYi": 145.652, "peakYi": 72.826},
+    {"tier": "Scale", "monthlyCny": 1299, "annualCny": 12990, "officialUsageMultiplier": 33, "monthlyWorthCny": 2579.5, "offPeakYi": 400.543, "peakYi": 200.272}
+  ],
+  "confidence": {
+    "stepPlan": "medium on all 10 rows; official absolute Credit caps and list prices, no independent panel measurement for DeepSeek V4.1 Flash",
+    "minimaxMPlan": "medium for Build monthly off-peak/peak (direct 2026-12-13 tweet measurement plus half-price rule); low for Build annual and all Go/Explore/Scale and annual rows (derived via official tier multipliers)"
+  },
+  "workload": "standard for all 26 new rows (standardTokenMix 97%/2.5%/0.5%)",
+  "dataDates": {
+    "stepPlan": "2026-12-23 official (price list checked date)",
+    "minimaxMPlan": "Build monthly off-peak/peak anchors 2026-12-13 sample (tweet date); other 14 rows derived from the corresponding Build band anchor"
+  },
+  "excludedOrUnadopted": [
+    "Existing MiniMax M Plan x M3.1 Flash Preview six rows were not modified.",
+    "The old M3.1-derived Go monthly worth CNY 292.964067 (about 6x fee) was rejected for DeepSeek rows after the 2026-12-13 Build DeepSeek Flash measurement.",
+    "Build measured 2.3% sensitivity (weekly CNY 226.5, 3.4% lower than CNY 234.5 half-price anchor) was not adopted.",
+    "No separate 5-hour-window scenario points were added; these are quota-value comparisons, not observed usage samples."
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "collectedAt": "2026-12-29",
+  "adoptionStatus": "Adopted 2026-12-29 into scripts/build_adopted.py for claude_pro x claude-opus-5.6 (30.46 亿/月, low, derived 1:1 from claude-opus-5.5), claude_pro x claude-sonnet-5.6 (38.26 亿/月, low, derived 1:1 from claude-sonnet-5.5), and metered API rows anthropic_opus56_api / anthropic_sonnet56_api (high, official list prices). The anomalous absolute pool (~$15/5h Opus, ~$187/week Opus-equiv) observed on this suspended third-party account is NOT adopted and is preserved strictly as an anomaly watch pending clean-account verification.",
+  "scopeNote": "Single-account controlled same-day comparison on Claude Pro ($20/month) via headless Claude Code v2.1.358 (--safe-mode --output-format stream-json --verbose, FORCE_PROMPT_CACHING_5M=1 for benchmark runs; interactive judge session used default 1h cache write). Rate-limit utilization readings come directly from Claude Code rate_limit_event.rate_limit_info.unifiedWindows (five_hour and seven_day). The account was a third-party JP-region account that was suspended by Anthropic at ~2026-12-29T11:28Z (~19:28 CST), ~1h after the last benchmark run.",
+  "listPricesVerified": {
+    "source": [
+      "Claude Code v2.1.358 result.modelUsage.<model>.costUSD (1.000x exact closure against 5.5 list prices across all runs)",
+      "data/research/goat-sonnet56-savant15-ergo-cache-write-round1-2026-12-22.json (published 2026-12-22)"
+    ],
+    "claude-opus-5.6": {
+      "input": 4.0,
+      "output": 20.0,
+      "cacheRead": 0.2,
+      "cacheWrite5m": 5.0,
+      "cacheWrite1h": 8.0,
+      "anthropicBlend": 0.419,
+      "matchesOpus55": true
+    },
+    "claude-sonnet-5.6": {
+      "input": 2.0,
+      "output": 10.0,
+      "cacheRead": 0.1,
+      "cacheWrite5m": 2.5,
+      "cacheWrite1h": 4.0,
+      "anthropicBlend": 0.2095,
+      "matchesSonnet55": true
+    }
+  },
+  "sameAccount5hWeightParityRuns": [
+    {
+      "runId": "claude-opus-5-6_high_1798521149",
+      "utc": "2026-12-29T05:12:29Z",
+      "model": "claude-opus-5.6",
+      "effort": "high",
+      "tokens": { "input": 36, "output": 46606, "cacheRead": 1762009, "cacheWrite5m": 144016, "cacheWrite1h": 0, "total": 1952667 },
+      "listWorthUsd": 2.0047458,
+      "fiveHourStart": 0.07,
+      "fiveHourEnd": 0.20,
+      "fiveHourDeltaPp": 13,
+      "sevenDayStart": 0.13,
+      "sevenDayEnd": 0.14,
+      "impliedFiveHourPoolUsd": 15.42
+    },
+    {
+      "runId": "claude-opus-5-6_medium_1798524473",
+      "utc": "2026-12-29T06:07:53Z",
+      "model": "claude-opus-5.6",
+      "effort": "medium",
+      "tokens": { "input": 34, "output": 38001, "cacheRead": 1508362, "cacheWrite5m": 151960, "cacheWrite1h": 0, "total": 1698357 },
+      "listWorthUsd": 1.8216284,
+      "fiveHourStart": 0.73,
+      "fiveHourEnd": 0.86,
+      "fiveHourDeltaPp": 13,
+      "sevenDayStart": 0.18,
+      "sevenDayEnd": 0.19,
+      "impliedFiveHourPoolUsd": 14.01
+    },
+    {
+      "runId": "claude-opus-5-5_high_1798522841",
+      "utc": "2026-12-29T05:40:41Z",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "tokens": { "input": 40, "output": 87052, "cacheRead": 2786610, "cacheWrite5m": 348685, "cacheWrite1h": 0, "total": 3222387 },
+      "listWorthUsd": 4.041947,
+      "fiveHourStart": 0.35,
+      "fiveHourEnd": 0.63,
+      "fiveHourDeltaPp": 28,
+      "sevenDayStart": 0.15,
+      "sevenDayEnd": 0.17,
+      "impliedFiveHourPoolUsd": 14.44
+    },
+    {
+      "runId": "claude-opus-5-5_medium_1798539241",
+      "utc": "2026-12-29T10:14:01Z",
+      "model": "claude-opus-5.5",
+      "effort": "medium",
+      "tokens": { "input": 26, "output": 40461, "cacheRead": 713337, "cacheWrite5m": 121292, "cacheWrite1h": 0, "total": 875116 },
+      "listWorthUsd": 1.5584514,
+      "fiveHourStart": 0.18,
+      "fiveHourEnd": 0.28,
+      "fiveHourDeltaPp": 10,
+      "sevenDayStart": 0.21,
+      "sevenDayEnd": 0.22,
+      "impliedFiveHourPoolUsd": 15.58
+    },
+    {
+      "runId": "aborted/claude-opus-5-5_max_1798507597",
+      "utc": "2026-12-29T01:26:37Z",
+      "model": "claude-opus-5.5",
+      "effort": "max",
+      "listWorthUsd": 3.4260144,
+      "fiveHourStart": 0.79,
+      "fiveHourEnd": 1.05,
+      "fiveHourDeltaPp": 26,
+      "sevenDayStart": 0.10,
+      "sevenDayEnd": 0.12,
+      "impliedFiveHourPoolUsd": 13.18
+    },
+    {
+      "runId": "claude-sonnet-5-6_high_1798521940",
+      "utc": "2026-12-29T05:25:40Z",
+      "model": "claude-sonnet-5.6",
+      "effort": "high",
+      "tokens": { "input": 40, "output": 49289, "cacheRead": 2521894, "cacheWrite5m": 183528, "cacheWrite1h": 0, "total": 2754751 },
+      "listWorthUsd": 1.2039794,
+      "fiveHourStart": 0.22,
+      "fiveHourEnd": 0.34,
+      "fiveHourDeltaPp": 12,
+      "sevenDayStart": 0.14,
+      "sevenDayEnd": 0.15,
+      "impliedFiveHourPoolUsd": 10.03
+    },
+    {
+      "runId": "claude-sonnet-5-5_high_1798523950",
+      "utc": "2026-12-29T05:59:10Z",
+      "model": "claude-sonnet-5.5",
+      "effort": "high",
+      "tokens": { "input": 34, "output": 42626, "cacheRead": 1002654, "cacheWrite5m": 111370, "cacheWrite1h": 0, "total": 1156684 },
+      "listWorthUsd": 0.8050184,
+      "fiveHourStart": 0.64,
+      "fiveHourEnd": 0.72,
+      "fiveHourDeltaPp": 8,
+      "sevenDayStart": 0.18,
+      "sevenDayEnd": 0.18,
+      "impliedFiveHourPoolUsd": 10.06
+    },
+    {
+      "runId": "claude-sonnet-5-5_medium_1798538938",
+      "utc": "2026-12-29T10:08:59Z",
+      "model": "claude-sonnet-5.5",
+      "effort": "medium",
+      "tokens": { "input": 26, "output": 24297, "cacheRead": 557411, "cacheWrite5m": 77905, "cacheWrite1h": 0, "total": 659639 },
+      "listWorthUsd": 0.4935256,
+      "fiveHourStart": 0.13,
+      "fiveHourEnd": 0.18,
+      "fiveHourDeltaPp": 5,
+      "sevenDayStart": 0.21,
+      "sevenDayEnd": 0.21,
+      "impliedFiveHourPoolUsd": 9.87
+    }
+  ],
+  "paritySummary": {
+    "opus56VsOpus55": "1:1 parity on both list price ($0.2/$4/$20, 5m cw $5) and 5h subscription consumption ($14.01-$15.42/5h vs $13.18-$15.58/5h).",
+    "sonnet56VsSonnet55": "1:1 parity on both list price ($0.1/$2/$10, 5m cw $2.5) and 5h subscription consumption ($10.03/5h vs $9.87-$10.06/5h). A second Sonnet 5.6 medium run ($0.5443) overlapped with $1.605 of interactive Opus 5.6 turns in the same 5h window (combined +13pp 5h) and is excluded from the single-model parity table.",
+    "sonnetVsOpusWeight": "Sonnet USD 5h pool (~$10.0/5h) is ~0.67x of Opus (~$14.8/5h), confirming the ~1.5x/USD Sonnet quota weight previously established in claude-pro-sonnet55-maintainer-2026-12-08.json."
+  },
+  "anomalousAbsolutePoolObservation": {
+    "adopted": false,
+    "reasonNotAdopted": "Account was a third-party purchased JP-region Pro account suspended within ~20h of login (~19:28 CST). Cannot distinguish a global late-December Claude Pro quota cut from account-level risk throttling / degraded bucket prior to suspension; also mixed across 4 models (+10pp total). Preserved strictly as an anomaly watch for future verification on a clean personal account.",
+    "closedWindowUtc": "2026-12-29T05:00:00Z..2026-12-29T10:21:00Z",
+    "sevenDayStart": 0.12,
+    "sevenDayEnd": 0.22,
+    "sevenDayDeltaPp": 10,
+    "sevenDayRoundingRangePp": [9, 11],
+    "fiveHourCombinedDeltaPp": 114,
+    "impliedFiveHourWindowsPerWeek": 11.4,
+    "byModel": {
+      "claude-opus-5.6": { "raw": 9940100, "input": 176, "output": 114270, "cacheRead": 9164147, "cacheWrite5m": 295976, "cacheWrite1h": 365531, "actualWorthUsd": 8.5231, "as5mWorthUsd": 7.4265 },
+      "claude-opus-5.5": { "raw": 4097503, "input": 66, "output": 127513, "cacheRead": 3499947, "cacheWrite5m": 469977, "cacheWrite1h": 0, "actualWorthUsd": 5.6004, "as5mWorthUsd": 5.6004 },
+      "claude-sonnet-5.6": { "raw": 3702400, "input": 68, "output": 72420, "cacheRead": 3354500, "cacheWrite5m": 275412, "cacheWrite1h": 0, "actualWorthUsd": 1.7483, "as5mWorthUsd": 1.7483 },
+      "claude-sonnet-5.5": { "raw": 1816323, "input": 60, "output": 66923, "cacheRead": 1560065, "cacheWrite5m": 189275, "cacheWrite1h": 0, "actualWorthUsd": 1.2985, "as5mWorthUsd": 1.2985 }
+    },
+    "totals": {
+      "rawTokens": 19556326,
+      "actualWorthUsd": 17.1703,
+      "as5mWorthUsd": 16.0737,
+      "opusEquivActualWorthUsdAt15xSonnet": 18.6938,
+      "impliedOpusWeeklyPoolUsd": 186.94,
+      "impliedOpusWeeklyPoolRoundingRangeUsd": [169.94, 207.71],
+      "impliedOpusMonthlyYiAnthropicMix": 17.85,
+      "vs20261208Baseline": "About 40% lower weekly pool ($187 vs $300-$319/wk) and ~60% lower 5h window ($15 vs $38-$42/5h) than the 2026-12-08 maintainer Pro baseline."
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "collectedAt": "2026-12-09",
+  "collectionMethod": "Manual capture around 10:38 Beijing time / 02:38Z on 2026-12-09 of the official Command Code GOAT plan page (https://commandcode.ai/docs/plans/goat), the pricing-limits resource page (https://commandcode.ai/docs/resources/pricing-limits), the public pricing page (https://commandcode.ai/pricing), plus /moat and docs/moat. https://commandcode.ai/plans/goat still resolves to /docs/plans/goat. Compared against the 2026-12-08 captures of the same URLs. Every price, limit, estimate and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://commandcode.ai/pricing",
+    "https://commandcode.ai/docs/moat",
+    "https://commandcode.ai/moat"
+  ],
+  "scope": "Command Code GOAT official catalog only. Two catalog movements on 2026-12-09. 1. New paid model 'Muse Ember 1.1' (slug muse-ember-1-1, plan-page id meta/muse-ember-1.1, pricing-limits id muse-ember-1.1), vendor Meta, launchedAt 2026-12-08, distinct from the already-listed paid 'Muse Ember' (slug muse-ember, id meta/muse-ember, launchedAt 2026-11-09). Paid three-part price $0.07 input / $0.35 output / $0.002 cache read per 1M tokens, no cache-write price. GOAT per-model monthly credits $20 (RSC budgetUsd 20, credits column '$$20'). pricing-limits planBudgetUsd / planAllowanceUsd go 6 / goat 20 / pro 30. Official estimated requests 17,700 / 44,200 / 88,500 (5 hours / week / month). The older Muse Ember stays at $0.10 / $0.50 / $0.004 and budgetUsd 20, estimates 10,500 / 26,300 / 52,600. Alongside it, a separate free SKU 'Muse Ember 1.1' (slug muse-ember-1-1-free, id meta/muse-ember-1.1:free) is free until December 15 (deal id muse-ember-1-1-free, discountPercent 100, expires 2026-12-15T00:00:00Z). Billed rates $0 / $0 / $0. Deal details: up to 1000 requests a day per account, resetting at midnight UTC; available to all customers (Go, GOAT, Pro, Max, Ultra, and Team Pro); $1 of credits needed to start a session; on GOAT and Pro applied automatically and free requests do not draw down per-model allowances; 'Zero data retention : the free model runs in a CMD_ZDR=1 session.'; when the free tier ends, switch to the paid muse-ember-1.1. 2. The already-recorded SubQ Savant 1.4 free deal (research file goat-subq-savant-free-round1-2026-12-07.json) changed. On 2026-12-08 the free deal was attached to the same catalog id subquadratic/subq-savant-1.4 (slug subq-savant-1-4), term 'while the free tier lasts', up to 1000 requests a day, and the deal text said the provider may keep prompts and outputs and train on them so it won't run in a CMD_ZDR=1 session. On 2026-12-09 the catalog splits into a free SKU and a paid SKU. The free SKU has slug subq-savant-1-4-free, id subquadratic/subq-savant-1.4:free, pricing-limits id subq-savant-1.4:free, deal id subq-savant-1-4-free, discountPercent 100, term 'until 00:00 UTC on December 13', expires 2026-12-13T00:00:00Z, billed rates $0 / $0 / $0 with listRates remaining $0.10 / $0.50 / $0.01, daily cap '2000 requests a day, per account' (was 1000), and deal text now saying 'Zero data retention : served under CMD_ZDR=1 too.'; it is auto-applied when you pick subq-savant-1.4:free (yesterday: subq-savant-1.4), and 'When the free tier ends : switch to the paid subq-savant-1.4 with /model.' The paid SKU has slug subq-savant-1-4, id subquadratic/subq-savant-1.4, deal $undefined, rates $0.10 / $0.50 / $0.01, budgetUsd 15, credits '$$15', pricing-limits planBudgetUsd / planAllowanceUsd go 6 / goat 15 / pro 25. The official estimated-requests row for 'SubQ Savant 1.4' is 4,410 / 11,000 / 22,100 (on 2026-12-08 that estimates row was Free / Free / Free). The later monthly-credits table row shows $0.10 / $0.50 / $0.01 and $15 (on 2026-12-08 it showed $0.00 / $0.00 / $0.00 and $15). Plan-page counters moved GOAT plan 83 → 87, All plans 114 → 118, Deals 6 → 8, Free 5 → 7. pricing-limits visible counters moved All 116 → 120, Deals 6 → 8, Free 5 → 7. Paid budgetUsd row count 71 → 72, the added paid row being Muse Ember 1.1. /moat landing '[show all 112 models]' → '[show all 116 models]'. GLM-5.3 stays budgetUsd 70. Shared-pool wording unchanged; do not change script constants. A new free stealth preview Crux Alpha is snapshot-only under otherObservations, not a tracked paid quota. Research-only — not adopted.",
+  "previousCapture": {
+    "capturedAt": "2026-12-08",
+    "file": "goat-subq-savant-free-round1-2026-12-07.json",
+    "note": "The immediately preceding official-page capture is the 2026-12-08 snapshot. On that capture there was no Muse Ember 1.1 row of any kind, SubQ Savant 1.4 was one catalog id with a 100% free deal 'while the free tier lasts' and a 1000-requests-a-day cap, and the free stealth models did not include Crux Alpha.",
+    "baselineValues": {
+      "museEmber11": {
+        "present": false,
+        "note": "No 'Muse Ember 1.1' row of any kind (paid or free) existed in the official GOAT catalog on 2026-12-08. The already-listed paid 'Muse Ember' (slug muse-ember, id meta/muse-ember) was the only Muse Ember entry."
+      },
+      "subqSavant14": {
+        "catalogId": "subquadratic/subq-savant-1.4",
+        "dealId": "subq-savant-1-4-free",
+        "term": "while the free tier lasts",
+        "dailyRequests": 1000,
+        "billedRates": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0
+        },
+        "listRates": {
+          "input": 0.1,
+          "output": 0.5,
+          "cacheRead": 0.01
+        },
+        "budgetUsd": 15,
+        "estimatedRequests": {
+          "per5Hours": "Free",
+          "perWeek": "Free",
+          "perMonth": "Free"
+        },
+        "zdrNote": "won't run in a CMD_ZDR=1 session"
+      },
+      "counters": {
+        "planPage": {
+          "goatPlanCount": 83,
+          "allPlansCount": 114,
+          "dealsCount": 6,
+          "freeCount": 5
+        },
+        "pricingLimits": {
+          "allCount": 116,
+          "dealsCount": 6,
+          "freeCount": 5
+        },
+        "paidBudgetUsdRowCount": 71,
+        "moatLandingShowAllModels": 112
+      }
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; no command_code_goat × muse-ember-1-1 row and no command_code_goat × subq-savant-1.4 row in adopted.csv. The existing command_code_goat × muse-ember adopted row is the older Muse Ember (22.523 亿) and is not changed. Adding or updating adopted rows requires scripts/build_adopted.py and is left to maintainer review.",
+  "observed": {
+    "paidModels": [
+      {
+        "name": "Muse Ember 1.1",
+        "slug": "muse-ember-1-1",
+        "idVariants": {
+          "planPageId": "meta/muse-ember-1.1",
+          "apiId": "meta/muse-ember-1.1",
+          "pricingLimitsId": "muse-ember-1.1"
+        },
+        "vendor": "Meta",
+        "category": "opensource",
+        "blurb": "multimodal reasoning for conversational and agentic work",
+        "launchedAt": "2026-12-08",
+        "minPlanName": "Go",
+        "contextWindow": 1048576,
+        "reasoning": true,
+        "vision": true,
+        "deal": null,
+        "dealNote": "The plan-page RSC deal object for this paid row is unpublished ($undefined). The free SKU meta/muse-ember-1.1:free is a separate catalog entry and carries its own deal, recorded under observed.freeTierChanges.",
+        "threePartPrice": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 0.07,
+          "outputPerMTokUsd": 0.35,
+          "cachedReadPerMTokUsd": 0.002,
+          "cacheWritePerMTokUsd": null,
+          "cacheWriteNote": "cacheWriteCost is unpublished on the plan-page RSC payload ($undefined). The rendered models table shows an em dash in the cache-write column.",
+          "listRates": {
+            "inputPerMTokUsd": 0.07,
+            "outputPerMTokUsd": 0.35,
+            "cachedReadPerMTokUsd": 0.002,
+            "source": "plan-page and pricing-limits tiers[].listRates, transcribed as published"
+          }
+        },
+        "rscExtraCostFields": {
+          "blendedCostPerMTok": 0.14,
+          "agentLoopInputPerMTok": 0.0224,
+          "note": "Additional per-MTok cost fields present in the plan-page RSC payload for this model, transcribed as published. No blended price is derived or adopted here."
+        },
+        "monthlyCredits": {
+          "goatBudgetUsd": 20,
+          "creditsColumnDisplay": "$20",
+          "rscBudgetUsdNote": "RSC budgetUsd 20; the RSC credits field renders '$$20' and the models-table credits column shows '$20'."
+        },
+        "pricingLimitsPlanBudgetUsd": {
+          "go": 6,
+          "goat": 20,
+          "pro": 30
+        },
+        "pricingLimitsPlanAllowanceUsd": {
+          "go": 6,
+          "goat": 20,
+          "pro": 30
+        },
+        "pageRequestShape": {
+          "inputTokens": 800,
+          "outputTokens": 200,
+          "cacheReadTokens": 50000
+        },
+        "pageRequestEstimate": {
+          "per5Hours": 17700,
+          "perWeek": 44200,
+          "perMonth": 88500,
+          "note": "Official estimated-requests table on the GOAT plan page, transcribed as published. This file does not recompute them from the three-part price and does not use them to derive an adopted allowance."
+        },
+        "distinctFromOlderMuseEmber": {
+          "olderName": "Muse Ember",
+          "olderSlug": "muse-ember",
+          "olderId": "meta/muse-ember",
+          "olderLaunchedAt": "2026-11-09",
+          "olderPrices": {
+            "input": 0.1,
+            "output": 0.5,
+            "cacheRead": 0.004
+          },
+          "olderBudgetUsd": 20,
+          "olderEstimates": {
+            "per5Hours": 10500,
+            "perWeek": 26300,
+            "perMonth": 52600
+          },
+          "note": "The older paid 'Muse Ember' row is still present and unchanged. It is a separate catalog entry from Muse Ember 1.1, with its own slug, id and launch date."
+        }
+      }
+    ],
+    "freeTierChanges": [
+      {
+        "name": "Muse Ember 1.1",
+        "changeType": "new free SKU",
+        "slug": "muse-ember-1-1-free",
+        "id": "meta/muse-ember-1.1:free",
+        "pricingLimitsId": "muse-ember-1.1:free",
+        "deal": {
+          "id": "muse-ember-1-1-free",
+          "label": "Free",
+          "discountPercent": 100,
+          "term": "until December 15",
+          "expires": "2026-12-15T00:00:00Z"
+        },
+        "billedRates": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0
+        },
+        "renderedRow": {
+          "nameAsPublished": "Muse Ember 1.1 Free Until December 15",
+          "input": "Free",
+          "output": "Free",
+          "cachedRead": "Free"
+        },
+        "dailyRequests": 1000,
+        "dailyRequestReset": "resets at midnight UTC",
+        "zdr": "Zero data retention : the free model runs in a CMD_ZDR=1 session.",
+        "availability": "Available to all customers: Go, GOAT, Pro, Max, Ultra, and Team Pro. Need to have $1 of credits in your account to start a session.",
+        "goatAndPro": "On GOAT and Pro: applied automatically. Free requests cost $0, so they don't draw down your per-model allowances.",
+        "whenFreeTierEnds": "switch to the paid muse-ember-1.1"
+      },
+      {
+        "name": "SubQ Savant 1.4",
+        "changeType": "free-tier update and SKU split",
+        "previous": {
+          "capturedAt": "2026-12-08",
+          "catalogId": "subquadratic/subq-savant-1.4",
+          "slug": "subq-savant-1-4",
+          "dealId": "subq-savant-1-4-free",
+          "term": "while the free tier lasts",
+          "dailyRequests": 1000,
+          "billedRates": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0
+          },
+          "listRates": {
+            "input": 0.1,
+            "output": 0.5,
+            "cacheRead": 0.01
+          },
+          "estimatedRequests": {
+            "per5Hours": "Free",
+            "perWeek": "Free",
+            "perMonth": "Free"
+          },
+          "zdrNote": "won't run in a CMD_ZDR=1 session",
+          "note": "One catalog id carried the free deal on 2026-12-08; the provider may keep prompts and outputs and train on them."
+        },
+        "currentFreeSku": {
+          "slug": "subq-savant-1-4-free",
+          "id": "subquadratic/subq-savant-1.4:free",
+          "pricingLimitsId": "subq-savant-1.4:free",
+          "deal": {
+            "id": "subq-savant-1-4-free",
+            "discountPercent": 100,
+            "term": "until 00:00 UTC on December 13",
+            "expires": "2026-12-13T00:00:00Z"
+          },
+          "dailyRequests": 2000,
+          "dailyRequestNote": "2000 requests a day, per account",
+          "billedRates": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0
+          },
+          "listRates": {
+            "input": 0.1,
+            "output": 0.5,
+            "cacheRead": 0.01
+          },
+          "zdr": "Zero data retention : served under CMD_ZDR=1 too.",
+          "autoAppliedWhen": "auto-applied when you pick subq-savant-1.4:free",
+          "whenFreeTierEnds": "When the free tier ends : switch to the paid subq-savant-1.4 with /model."
+        },
+        "currentPaidSku": {
+          "slug": "subq-savant-1-4",
+          "id": "subquadratic/subq-savant-1.4",
+          "deal": null,
+          "dealNote": "The plan-page RSC deal object for the paid row is unpublished ($undefined).",
+          "rates": {
+            "input": 0.1,
+            "output": 0.5,
+            "cacheRead": 0.01
+          },
+          "budgetUsd": 15,
+          "creditsColumnDisplay": "$15",
+          "planBudgetUsd": {
+            "go": 6,
+            "goat": 15,
+            "pro": 25
+          },
+          "planAllowanceUsd": {
+            "go": 6,
+            "goat": 15,
+            "pro": 25
+          },
+          "estimatedRequests": {
+            "per5Hours": 4410,
+            "perWeek": 11000,
+            "perMonth": 22100,
+            "note": "Official estimated-requests row for 'SubQ Savant 1.4', transcribed as published. On 2026-12-08 the same row published Free / Free / Free."
+          },
+          "monthlyCreditsRow": {
+            "input": "$0.10",
+            "output": "$0.50",
+            "cacheRead": "$0.01",
+            "credits": "$15",
+            "note": "The later monthly-credits table row shows $0.10 / $0.50 / $0.01 and $15; on 2026-12-08 it showed $0.00 / $0.00 / $0.00 and $15."
+          }
+        },
+        "renderedFreeRow": {
+          "nameAsPublished": "SubQ Savant 1.4 Free Until 00:00 UTC on December 13",
+          "input": "$0.10 Free",
+          "output": "$0.50 Free",
+          "cachedRead": "$0.01 Free"
+        }
+      }
+    ]
+  },
+  "notAdopted": {
+    "reason": "Research-only. No adopted.csv change. The older command_code_goat × muse-ember row stays. There is no adopted row for Muse Ember 1.1 or SubQ Savant 1.4. Free-tier daily request caps and expiry timestamps are transcribed, not converted into a monthly token allowance.",
+    "scriptsChangeRequired": false,
+    "adoptedValueWouldChange": false
+  },
+  "otherObservations": [
+    {
+      "topic": "Free stealth preview Crux Alpha, snapshot only",
+      "observation": "New free stealth preview Crux Alpha (slug crux-alpha-free, id stealth/crux-alpha:free, vendor Stealth, 1M context, launchedAt 2026-12-07). Deal id crux-alpha-free, 100% off, term 'while the stealth preview lasts', up to 400 requests a day per account, billed $0. Not routed under ZDR; the provider may keep prompts and outputs and train on them. /pricing adds 'Free on Crux Alpha'.",
+      "note": "Same convention as the earlier free stealth preview Tinsel Alpha: snapshot only, not a paid quota record, no adopted row."
+    },
+    {
+      "topic": "Counters",
+      "observation": "docs/plans/goat GOAT plan 83 → 87, All plans 114 → 118, Deals 6 → 8, Free 5 → 7. pricing-limits All 116 → 120, Deals 6 → 8, Free 5 → 7. Paid budgetUsd rows 71 → 72. /moat landing '[show all 112 models]' → '[show all 116 models]'.",
+      "note": "The +4 catalog entries are Muse Ember 1.1 paid, Muse Ember 1.1 free, Crux Alpha free, and the separated SubQ Savant 1.4 free SKU. Recorded only."
+    },
+    {
+      "topic": "/pricing changelog and feature list",
+      "observation": "/pricing visible changelog now includes 'FEAT Turn thinking off for MiMo V2.6 Pro, Pro UltraSpeed and Flash with /effort off' and 'FEAT Go plan updates'. Feature lists add 'Free on Crux Alpha' and 'Free on Muse Ember 1.1'. SubQ Savant 1.4 effective-usage wording changed from 'Requests cost no credits while the free tier lasts' to 'Requests cost no credits until 00:00 UTC on December 13'. Muse Ember 1.1 effective usage: 'Requests cost no credits until December 15'.",
+      "note": "Product changelog lines are not themselves a quota change. The quota facts are taken from the plan page and pricing-limits deal details."
+    },
+    {
+      "topic": "Older Muse Ember and GLM-5.3 unchanged; shared pool unchanged",
+      "observation": "Older Muse Ember remains $0.10 / $0.50 / $0.004, budgetUsd 20. GLM-5.3 remains budgetUsd 70. Shared-pool wording still includes 'up to $100'. The extractor's Jev 1.14.0 rates field only changed an internal RSC pointer index ($1c:props:rows:69:rates → $1c:props:rows:70:rates) because a row was inserted; this is not a price change.",
+      "note": "Script constant for the GOAT shared pool is left to upstream."
+    },
+    {
+      "topic": "MOAT",
+      "observation": "docs/moat lists Crux Alpha Free, Muse Ember 1.1 Free Until December 15, and SubQ Savant 1.4 Free Until 00:00 UTC on December 13. MOAT membership still has no repository channel.",
+      "note": "Recorded only."
+    }
+  ],
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no per-model token allowance and no adopted value. All numbers are transcribed as published. Official request estimates are recorded as published and are not used to derive an adopted allowance.",
+  "relatedFiles": [
+    "goat-muse-ember-round1-2026-11-10.json",
+    "goat-subq-savant-free-round1-2026-12-07.json",
+    "goat-inkling-m4-savant-round1-2026-12-04.json"
+  ],
+  "confidence": "medium",
+  "confidenceNote": "Official Command Code GOAT plan page, pricing-limits page and /pricing captured on 2026-12-09 and compared with the 2026-12-08 captures. Medium because free-tier promotions publish an end timestamp but can still change, and because the paid Muse Ember 1.1 row and its free SKU are separate catalog entries.",
+  "basis": "official"
+}

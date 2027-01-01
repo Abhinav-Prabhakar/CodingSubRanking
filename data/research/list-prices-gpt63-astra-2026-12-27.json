@@ -1,0 +1,18 @@
+{
+  "collectedAt": "2026-12-27",
+  "sourceType": "official pricing page",
+  "scope": "2026-12-27 官方按量标价新增 GPT-6.3 Astra（2026-12-11 发布，维持 GPT-6.2 Astra 的短上下文标准标价 $0.40/$8/$40，标准负载混合价 $0.788/MTok），供 compute.py 标价混合比使用。",
+  "models": [
+    {
+      "model": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "input": 8.0,
+      "cachedInput": 0.4,
+      "output": 40.0,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "checkedAt": "2026-12-27",
+      "note": "GPT-6.3 Astra（2026-12-11 发布，https://openai.com/index/introducing-gpt-6-3-astra/）短上下文（≤272K）标准速度标价：未命中输入 $8/M、缓存读 $0.40/M、输出 $40/M（30m 缓存写 $10/M、12h 缓存写 $20/M；>272K 长上下文 $16/$0.80/$60；Fast 模式 2×；Batch 0.5×）。与 GPT-6.2 Astra 标价持平；标准负载（97% 缓存 / 2.5% 输入 / 0.5% 输出）混合价 $0.788/MTok。"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "collectedAt": "2026-12-30",
+  "sourceType": "existing adopted constants and archived pricing evidence",
+  "scope": "2026-12-30 补录早期 GPT-6 系列（gpt-6-astra / gpt-6.1-sol / gpt-6-sol / gpt-6-luna）已在 build_adopted.py 采用的三段标价，加入 LIST_PRICE_FILES 使 compute.py 在 derived/points.json 挂载 list_price 与 list_blended_usd_per_mtok（供网页缓存命中率重算、CLI 详情展示及下游消费；不新增按量 API 行）。",
+  "models": [
+    {
+      "model": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "input": 10.0,
+      "cachedInput": 1.0,
+      "output": 50.0,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "checkedAt": "2026-11-21",
+      "note": "与 build_adopted.py 的 GPT6_ASTRA_LIST=(1.0, 10.0, 50.0) 一致（标准负载混合价 $1.47/MTok）；详见 chatgpt-astra-quota-round8-2026-09-11.json、local-samples-round3-2026-11-21.json、official-gpt-62-astra-sol-api-2026-11-19.json。"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "vendor": "OpenAI",
+      "input": 2.0,
+      "cachedInput": 0.1,
+      "output": 10.0,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "checkedAt": "2026-11-21",
+      "note": "与 build_adopted.py 的 GPT61_SOL_LIST=(0.1, 2.0, 10.0) 一致（cached=输入 5%，标准负载混合价 $0.197/MTok；cache write $2.50/MTok 不进标准负载）；与 learn.chatgpt.com credits 2.5/50/250 ÷ 25 一致，详见 chatgpt-gpt61sol-plus-round3-2026-09-30.json、local-samples-round1-2026-11-09.json、official-gpt-62-astra-sol-api-2026-11-19.json。"
+    },
+    {
+      "model": "gpt-6-sol",
+      "vendor": "OpenAI",
+      "input": 2.0,
+      "cachedInput": 0.2,
+      "output": 10.0,
+      "currency": "USD",
+      "source": "data/research/chatgpt-gpt6sol-plus-round1-2026-09-24.json",
+      "checkedAt": "2026-10-01",
+      "note": "与 build_adopted.py 的 GPT6_SOL_LIST=(0.2, 2.0, 10.0) 一致（标准负载混合价 $0.294/MTok）；$2/$10 源自 AA 标价存档（scores-gpt6sol-round1-2026-09-24.json），cached $0.20 经 2026-10-01 维护者确认（chatgpt-gpt61sol-plus-round3-2026-09-30.json）。"
+    },
+    {
+      "model": "gpt-6-luna",
+      "vendor": "OpenAI",
+      "input": 0.1,
+      "cachedInput": 0.01,
+      "output": 0.5,
+      "currency": "USD",
+      "source": "data/research/goat-opencode-catalogs-round3-2026-09-30.json",
+      "checkedAt": "2026-09-30",
+      "note": "与 build_adopted.py 的 GPT6_LUNA_LIST=(0.01, 0.1, 0.5) 一致（短上下文 ≤272K，标准负载混合价 $0.0147/MTok；cache write $0.125/MTok 不进标准负载）；与 OpenCode Go、Command Code GOAT 官方价表及 scores-gpt6luna-round1-2026-09-26.json 一致。"
+    }
+  ]
+}

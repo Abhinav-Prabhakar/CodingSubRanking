@@ -1,0 +1,350 @@
+{
+  "collectedAt": "2026-12-20",
+  "adoptionStatus": "Adopted 2026-12-20 in scripts/build_adopted.py for post-2026-12-05 Google AI Ultra 5x and Ultra 20x (Gemini 4 Neon on 94% geminiTokenMix and Gemini 4 Helium on 90% geminiHeliumTokenMix): google_ai_ultra_5x_us x gemini-4-neon 56.29 -> 59.56 亿/月 (high, 352.39pp across 2 accounts, $567.33/week), google_ai_ultra_5x_us x gemini-4-helium 86.65 -> 91.69 亿/月 (medium), google_ai_ultra_20x_us x gemini-4-neon 183.91 -> 239.95 亿/月 (medium -> high, 200pp across 2 consecutive 100% weekly depletions, $2,285.53/week = 4.03x Ultra 5x), google_ai_ultra_20x_us x gemini-4-helium 283.11 -> 369.38 亿/月 (low -> medium, now corroborated directly on Ultra 20x by 25m/5h Helium-mixed exact API delta). Google AI Pro x Neon/Helium kept unchanged pending post-2026-12-05 Pro samples.",
+  "scopeNote": "Sanitized single-maintainer audit (2026-12-05 13:51:55 PT through 2026-12-20 00:29:51 PT) across all 6 local Antigravity roots (3 T3Code Antigravity ACP instances + Antigravity Desktop IDE + Antigravity CLI + 1 secondary local Antigravity CLI profile; 84,928 Gemini calls, 0 cross-root duplicates, pure local subscription usage confirmed by maintainer). Establishes that (1) on 2026-12-05 between 01:06 and 13:51 PT, Google simultaneously re-anchored all three accounts' weekly reset cycles and shifted Ultra 5x (+5.8%, $536.15 -> $567.33/wk) and Ultra 20x (+30.5%, $1,751.72 -> $2,285.53/wk), restoring an exact 4.0x Ultra 20x : Ultra 5x ratio (4.03x full-cycle pool, 3.96x simultaneous 25-minute floating-point delta) vs the pre-12-05 3.27x; (2) within both tiers, Weekly : 5h is exactly 4.0000x (4.000000x on Ultra 5x, 3.999987x on Ultra 20x); (3) flat 1:2 Helium shared-pool billing ($0.075/$1.50/$7.50 vs Neon $0.15/$3/$15, no >200k 2x multiplier) holds on both Ultra 5x (69.6% Helium 25m delta) and Ultra 20x (27.4% Helium 25m delta); and (4) session-length-controlled cache telemetry across 2,908 Helium calls / 481.7M raw confirms Helium plateaus at ~90.9%-91.4% cache share vs ~95.6%-95.8% for Neon in long sessions, validating the 90/9.5/0.5 geminiHeliumTokenMix tier. All account identifiers, emails, display names, local paths, session IDs, session titles, and project names are omitted; screenshots are not committed.",
+  "method": {
+    "telemetrySource": "All 6 local Antigravity SQLite conversation roots (gen_metadata + steps.metadata protobuf fields), globally deduplicated by provider response ID (84,928 Gemini calls since 2026-12-05, 0 cross-root duplicates, 0 empty response IDs). Verified protobuf output_tokens (field 3) == thinking_tokens (field 9) + visible_output_tokens (field 10), matching transcript.jsonl output_tokens identically. Separate third-party Claude & GPT pool calls excluded.",
+    "accountAttribution": "Call-level attribution via applyAuthResult timestamps across all ACP and CLI log files (correctly separating CLI sessions on Account A during 2026-12-11 06:41 - 12-17 21:51 PT from Account E before/after, isolating a 10-minute auth switch on Account A's ACP instance on 2026-12-19 06:17-06:27 PT, and incorporating Account A's separate secondary local Antigravity CLI profile confirmed by identical second-level HTTP 429 reset timestamps).",
+    "quotaSource": "Server HTTP 429 ResourceExhausted weekly reset countdowns (to the second), maintainer dashboard screenshot at 2026-12-20 00:30 PT (Account A 0% remaining / 18h46m reset; Account B 88% weekly / 84% 5h; Account E 92% weekly / 95% 5h), and two exact floating-point API usageLimits snapshots 25 minutes apart at 2026-12-20 00:04:45-00:04:51 PT and 2026-12-20 00:29:45-00:29:51 PT. Live in-progress delta windows filter by step completion timestamp (steps.metadata field 7) to exclude in-flight requests.",
+    "regimeChangeEvidence": "Pre-2026-12-05 round6 screenshots at 2026-12-05 01:06 PT showed weekly resets locked at Dec 7 22:04 PT (Account A), Dec 8 02:06 PT (Account B), and Dec 8 ~01:39 PT (Account E). All three accounts simultaneously re-anchored on Dec 5-6 to Dec 12 13:51:55 PT (Account E), Dec 12 19:43:57 PT (Account B), and Dec 13 19:16:54 PT (Account A). Because pre-12-05 and post-12-05 reflect distinct quota regimes (especially +30.5% on Ultra 20x), post-12-05 adopted pools do not mix pre-12-05 segments.",
+    "pricesPerMtok": {
+      "gemini-4-neon": { "cacheRead": 0.15, "input": 3.0, "output": 15.0, "cacheWrite": 0 },
+      "gemini-4-helium": { "cacheRead": 0.075, "input": 1.5, "output": 7.5, "cacheWrite": 0 },
+      "gemini-4-hydrogen": { "cacheRead": 0.075, "input": 1.5, "output": 7.5, "cacheWrite": 0 },
+      "gemini-4-carbon": { "cacheRead": 0.2, "input": 4.0, "output": 20.0, "cacheWrite": 0, "note": "Regular post-2026-12-01 list pricing." },
+      "gemini-3.5-flash-lite": { "cacheRead": 0.03, "input": 0.3, "output": 2.5, "cacheWrite": 0 }
+    },
+    "round7AccountIsolationErratum": "Cross-checking local logs confirmed round7 Sample C (Account B) was 100% pure ($303.9473 reproduced to the fourth decimal). However, round7's method.accountIsolation note erroneously attributed all CLI logs to Account E: CLI actually authenticated as Account A (round7 Sample D) during 2026-12-11 06:41 - 12-17 21:51 PT (241 calls / $31.55 inside round7's window), Account A's primary ACP root briefly logged into Account E for 10 minutes on 2026-12-19 06:17-06:27 PT (27 calls / $1.13), and Account A also used a separate secondary local Antigravity CLI profile ($173.41 in W1, $149.18 in W2). Sample C and the 90% Helium cache finding are unaffected."
+  },
+  "exactFloatingPointDeltas_20261220": {
+    "description": "Two exact floating-point usageLimits readings 25.0 minutes apart (2026-12-20 00:04:45-51 PT -> 00:29:45-51 PT, paired with maintainer 00:30 PT dashboard screenshot) on pure local traffic with zero errored calls.",
+    "ultra5xAccountB": {
+      "deltaWindowPt": "2026-12-20 00:04:45 -> 00:29:45",
+      "fiveHourBeforePct": 3.421354,
+      "fiveHourAfterPct": 16.090858,
+      "fiveHourDeltaPp": 12.669504,
+      "weeklyBeforePct": 8.423424,
+      "weeklyAfterPct": 11.590803,
+      "weeklyDeltaPp": 3.167379,
+      "exactWeeklyTo5hRatio": 4.0,
+      "deltaCompletedCalls": 274,
+      "deltaRawTokens": 57800048,
+      "deltaWorthUsd": 18.78196,
+      "deltaNeonWorthUsd": 5.709103,
+      "deltaHeliumWorthUsd": 13.072857,
+      "deltaHeliumWorthShare": 0.696,
+      "implied5hWorthUsd": 148.25,
+      "impliedWeekWorthUsd": 592.98,
+      "counterfactuals": {
+        "ifHeliumPricedAtNeonRate_weekUsd": 1005.63,
+        "if2xOver200kContext_weekUsd": 904.22
+      },
+      "fullFiveHourTo0029": {
+        "rangePt": "2026-12-19 23:20:19 -> 2026-12-20 00:29:45",
+        "usedPctExact": 16.090858,
+        "calls": 336,
+        "rawTotal": 64402683,
+        "worthUsd": 23.890745,
+        "heliumWorthShare": 0.6227,
+        "implied5hWorthUsd": 148.47,
+        "impliedWeekAt4xUsd": 593.9
+      }
+    },
+    "ultra20xAccountE": {
+      "deltaWindowPt": "2026-12-20 00:04:51 -> 00:29:51",
+      "fiveHourBeforePct": 1.103848,
+      "fiveHourAfterPct": 4.934388,
+      "fiveHourDeltaPp": 3.83054,
+      "weeklyBeforePct": 7.182509,
+      "weeklyAfterPct": 8.140147,
+      "weeklyDeltaPp": 0.957638,
+      "exactWeeklyTo5hRatio": 3.999987,
+      "deltaCompletedCalls": 227,
+      "deltaRawTokens": 31408254,
+      "deltaWorthUsd": 22.476702,
+      "deltaNeonWorthUsd": 16.319192,
+      "deltaHeliumWorthUsd": 6.15751,
+      "deltaHeliumWorthShare": 0.274,
+      "implied5hWorthUsd": 586.78,
+      "impliedWeekWorthUsd": 2347.1,
+      "ratioVsUltra5xSimultaneous25m": 3.958,
+      "counterfactuals": {
+        "ifHeliumPricedAtNeonRate_weekUsd": 2990.35,
+        "if2xOver200kContext_weekUsd": 2855.99
+      },
+      "fullFiveHourTo0029": {
+        "rangePt": "2026-12-19 23:52:02 -> 2026-12-20 00:29:51",
+        "usedPctExact": 4.934388,
+        "calls": 317,
+        "rawTotal": 47301177,
+        "worthUsd": 29.099893,
+        "heliumWorthShare": 0.2445,
+        "implied5hWorthUsd": 589.74,
+        "impliedWeekAt4xUsd": 2358.95
+      }
+    }
+  },
+  "ultra5xPostDec5Segments": {
+    "planId": "google_ai_ultra_5x_us",
+    "priceUsd": 99.99,
+    "adoptedCompletedSegments": {
+      "accountB_W1_1205": {
+        "label": "Ultra 5x Account B Week 1 (100% HTTP 429 full weekly depletion)",
+        "callRangePt": "2026-12-05 19:44:00 - 2026-12-07 11:21:55",
+        "firstWeekly429Pt": "2026-12-07 11:22:26",
+        "weeklyResetConfirmedPt": "2026-12-12 19:43:57",
+        "weekPp": 100.0,
+        "calls": 7494,
+        "sessions": 153,
+        "cacheRead": 1548962003,
+        "input": 70393376,
+        "output": 8465114,
+        "rawTotal": 1627820493,
+        "cacheShare": 0.9516,
+        "hitRate": 0.9565,
+        "listWorthUsd": 570.501138,
+        "impliedWeekWorthUsd": 570.5,
+        "errCallsIncluded": 8,
+        "errWorthUsd": 0.651206,
+        "byModel": {
+          "neon": { "calls": 7494, "cacheRead": 1548962003, "input": 70393376, "output": 8465114, "worthUsd": 570.501138 }
+        }
+      },
+      "accountA_W1_1206": {
+        "label": "Ultra 5x Account A Week 1 (100% HTTP 429 full weekly depletion)",
+        "callRangePt": "2026-12-08 08:20:26 - 2026-12-12 15:49:48",
+        "firstWeekly429Pt": "2026-12-12 15:50:05",
+        "weeklyResetConfirmedPt": "2026-12-13 19:16:54",
+        "weekPp": 100.0,
+        "calls": 7148,
+        "sessions": 150,
+        "cacheRead": 1599115590,
+        "input": 66805293,
+        "output": 7801804,
+        "rawTotal": 1673722687,
+        "cacheShare": 0.9554,
+        "hitRate": 0.9599,
+        "listWorthUsd": 557.310277,
+        "impliedWeekWorthUsd": 557.31,
+        "errCallsIncluded": 5,
+        "errWorthUsd": 0.359281,
+        "byModel": {
+          "neon": { "calls": 7148, "cacheRead": 1599115590, "input": 66805293, "output": 7801804, "worthUsd": 557.310277 }
+        }
+      },
+      "accountB_W2_round7": {
+        "label": "Ultra 5x Account B Week 2 (round7 Sample C, exact API 52.392972%)",
+        "callRangePt": "2026-12-12 19:44:15 - 2026-12-19 09:38:11",
+        "quotaCheckedAtPt": "2026-12-19 17:34:27",
+        "weeklyResetConfirmedPt": "2026-12-19 19:43:55",
+        "weekPp": 52.392972,
+        "calls": 3747,
+        "sessions": 96,
+        "cacheRead": 686889901,
+        "input": 44527388,
+        "output": 5965734,
+        "rawTotal": 737383023,
+        "cacheShare": 0.9315,
+        "hitRate": 0.9391,
+        "listWorthUsd": 303.947252,
+        "impliedWeekWorthUsd": 580.13,
+        "errCallsIncluded": 105,
+        "errWorthUsd": 9.638257,
+        "byModel": {
+          "neon": { "calls": 3280, "cacheRead": 610131322, "input": 36207127, "output": 5443451, "worthUsd": 281.792844 },
+          "helium": { "calls": 467, "cacheRead": 76758579, "input": 8320261, "output": 522283, "worthUsd": 22.154407 }
+        }
+      },
+      "accountA_W2_1213": {
+        "label": "Ultra 5x Account A Week 2 (100% HTTP 429 full depletion + 2026-12-20 00:30 PT dashboard 0% remaining)",
+        "callRangePt": "2026-12-14 03:51:59 - 2026-12-19 19:24:36",
+        "firstWeekly429Pt": "2026-12-19 19:25:22",
+        "weeklyResetConfirmedPt": "2026-12-20 19:16:55",
+        "weekPp": 100.0,
+        "calls": 4987,
+        "sessions": 219,
+        "cacheRead": 932849542,
+        "input": 96790766,
+        "output": 9848300,
+        "rawTotal": 1039488608,
+        "cacheShare": 0.8974,
+        "hitRate": 0.906,
+        "listWorthUsd": 567.471034,
+        "impliedWeekWorthUsd": 567.47,
+        "post429TailExcluded": { "calls": 21, "worthUsd": 3.81 },
+        "errCallsIncluded": 82,
+        "errWorthUsd": 17.111114,
+        "byModel": {
+          "neon": { "calls": 4795, "cacheRead": 906091789, "input": 92859095, "output": 9495119, "worthUsd": 556.917838 },
+          "helium": { "calls": 173, "cacheRead": 26093670, "input": 3658164, "output": 343811, "worthUsd": 10.022854 },
+          "hydrogen": { "calls": 19, "cacheRead": 664083, "input": 273507, "output": 9370, "worthUsd": 0.530342 }
+        }
+      }
+    },
+    "corroboratingLiveSegmentNotWeighted": {
+      "accountB_W3_live": {
+        "label": "Ultra 5x Account B Week 3 live in-progress (exact API 11.590803% + screenshot 88% remaining)",
+        "callRangePt": "2026-12-19 19:49:25 - 2026-12-20 00:29:33",
+        "weekPp": 11.590803,
+        "calls": 979,
+        "rawTotal": 187487087,
+        "listWorthUsd": 69.08666,
+        "neonWorthUsd": 46.637604,
+        "heliumWorthUsd": 22.449056,
+        "impliedWeekWorthUsd": 596.05
+      }
+    },
+    "adoptedCalculation": {
+      "basis": "Percentage-point weighted pool of 4 completed post-2026-12-05 segments across 2 independent Ultra 5x accounts (352.392972pp; 98.37% Neon worth, 1.61% Helium, 0.03% Hydrogen; segment CV 1.6%)",
+      "totalPp": 352.392972,
+      "totalCalls": 23376,
+      "totalRawTokens": 5078414811,
+      "totalWorthUsd": 1999.229702,
+      "weekWorthUsd": 567.32962,
+      "neon94WeekTokens": 1489054115,
+      "neon94MonthTokens": 5956216461,
+      "neon94StoredYi": 59.56,
+      "neon94RealUsdPerMtok": 0.016788113,
+      "helium90WeekTokens": 2292240880,
+      "helium90MonthTokens": 9168963521,
+      "helium90StoredYi": 91.69,
+      "helium90RealUsdPerMtok": 0.010905224,
+      "sensitivities": {
+        "withLiveW3_363_98pp_weekWorthUsd": 568.24,
+        "withLiveW3_neon94Yi": 59.66,
+        "withLiveW3_helium90Yi": 91.84,
+        "excludingErroredCalls_weekWorthUsd": 559.45,
+        "excludingErroredCalls_neon94Yi": 58.73,
+        "priorPreDec5Benchmark_208pp_weekWorthUsd": 536.15,
+        "priorPreDec5Benchmark_neon94Yi": 56.29,
+        "priorPreDec5Benchmark_helium90Yi": 86.65
+      }
+    }
+  },
+  "ultra20xPostDec5Segments": {
+    "planId": "google_ai_ultra_20x_us",
+    "priceUsd": 199.99,
+    "adoptedCompletedSegments": {
+      "accountE_W1_1205": {
+        "label": "Ultra 20x Account E Week 1 (100% HTTP 429 full weekly depletion)",
+        "callRangePt": "2026-12-05 13:52:00 - 2026-12-10 19:20:42",
+        "firstWeekly429Pt": "2026-12-10 19:20:50",
+        "weeklyResetConfirmedPt": "2026-12-12 13:51:55",
+        "weekPp": 100.0,
+        "calls": 24774,
+        "sessions": 392,
+        "cacheRead": 5820235814,
+        "input": 307748200,
+        "output": 29995162,
+        "rawTotal": 6157979176,
+        "cacheShare": 0.9452,
+        "hitRate": 0.9498,
+        "listWorthUsd": 2244.707304,
+        "impliedWeekWorthUsd": 2244.71,
+        "errCallsIncluded": 72,
+        "errWorthUsd": 11.299125,
+        "byModel": {
+          "neon": { "calls": 24678, "cacheRead": 5818772217, "input": 307134130, "output": 29916829, "worthUsd": 2242.970658 },
+          "hydrogen": { "calls": 92, "cacheRead": 1409502, "input": 581110, "output": 76004, "worthUsd": 1.547408 },
+          "carbon": { "calls": 4, "cacheRead": 54095, "input": 32960, "output": 2329, "worthUsd": 0.189239 }
+        }
+      },
+      "accountE_W2_1212": {
+        "label": "Ultra 20x Account E Week 2 (100% HTTP 429 full weekly depletion, confirmed by maintainer)",
+        "callRangePt": "2026-12-12 13:52:09 - 2026-12-19 07:27:25",
+        "firstWeekly429Pt": "2026-12-19 07:27:31",
+        "weeklyResetConfirmedPt": "2026-12-19 13:51:54",
+        "weekPp": 100.0,
+        "calls": 29433,
+        "sessions": 466,
+        "cacheRead": 6241077573,
+        "input": 297277397,
+        "output": 37108110,
+        "rawTotal": 6575463080,
+        "cacheShare": 0.9491,
+        "hitRate": 0.9545,
+        "listWorthUsd": 2326.35773,
+        "impliedWeekWorthUsd": 2326.36,
+        "post429TailExcluded": { "calls": 97, "worthUsd": 13.51 },
+        "errCallsIncluded": 624,
+        "errWorthUsd": 46.374919,
+        "byModel": {
+          "neon": { "calls": 28024, "cacheRead": 6070388556, "input": 281863938, "output": 34137713, "worthUsd": 2268.215792 },
+          "helium": { "calls": 1192, "cacheRead": 161056454, "input": 14069271, "output": 2787467, "worthUsd": 54.089143 },
+          "hydrogen": { "calls": 215, "cacheRead": 9632563, "input": 1307659, "output": 180116, "worthUsd": 4.034801 },
+          "flashLite35": { "calls": 2, "cacheRead": 0, "input": 36529, "output": 2814, "worthUsd": 0.017994 }
+        }
+      }
+    },
+    "corroboratingLiveSegmentNotWeighted": {
+      "accountE_W3_live": {
+        "label": "Ultra 20x Account E Week 3 live in-progress (exact API 8.140147% + screenshot 92% remaining)",
+        "callRangePt": "2026-12-19 13:52:01 - 2026-12-20 00:29:39",
+        "weekPp": 8.140147,
+        "calls": 2191,
+        "rawTotal": 417308988,
+        "listWorthUsd": 166.899775,
+        "neonWorthUsd": 149.450072,
+        "heliumWorthUsd": 17.449703,
+        "impliedWeekWorthUsd": 2050.33,
+        "note": "Early subwindow (13:52-23:52 PT) shows ~$23 gap (<1pp of weekly pool), coinciding with voice_chat activity and 33 stream requests not recorded in gen_metadata; late subwindow (23:52-00:29 PT, 4.934% 5h) aligns cleanly at $2,358.95/wk."
+      }
+    },
+    "adoptedCalculation": {
+      "basis": "Percentage-point weighted pool of 2 consecutive 100% full weekly depletions on Ultra 20x Account E (200pp; 98.69% Neon worth, 1.18% Helium, 0.12% Hydrogen, <0.01% Carbon/Flash-Lite; segment diff 3.6%)",
+      "totalPp": 200.0,
+      "totalCalls": 54207,
+      "totalRawTokens": 12733442256,
+      "totalWorthUsd": 4571.065034,
+      "weekWorthUsd": 2285.53252,
+      "ratioVsUltra5xPostDec5": 4.03,
+      "neon94WeekTokens": 5998773011,
+      "neon94MonthTokens": 23995092042,
+      "neon94StoredYi": 239.95,
+      "neon94RealUsdPerMtok": 0.0083346531,
+      "helium90WeekTokens": 9234474816,
+      "helium90MonthTokens": 36937899265,
+      "helium90StoredYi": 369.38,
+      "helium90RealUsdPerMtok": 0.0054142076,
+      "sensitivities": {
+        "withLiveW3_208_14pp_weekWorthUsd": 2276.34,
+        "withLiveW3_neon94Yi": 238.99,
+        "withLiveW3_helium90Yi": 367.89,
+        "excludingErroredCalls_weekWorthUsd": 2256.7,
+        "excludingErroredCalls_neon94Yi": 236.92,
+        "excludingErroredCalls_helium90Yi": 364.72,
+        "includingPost429Tail_weekWorthUsd": 2292.29,
+        "includingPost429Tail_neon94Yi": 240.66,
+        "priorPreDec5Benchmark_39pp_weekWorthUsd": 1751.72,
+        "priorPreDec5Benchmark_neon94Yi": 183.91,
+        "priorPreDec5Benchmark_helium90Yi": 283.11
+      }
+    }
+  },
+  "sessionLengthControlledCacheAudit": {
+    "windowPt": "2026-12-12 00:00:00 - 2026-12-20 00:15:00",
+    "note": "Controls for session length across all local Antigravity sessions to verify Helium's ~90% cache tier is not a short-session artifact.",
+    "buckets": {
+      "all": {
+        "helium": { "sessions": 81, "calls": 2908, "rawM": 481.7, "cacheShare": 0.905, "outputShare": 0.0112, "zeroCacheCallShare": 0.071 },
+        "neon": { "sessions": 791, "calls": 39025, "rawM": 8566.4, "cacheShare": 0.9448, "outputShare": 0.0064, "zeroCacheCallShare": 0.042 }
+      },
+      "calls_10_to_29": {
+        "helium": { "sessions": 35, "calls": 663, "rawM": 62.2, "cacheShare": 0.867, "outputShare": 0.0295, "zeroCacheCallShare": 0.078 },
+        "neon": { "sessions": 199, "calls": 3951, "rawM": 449.4, "cacheShare": 0.8959, "outputShare": 0.0147, "zeroCacheCallShare": 0.059 }
+      },
+      "calls_30_to_79": {
+        "helium": { "sessions": 28, "calls": 1349, "rawM": 204.6, "cacheShare": 0.9095, "outputShare": 0.0112, "zeroCacheCallShare": 0.06 },
+        "neon": { "sessions": 255, "calls": 12072, "rawM": 2135.4, "cacheShare": 0.9351, "outputShare": 0.0086, "zeroCacheCallShare": 0.037 }
+      },
+      "calls_80_plus": {
+        "helium": { "sessions": 6, "calls": 848, "rawM": 213.2, "cacheShare": 0.9135, "outputShare": 0.0057, "zeroCacheCallShare": 0.072 },
+        "neon": { "sessions": 106, "calls": 21926, "rawM": 5901.4, "cacheShare": 0.9582, "outputShare": 0.0042, "zeroCacheCallShare": 0.025 }
+      },
+      "raw_ge_10M": {
+        "helium": { "sessions": 12, "calls": 1242, "rawM": 288.4, "cacheShare": 0.9089, "outputShare": 0.0065, "zeroCacheCallShare": 0.073 },
+        "neon": { "sessions": 173, "calls": 25938, "rawM": 6832.9, "cacheShare": 0.9557, "outputShare": 0.0045, "zeroCacheCallShare": 0.027 }
+      }
+    }
+  }
+}

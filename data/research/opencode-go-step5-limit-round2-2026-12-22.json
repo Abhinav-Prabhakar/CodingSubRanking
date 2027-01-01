@@ -1,0 +1,146 @@
+{
+  "collectedAt": "2026-12-22",
+  "collectionMethod": "Manual capture around 10:36 Beijing time / 02:36Z on 2026-12-22 of the official OpenCode Go documentation (https://opencode.ai/docs/console/go), the documentation markdown export (https://opencode.ai/docs/console/go.md), the Go landing page (https://opencode.ai/console/go), the OpenCode console changelog RSS feed (https://opencode.ai/console/changelog/rss.xml) and the model catalog endpoint (https://opencode.ai/inference/go/v1/models). https://opencode.ai/docs/go redirects to /docs/console/go/ and https://opencode.ai/go redirects to /console/go. https://opencode.ai/v1/docs/v2/docs/console/go still returns 404. All surfaces were compared against the 2026-12-21 captures of the same URLs. Every price, limit, estimate and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://opencode.ai/console/go",
+    "https://opencode.ai/docs/console/go",
+    "https://opencode.ai/docs/console/go.md",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/console/changelog/rss.xml"
+  ],
+  "scope": "OpenCode Go official catalog only. On 2026-12-22 the limited-time Step 5 usage increase announced on 2026-12-08 ended: the models API and the Go landing page both returned Step 5 to its baseline monthly limits. models-API step-5 go.monthly_usage moved Go $60 -> $15, Go Plus $180 -> $60, Go Teams $65 -> $20. Landing monthly limits moved Go $60 / Plus $180 -> Go $15 / Plus $60. Landing 5-hour estimates moved 1,700 / 5,110 -> 426 / 1,700. The landing banner \"New Step 5 gets higher usage limits for a limited time\" disappeared and the Step 5 row label changed from \"Step 5 New Limited time\" to \"Step 5 New\". The three-part list price is unchanged at $1 / $2.70 / cached $0.10. The models API catalog stays at 40 entries with no additions or removals. After stripping the catalog-wide created timestamp (1797820489 -> 1797906989), step-5 go.monthly_usage is the only field change on any same-id model. Research-only — not adopted.",
+  "previousCapture": {
+    "capturedAt": "2026-12-21",
+    "file": "opencode-go-glm53-kimi-fast-round1-2026-12-21.json",
+    "relatedPriorStep5File": "opencode-go-step5-limit-round1-2026-12-08.json",
+    "note": "The most recent OpenCode Go research file is opencode-go-glm53-kimi-fast-round1-2026-12-21.json. The comparison baseline used for today's capture is the 2026-12-21 official capture of the same URLs, on which Step 5 was still Go $60 / Go Plus $180 / Teams $65 with the limited-time banner. The 2026-12-08 file recorded the limited-time increase that has now ended.",
+    "baselineValues": {
+      "step5": {
+        "modelsApiMonthlyUsage": {
+          "go": 60,
+          "go-plus": 180,
+          "go-teams": 65
+        },
+        "landingEstimatedRequests5h": {
+          "go": 1700,
+          "goPlus": 5110
+        },
+        "landingMonthlyLimit": {
+          "go": 60,
+          "goPlus": 180
+        },
+        "landingRowLabel": "Step 5 New Limited time"
+      }
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; the existing opencode_go × step-5 adopted row remains at its $15-based value of 1.107 亿 (110,700,000 tokens, standard workload, data_date 2026-12-01), which matches the baseline the official limits returned to; left to maintainer review. This file changes no adopted row.",
+  "observed": {
+    "step5LimitedTimeIncreaseEnded": {
+      "change": "The limited-time Step 5 usage increase announced on 2026-12-08 has ended: the official models API and the Go landing page both returned Step 5 to its baseline monthly limits. models-API go.monthly_usage moved $60 / $180 / $65 -> $15 / $60 / $20. Landing monthly limits moved $60 / $180 -> $15 / $60. Landing 5-hour estimates moved 1,700 / 5,110 -> 426 / 1,700. The limited-time banner disappeared and the row label changed from \"Step 5 New Limited time\" to \"Step 5 New\". List prices are unchanged.",
+      "modelId": "step-5",
+      "displayName": "Step 5",
+      "canonicalId": "stepfun/step-5",
+      "family": "step",
+      "releaseDate": "2026-12-01",
+      "lastUpdated": "2026-12-01",
+      "previous": {
+        "capturedAt": "2026-12-21",
+        "modelsApiMonthlyUsage": {
+          "go": 60,
+          "go-plus": 180,
+          "go-teams": 65
+        },
+        "modelsApiCost": {
+          "inputPerMTokUsd": 1,
+          "outputPerMTokUsd": 2.7,
+          "cachedReadPerMTokUsd": 0.1
+        },
+        "landingRowAsPublished": "Step 5 New Limited time | 1,700 5,110 | Go: 1,700; Go Plus: 5,110 | $60 $180 | Go: $60; Go Plus: $180",
+        "landingEstimatedRequests5h": {
+          "go": 1700,
+          "goPlus": 5110
+        },
+        "landingMonthlyLimit": {
+          "go": 60,
+          "goPlus": 180
+        },
+        "landingBanner": "New Step 5 gets higher usage limits for a limited time"
+      },
+      "current": {
+        "capturedAt": "2026-12-22",
+        "modelsApiMonthlyUsage": {
+          "go": 15,
+          "go-plus": 60,
+          "go-teams": 20
+        },
+        "modelsApiCost": {
+          "inputPerMTokUsd": 1,
+          "outputPerMTokUsd": 2.7,
+          "cachedReadPerMTokUsd": 0.1
+        },
+        "landingRowAsPublished": "Step 5 New | 426 1,700 | Go: 426; Go Plus: 1,700 | $15 $60 | Go: $15; Go Plus: $60",
+        "landingEstimatedRequests5h": {
+          "go": 426,
+          "goPlus": 1700
+        },
+        "landingMonthlyLimit": {
+          "go": 15,
+          "goPlus": 60
+        },
+        "landingBanner": null
+      },
+      "landingBanner": {
+        "previous": "New Step 5 gets higher usage limits for a limited time",
+        "current": null
+      },
+      "landingBannerNote": "The limited-time hero banner on the Go landing page is absent from the 2026-12-22 capture.",
+      "landingRowLabels": {
+        "previous": "Step 5 New Limited time",
+        "current": "Step 5 New"
+      },
+      "landingRowPosition": {
+        "previous": "Between DeepSeek V4 Pro and GPT-5.6 Luna.",
+        "current": "Moved to just before the Qwen4 Max row, because landing rows are ordered by the 5-hour estimate.",
+        "note": "Recorded as observed on the visible text of the two landing captures."
+      },
+      "limitedTimeNote": "The 2026-12-08 increase published no end date. No end date is inferred here beyond the observation date on which the limits had already returned to the baseline.",
+      "teamsNote": "The Teams $20 figure is published on the models API and is not shown on the landing page, which only lists Go and Go Plus.",
+      "otherFieldsUnchanged": "go.training false, go.zdr true, go.limited_regions false, go.featured true; limit context 1,000,000 / input 1,000,000 / output 65,536; canonical_id stepfun/step-5; cost input $1 / output $2.70 / cache read $0.10 per 1M tokens.",
+      "sources": [
+        "https://opencode.ai/console/go",
+        "https://opencode.ai/inference/go/v1/models — cost and go.monthly_usage for step-5"
+      ]
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Models API catalog unchanged at 40 entries",
+      "observation": "The models API catalog stays at 40 entries with no additions and no removals. glm-5.3-fast and kimi-k3.1-pro-fast, recorded on 2026-12-21, are still present with unchanged cost and unchanged monthly usage (glm-5.3-fast cost input $2.8 / output $8.8 / cache read $0.52, go.monthly_usage Go $20 / Plus $80 / Teams $25; kimi-k3.1-pro-fast cost input $4 / output $20 / cache read $0.4 / cache write $4, go.monthly_usage Go $20 / Plus $80 / Teams $25). The catalog-wide created timestamp moved 1797820489 -> 1797906989; after stripping that catalog-wide field, step-5 go.monthly_usage is the only field change on any same-id model.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Documentation and changelog RSS byte-identical",
+      "observation": "docs/console/go, docs/go/, docs/go.md, docs/console/go.md and console/changelog/rss.xml are byte-identical to the 2026-12-21 captures. The changelog RSS still carries no entry announcing either the 2026-12-08 Step 5 limit increase or its end. https://opencode.ai/docs/v2/docs/console/go still returns 404.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Landing page model count unchanged",
+      "observation": "The Go landing page still shows \"View all 31 models\" and \"Go · Go Plus · 31 models\" with 31 data-model rows. The landing byte difference against the 2026-12-21 capture also includes the front-end build hash (data-build 4b3f7f73beea -> db1b7055696f).",
+      "note": "Recorded only; no adopted value changed."
+    }
+  ],
+  "notAdopted": {
+    "reason": "Research-only; no adopted.csv change. The adopted opencode_go × step-5 row is already based on the $15 monthly usage (1.107 亿, 110,700,000 tokens), which is exactly the baseline the official limits returned to on 2026-12-22, so no adopted value would change even if adoption were considered.",
+    "scriptsChangeRequired": false,
+    "adoptedValueWouldChange": false
+  },
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no derived allowance and no adopted value; all numbers are transcribed as published in the official OpenCode Go models API, the Go landing page and the official documentation.",
+  "relatedFiles": [
+    "opencode-go-step5-limit-round1-2026-12-08.json",
+    "opencode-go-glm53-kimi-fast-round1-2026-12-21.json",
+    "opencode-go-hy4-flash-step5-round1-2026-12-01.json"
+  ],
+  "confidence": "high",
+  "confidenceNote": "The reversion is published consistently by the official models API and the official Go landing page, and returns to the baseline recorded before the 2026-12-08 limited-time increase.",
+  "basis": "official"
+}

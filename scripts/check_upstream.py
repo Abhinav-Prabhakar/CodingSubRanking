@@ -41,7 +41,8 @@ LOCAL_ONLY_PREFIXES = ("glm_coding_",)
 LOCAL_ONLY_SUFFIXES = ("_global_peak", "_global_mid", "_global_offpeak")
 COMPARE_FIELDS = ("price_usd", "monthly_tokens", "real_usd_per_mtok", "confidence", "workload")
 # conventions.json keys that change computed output (metadata/labels/timestamps ignored)
-CONVENTION_KEYS = ("standardTokenMix", "lowCacheTokenMix", "anthropicTokenMix", "usdPerCny",
+CONVENTION_KEYS = ("standardTokenMix", "lowCacheTokenMix", "anthropicTokenMix",
+                   "geminiTokenMix", "geminiHeliumTokenMix", "usdPerCny",
                    "exchangeRate", "monthWeeks", "monthWeeksAlt", "unmeteredPolicy", "promotions")
 
 

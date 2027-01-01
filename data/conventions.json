@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2027-01-01",
   "project": "真实API定价",
   "role": "定义当前采用、计算、绘图和公开发布共用的项目口径",
   "formula": "订阅价 ÷ 用户实际能用到的月 token = 真实混合单价",
@@ -20,11 +20,12 @@
   "promotions": {
     "devin_swe2": {
       "startDate": "2026-09-10",
-      "endDate": "2026-10-31",
-      "labelZh": "SWE-2 促销：Pro/Max/Teams 不计额度",
-      "labelEn": "SWE-2 promo: unmetered on Pro/Max/Teams",
-      "endDateBasis": "用户 2026-09-12 给定；官推仅写 for the next month",
-      "evidence": "data/research/devin-swe2-round1-2026-09-12.json"
+      "endDate": null,
+      "docsConflictEndDate": "2026-11-30",
+      "labelZh": "SWE-2 常设不计额度：Devin Pro/Max/Teams 桌面与 CLI",
+      "labelEn": "SWE-2 standing unmetered: Devin Desktop & CLI on Pro/Max/Teams",
+      "endDateBasis": "2026-11-12 官方博客与 devin.ai/pricing 宣布桌面与 CLI 常设免费（无截止日）；docs.devin.ai/desktop/models 仍残留 2026-11-30 字样，留待 12-01 复核",
+      "evidence": "data/research/official-devin-swe2-free-policy-conflict-2026-11-19.json"
     }
   },
   "monthWeeks": 4,
@@ -36,7 +37,7 @@
     "output": 0.005,
     "labelZh": "项目统一标准负载：缓存读取97% / 普通输入2.5% / 输出0.5%",
     "labelEn": "Project standard workload: 97% cache reads / 2.5% fresh input / 0.5% output",
-    "note": "固定比较口径，不代表任何平台或用户的实际负载；三项合计100%。当前不单列cache write；厂商另收缓存写入费时，换算可能偏高估token。2026-09-23 由 97.5%/2.15%/0.35% 修订为本值：standard-token-mix-round2-2026-09-23.json 14样本审计（输出中位0.51%、输入中位2.79%、剔除网关池化96.89/2.57/0.54），用户裁定。"
+    "note": "固定比较口径，不代表任何平台或用户的实际负载；三项合计100%。当前不单列cache write；厂商另收缓存写入费时，换算可能偏高估token。2026-09-23 由 97.5%/2.15%/0.35% 修订为本值：standard-token-mix-round2-2026-09-23.json 14样本审计（输出中位0.51%、输入中位2.79%、剔除网关池化96.89/2.57/0.54），裁定。"
   },
   "lowCacheTokenMix": {
     "cache": 0.85,
@@ -44,7 +45,23 @@
     "output": 0.005,
     "labelZh": "低缓存负载：缓存读取85% / 普通输入14.5% / 输出0.5%",
     "labelEn": "Low-cache workload: 85% cache reads / 14.5% fresh input / 0.5% output",
-    "note": "2026-09-22 用户裁定的第二档统一负载，用于实测打不到标准 97% cache 的渠道（当前：Step 全系；Gemini 实测 82.6% 属同族，但其额度为 raw token 实测口径无需折算）。锚点：step-5-preview 本机实测 mix 79.0%/20.7%/0.34%（210.17M tokens，stepfun-step5-panel-round5-2026-09-21.json）与 Google AI Pro 实测 82.6%，统一取 85% 档；step5 采用值的 decision_note 内保留 79% 实测口径对照数。非cache部分输出占比 0.5% 跟随标准负载、余量归输入。2026-09-23 随标准档由 85%/14.65%/0.35% 修订（standard-token-mix-round2-2026-09-23.json）。"
+    "note": "2026-09-22 裁定的低缓存档，用于实测缓存命中率明显偏低的渠道。2026-11-24 裁定 Gemini 主力订阅独立至 Gemini 负载档（geminiTokenMix，2026-11-27 由 90% 修订至 94%）；2026-12-02 依据 #276 Step 5 实测缓存命中率 97.6%（92.16M/94.41M），Step Plan 的 step-5 行迁回标准档（97%/2.5%/0.5%），本档当前保留给未获新缓存实测的 Step 3.5/3.7 Flash 与待下架的 Google AI Pro × Gemini 3.6 Flash。"
+  },
+  "geminiTokenMix": {
+    "cache": 0.94,
+    "input": 0.055,
+    "output": 0.005,
+    "labelZh": "Gemini 负载：缓存读取94% / 普通输入5.5% / 输出0.5%",
+    "labelEn": "Gemini workload: 94% cache reads / 5.5% fresh input / 0.5% output",
+    "note": "2026-11-24 从 85% 低缓存档独立为 90% 档，2026-11-27 维护者拍板修订至 94% 档（缓存读 94% / 普通输入 5.5% / 输出 0.5%），用于 Gemini 订阅实测与共享池换算（当前：Google AI Pro/Ultra 除即将下架的 3.6 Flash 与独立 90% 档的 Gemini 4 Helium 外全部行，以及 Devin Max × Gemini 4 Carbon / Neon、Devin Pro × Gemini 4 Neon；Gemini 按量 API 仍保持标准档 97% 横向标尺）。锚点：2026-11-21~11-27 近 7 天本机 87.85 亿 raw（34,806 次调用）实测缓存占比 94.08%（命中率 94.60%，163 个 ≥10M 会话中位缓存占比 94.91%），11-25~11-27 新增 43.26 亿 raw 达 94.67%（命中率 95.19%），且 11-30~12-05 Ultra 5x/20x 复核 55.65 亿 raw 合并命中率 94.9%，原 90% 档已落至 P10 以下；输出占比 0.5% 跟随标准档、余量归输入。证据：gemini-token-mix-round2-2026-11-27.json（取代 gemini-token-mix-round1-2026-11-24.json）。"
+  },
+  "geminiHeliumTokenMix": {
+    "cache": 0.9,
+    "input": 0.095,
+    "output": 0.005,
+    "labelZh": "Gemini Helium 负载：缓存读取90% / 普通输入9.5% / 输出0.5%",
+    "labelEn": "Gemini Helium workload: 90% cache reads / 9.5% fresh input / 0.5% output",
+    "note": "2026-12-19 独立设立，用于 Gemini 4 Helium 订阅共享池换算（当前：Google AI Pro / Ultra 5x / Ultra 20x × Gemini 4 Helium；其他在用 Gemini 订阅维持 94% geminiTokenMix，按量 API 维持 97% 标准档）。锚点：2026-12-12~12-19 本机全量 Antigravity 实测 1,794 次调用 / 2.83 亿 raw 缓存占比 90.29%（主测 Ultra 5x 账号 467 次 89.67%、桌面 IDE 595 次 90.03%），较同窗 Neon（34,948 次，94.62%）低约 4.3pp（主测号相近会话长度下 0 缓存占比 8.8% vs 4.2%）；输出占比 0.5% 跟随标准档、余量归输入。证据：local-samples-round7-2026-12-19.json。"
   },
   "anthropicTokenMix": {
     "cache": 0.97,
@@ -52,12 +69,12 @@
     "output": 0.005,
     "labelZh": "Anthropic 统一负载：缓存读97% / 缓存写2.5% / 输出0.5%",
     "labelEn": "Anthropic workload: 97% cache reads / 2.5% cache writes / 0.5% output",
-    "note": "Anthropic 单独收缓存写入费，未命中缓存的输入几乎全部走缓存写（Devin 面板 input 0.001%/write 7.67%；MiaAI Claude Code 样本 input 0.14%/write 2.05%），故标准档的普通输入份额对 Anthropic 按 5 分钟缓存写入价计；份额与 standardTokenMix 联动（cacheWrite = standard.input）。2026-09-24 用户裁定。"
+    "note": "Anthropic 单独收缓存写入费，未命中缓存的输入几乎全部走缓存写（Devin 面板 input 0.001%/write 7.67%；MiaAI Claude Code 样本 input 0.14%/write 2.05%），故标准档的普通输入份额对 Anthropic 按 5 分钟缓存写入价计；份额与 standardTokenMix 联动（cacheWrite = standard.input）。2026-09-24 裁定。"
   },
   "sourcePriority": [
-    "用户面板截图反推、受控打满实测、官方绝对token或积分表",
+    "维护者面板截图反推、受控打满实测、官方绝对token或积分表",
     "本地日志/ccusage与同窗额度百分比",
-    "用户确认；若与多个独立来源冲突，必须公开冲突并重新拍板",
+    "确认；若与多个独立来源冲突，必须公开冲突并重新拍板",
     "官方美元/credits额度与三段价按项目统一标准负载换算",
     "第三方综述和跨档假设仅作低置信旁证"
   ]

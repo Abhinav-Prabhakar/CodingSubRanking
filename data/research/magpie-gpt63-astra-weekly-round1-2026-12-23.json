@@ -1,0 +1,482 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-23",
+  "observation_cutoff": "2026-12-22T12:39:15Z",
+  "statistical_window": {
+    "start_utc": "2026-12-20T08:28:43Z",
+    "end_utc": "2026-12-22T12:37:59Z",
+    "reporting_window_cst": "2026-12-20 16:28:43 to 2026-12-22 20:37:59 Asia/Shanghai (weekly window started 2026-12-20 16:47 Asia/Shanghai, resets 2026-12-27 16:47 Asia/Shanghai)"
+  },
+  "title": "Magpie full weekly exhaustion, ChatGPT Pro (plan_type=pro) x GPT-6.3 Astra (2026-12-23)",
+  "series": "magpie-single-model-weekly",
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; adds one data/research JSON and does not modify data/adopted.csv, derived outputs, charts, scripts, or conventions.",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "sources": {
+    "quota": "Local Magpie quota snapshots (quota-history, 7 days window, integer remaining %) for the ChatGPT subscription served through the local Magpie gateway; Codex session rate_limits (plan_type=pro, 10080-minute primary window) agree.",
+    "usage": "Local Magpie request log (usage.jsonl and usage-archive), provider=codex rows; per-request tokens cross-checked against Codex session token_usage_record by response_id (cache_read and output identical on matched records).",
+    "pricing": "Official GPT-6.3 Astra API list prices (data/research/list-prices-gpt63-astra-2026-12-11.json; OpenAI pricing page re-read 2026-12-23): short context cached $0.40 / input $8.00 / output $40.00; long context >272K cached $0.80 / input $16.00 / output $60.00 per MTok."
+  },
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "interpretation": "Local evidence rubric for partial-delta extrapolation; thresholds are not vendor rules or confidence probabilities. This record covers a complete 0%->100% weekly exhaustion, so no extrapolation from a partial delta is involved (CONVENTIONS section 3 lists full-burn measurement as high)."
+  },
+  "methodology": {
+    "equation": "weekly_official_api_equivalent_usd = sum(gpt-6.3-astra official short-context API list value USD) over the full 0%->100% weekly window",
+    "unit": "USD per week for one anonymous ChatGPT Pro subscription account, at the observed cache mix",
+    "endpoint": "Start: first snapshot of the fresh weekly window (remaining 100%). End: last successful token-bearing codex-provider call (2026-12-22 20:37:59 Asia/Shanghai) before the first HTTP 429 'The usage limit has been reached' (20:39:15). The integer remaining reading first showed 0% at 20:03:05; successful calls continued until 20:37:59 (a further $8.85 of astra worth), consistent with integer rounding of a nearly exhausted window.",
+    "long_context": "Requests above 272K input tokens (including cached) are valued at short-context list prices. Evidence: across the 100 one-point steps, short-price USD per pp is uncorrelated with the long-context share (correlation 0.054; slope +1.02 USD/pp from share 0 to 1), whereas long-context list pricing would raise USD per pp by up to about 90% at high long-context share. Long-context-tiered worth is reported as a sensitivity only.",
+    "mixed_models": "gpt-6.3-astra is the numerator. Co-running codex-auto-review (1,233 calls), gpt-6-luna (99), gpt-6.1-terra (58) and gpt-5.6-luna (3) consumed part of the same weekly pool; their list worth is small at their own prices, so the astra-only figure is a lower bound. See sensitivity_checks.",
+    "token_semantics": "Magpie 'in' excludes cache_read; output includes reasoning tokens (not double-counted); cache_write is 0.",
+    "not_used": [
+      "Project standardTokenMix is not used to fit the weekly USD figure (used only for the standard-load token conversion).",
+      "No subscription price was used to fit or validate the estimate."
+    ]
+  },
+  "measurements": [
+    {
+      "id": "chatgpt-pro-gpt63-astra-full-weekly-exhaustion-2026-12-23",
+      "account_ref": "C01",
+      "provider": "ChatGPT / Codex subscription (via local Magpie gateway)",
+      "plan": "pro (plan_type=pro in Codex rate_limits and Magpie quota; multiplier 10x/20x/50x not recorded in logs)",
+      "model": "gpt-6.3-astra",
+      "quota_window": "7 days (no 5-hour window reported for this account)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "plan_identity": {
+        "basis": "logged plan_type only",
+        "vendor_tier_label": "pro",
+        "note": "Logs record plan_type=pro without a multiplier. Magnitude check only: $2,292.73/week is about 18.8x the ChatGPT Plus local measurement in open PR #316 ($122.04/week, 619M/month) and about 8.3% below the Pro 20x tweet-derived $2,500/week in the same PR. This is consistent with Pro 20x but is not a logged tier label."
+      },
+      "weekly_official_api_equivalent_usd": 2292.733,
+      "monthly_official_api_equivalent_usd_4wk": 9170.932,
+      "standard_load_monthly_tokens": 11638238579,
+      "standard_load_blend_usd_per_mtok": 0.788,
+      "raw_monthly_tokens_4wk": 14445754216,
+      "sample_value_usd": 2292.733,
+      "delta_pp": 100,
+      "calls": 20703,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "period_start": "2026-12-20T08:28:43Z",
+      "period_end": "2026-12-22T12:37:59Z",
+      "cycle_start": "2026-12-20T08:47:29Z",
+      "cycle_reset": "2026-12-27T08:47:29Z",
+      "weekly_used_observed_pct": [
+        0,
+        100
+      ],
+      "reference_rates_usd_per_MTok": {
+        "input": 8,
+        "cache_read": 0.4,
+        "output": 40,
+        "long_context_threshold_input_tokens": 272000,
+        "long_context": {
+          "input": 16,
+          "cache_read": 0.8,
+          "output": 60
+        }
+      },
+      "observed_token_counts": {
+        "input": 78652167,
+        "cache_read": 3526463126,
+        "cache_write": 0,
+        "output": 6323261,
+        "reasoning_subset_of_output": 652624,
+        "total_in_cache_out": 3611438554
+      },
+      "observed_token_mix": {
+        "input": 0.021779,
+        "cache_read": 0.97647,
+        "cache_write": 0,
+        "output": 0.001751
+      },
+      "cache_hit_rate": 0.978183,
+      "long_context_calls_over_272k": 3915,
+      "long_context_tiered_worth_usd": 3069.417,
+      "by_client": {
+        "minimax_code": {
+          "calls": 14204,
+          "short_price_usd": 1463.663
+        },
+        "codex": {
+          "calls": 6499,
+          "short_price_usd": 829.07
+        }
+      },
+      "co_running_models": {
+        "codex_auto_review": {
+          "calls": 1233,
+          "input": 7177789,
+          "cache_read": 223295985,
+          "output": 128411,
+          "worth_usd_if_gpt6_luna_price": 3.015,
+          "worth_usd_if_gpt63_astra_price": 151.877
+        },
+        "gpt-6-luna": {
+          "calls": 99,
+          "worth_usd": 0.148
+        },
+        "gpt-6.1-terra": {
+          "calls": 58,
+          "worth_usd": 0.321
+        },
+        "gpt-5.6-luna": {
+          "calls": 3,
+          "worth_usd": 0.004
+        }
+      },
+      "confidence_assessment": {
+        "grade": "high",
+        "basis": "Complete weekly exhaustion 0%->100%, confirmed by remaining 0% and HTTP 429 usage-limit response; weekly value is directly observed, not extrapolated. Remaining decreased monotonically in 1pp steps with no unlogged drops. Cumulative USD/week stayed within $2,261-$2,293 from 25% to 100% used.",
+        "delta_sample_stability_v1_contiguous_runs": {
+          "runs": 2,
+          "run_split": "One quota-snapshot gap >6h (2026-12-22 05:59:47 to 12:38:54 Asia/Shanghai, used 83%->84%).",
+          "run_values_usd_per_week": [
+            2283.7,
+            2336.8
+          ],
+          "effective_segments": 1.393,
+          "weighted_cv": 0.0087,
+          "leave_one_out_max_relative_change": 0.0192,
+          "rounding_delta_relative_error": 0.02,
+          "note": "Effective segments 1.393 < 1.5 because the two runs are unequal (83pp and 17pp); CV, LOO and rounding are far inside high thresholds. Reported for transparency."
+        },
+        "internal_5pp_bins_diagnostic": {
+          "bins": 20,
+          "weighted_cv": 0.0473,
+          "leave_one_out_max_relative_change": 0.0058,
+          "usd_per_pp_range": [
+            20.67,
+            25.45
+          ]
+        },
+        "one_pp_steps": {
+          "steps": 100,
+          "mean_usd_per_pp": 22.927,
+          "cv": 0.212,
+          "long_context_share_correlation": 0.054
+        }
+      },
+      "sensitivity_checks": {
+        "endpoint_at_first_0pct_remaining_snapshot": {
+          "end_cst": "2026-12-22 20:03:05",
+          "gpt63_astra_short_price_usd": 2283.886,
+          "note": "Excludes $8.85 of successful astra calls between the first 0% reading and the 429."
+        },
+        "lag_minus_120s_bins_cv": 0.0495,
+        "lag_plus_120s_bins_cv": 0.0519,
+        "lag_minus_300s_bins_cv": 0.0741,
+        "lag_plus_300s_bins_cv": 0.0751,
+        "long_context_tiered_weekly_usd": 3069.417,
+        "mixed_model_upper_bound_auto_review_at_astra_price_weekly_usd": 2448.1,
+        "mixed_model_others_at_own_prices_weekly_usd": 2296.2,
+        "earlier_partial_87pp_estimate_weekly_usd": 2280.64
+      },
+      "bins_5pp": [
+        {
+          "bin": 1,
+          "start_cst": "2026-12-20 16:28:43",
+          "end_cst": "2026-12-20 21:05:20",
+          "used_pct": [
+            0,
+            5
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 103.36,
+          "usd_per_pp": 20.67,
+          "gpt63_astra_calls": 1282,
+          "long_context_share_of_astra_short_worth": 0
+        },
+        {
+          "bin": 2,
+          "start_cst": "2026-12-20 21:05:20",
+          "end_cst": "2026-12-21 00:55:25",
+          "used_pct": [
+            5,
+            10
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 111.46,
+          "usd_per_pp": 22.29,
+          "gpt63_astra_calls": 1382,
+          "long_context_share_of_astra_short_worth": 0
+        },
+        {
+          "bin": 3,
+          "start_cst": "2026-12-21 00:55:25",
+          "end_cst": "2026-12-21 11:21:21",
+          "used_pct": [
+            10,
+            15
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 122.52,
+          "usd_per_pp": 24.5,
+          "gpt63_astra_calls": 1258,
+          "long_context_share_of_astra_short_worth": 0.04
+        },
+        {
+          "bin": 4,
+          "start_cst": "2026-12-21 11:21:21",
+          "end_cst": "2026-12-21 12:20:20",
+          "used_pct": [
+            15,
+            20
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 117.08,
+          "usd_per_pp": 23.42,
+          "gpt63_astra_calls": 1214,
+          "long_context_share_of_astra_short_worth": 0.26
+        },
+        {
+          "bin": 5,
+          "start_cst": "2026-12-21 12:20:20",
+          "end_cst": "2026-12-21 12:49:24",
+          "used_pct": [
+            20,
+            25
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 110.96,
+          "usd_per_pp": 22.19,
+          "gpt63_astra_calls": 1097,
+          "long_context_share_of_astra_short_worth": 0.3
+        },
+        {
+          "bin": 6,
+          "start_cst": "2026-12-21 12:49:24",
+          "end_cst": "2026-12-21 13:57:05",
+          "used_pct": [
+            25,
+            30
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 111.32,
+          "usd_per_pp": 22.26,
+          "gpt63_astra_calls": 1158,
+          "long_context_share_of_astra_short_worth": 0.2
+        },
+        {
+          "bin": 7,
+          "start_cst": "2026-12-21 13:57:05",
+          "end_cst": "2026-12-21 15:16:28",
+          "used_pct": [
+            30,
+            35
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 111.46,
+          "usd_per_pp": 22.29,
+          "gpt63_astra_calls": 1093,
+          "long_context_share_of_astra_short_worth": 0.42
+        },
+        {
+          "bin": 8,
+          "start_cst": "2026-12-21 15:16:28",
+          "end_cst": "2026-12-21 16:23:28",
+          "used_pct": [
+            35,
+            40
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 115.69,
+          "usd_per_pp": 23.14,
+          "gpt63_astra_calls": 1019,
+          "long_context_share_of_astra_short_worth": 0.38
+        },
+        {
+          "bin": 9,
+          "start_cst": "2026-12-21 16:23:28",
+          "end_cst": "2026-12-21 17:47:31",
+          "used_pct": [
+            40,
+            45
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 118.73,
+          "usd_per_pp": 23.75,
+          "gpt63_astra_calls": 1045,
+          "long_context_share_of_astra_short_worth": 0.41
+        },
+        {
+          "bin": 10,
+          "start_cst": "2026-12-21 17:47:31",
+          "end_cst": "2026-12-21 19:49:36",
+          "used_pct": [
+            45,
+            50
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 112.25,
+          "usd_per_pp": 22.45,
+          "gpt63_astra_calls": 813,
+          "long_context_share_of_astra_short_worth": 0.53
+        },
+        {
+          "bin": 11,
+          "start_cst": "2026-12-21 19:49:36",
+          "end_cst": "2026-12-21 20:49:41",
+          "used_pct": [
+            50,
+            55
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 114.54,
+          "usd_per_pp": 22.91,
+          "gpt63_astra_calls": 907,
+          "long_context_share_of_astra_short_worth": 0.36
+        },
+        {
+          "bin": 12,
+          "start_cst": "2026-12-21 20:49:41",
+          "end_cst": "2026-12-21 22:13:10",
+          "used_pct": [
+            55,
+            60
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 112.23,
+          "usd_per_pp": 22.45,
+          "gpt63_astra_calls": 887,
+          "long_context_share_of_astra_short_worth": 0.45
+        },
+        {
+          "bin": 13,
+          "start_cst": "2026-12-21 22:13:10",
+          "end_cst": "2026-12-21 23:39:21",
+          "used_pct": [
+            60,
+            65
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 123.21,
+          "usd_per_pp": 24.64,
+          "gpt63_astra_calls": 1402,
+          "long_context_share_of_astra_short_worth": 0.24
+        },
+        {
+          "bin": 14,
+          "start_cst": "2026-12-21 23:39:21",
+          "end_cst": "2026-12-22 01:12:20",
+          "used_pct": [
+            65,
+            70
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 119.06,
+          "usd_per_pp": 23.81,
+          "gpt63_astra_calls": 1328,
+          "long_context_share_of_astra_short_worth": 0.35
+        },
+        {
+          "bin": 15,
+          "start_cst": "2026-12-22 01:12:20",
+          "end_cst": "2026-12-22 02:50:04",
+          "used_pct": [
+            70,
+            75
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 108.26,
+          "usd_per_pp": 21.65,
+          "gpt63_astra_calls": 815,
+          "long_context_share_of_astra_short_worth": 0.57
+        },
+        {
+          "bin": 16,
+          "start_cst": "2026-12-22 02:50:04",
+          "end_cst": "2026-12-22 04:56:04",
+          "used_pct": [
+            75,
+            80
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 115.39,
+          "usd_per_pp": 23.08,
+          "gpt63_astra_calls": 842,
+          "long_context_share_of_astra_short_worth": 0.61
+        },
+        {
+          "bin": 17,
+          "start_cst": "2026-12-22 04:56:04",
+          "end_cst": "2026-12-22 12:49:21",
+          "used_pct": [
+            80,
+            85
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 109.7,
+          "usd_per_pp": 21.94,
+          "gpt63_astra_calls": 731,
+          "long_context_share_of_astra_short_worth": 0.63
+        },
+        {
+          "bin": 18,
+          "start_cst": "2026-12-22 12:49:21",
+          "end_cst": "2026-12-22 14:51:51",
+          "used_pct": [
+            85,
+            90
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 114.45,
+          "usd_per_pp": 22.89,
+          "gpt63_astra_calls": 907,
+          "long_context_share_of_astra_short_worth": 0.44
+        },
+        {
+          "bin": 19,
+          "start_cst": "2026-12-22 14:51:51",
+          "end_cst": "2026-12-22 15:56:19",
+          "used_pct": [
+            90,
+            95
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 113.81,
+          "usd_per_pp": 22.76,
+          "gpt63_astra_calls": 808,
+          "long_context_share_of_astra_short_worth": 0.42
+        },
+        {
+          "bin": 20,
+          "start_cst": "2026-12-22 15:56:19",
+          "end_cst": "2026-12-22 20:37:59",
+          "used_pct": [
+            95,
+            100
+          ],
+          "delta_pp": 5,
+          "gpt63_astra_short_price_usd": 127.25,
+          "usd_per_pp": 25.45,
+          "gpt63_astra_calls": 715,
+          "long_context_share_of_astra_short_worth": 0.42
+        }
+      ]
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "20,703 gpt-6.3-astra calls: 78,652,167 uncached input x $8 + 3,526,463,126 cache read x $0.40 + 6,323,261 output x $40 = $2,292.733 for 100pp. Monthly $9,170.93 / $0.788 per MTok = 11.638B standard-load tokens.",
+    "pii_scan": "Zero emails, account identifiers, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

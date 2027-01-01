@@ -1,0 +1,893 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-27",
+  "observation_cutoff": "2026-12-27T10:42:15Z",
+  "statistical_window": {
+    "start_utc": "2026-12-26T02:52:45Z",
+    "end_utc": "2026-12-27T10:42:15Z",
+    "reporting_window_cst": "2026-12-26 10:52 to 2026-12-27 18:42 Asia/Shanghai (Cycles 2 and 3 on account C01, following Cycle 1 in PR #340)"
+  },
+  "title": "Magpie weekly capacity round2, ChatGPT Pro 20x x GPT-6.3 Astra (Cycles 2-3 + codex-auto-review / >272K invariance proof)",
+  "series": "magpie-single-model-weekly",
+  "round": 2,
+  "follows": "data/research/magpie-gpt63-astra-weekly-round1-2026-12-23.json (PR #340, Cycle 1 on the same account C01)",
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; adds dated data/research JSON evidence without modifying data/adopted.csv, derived outputs, charts, scripts, or conventions.",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "sources": {
+    "quota": "Local Magpie quota snapshots (7 days window, integer remaining %) on account C01.",
+    "usage": "Deduplicated HTTP-200 usage.jsonl + usage-archive logs across local Magpie and US VPS Magpie (663 US calls merged into Cycle 2; 0 US calls in Cycle 3).",
+    "pricing": "Official GPT-6.3 Astra API list prices: short context <=272K cached $0.40 / input $8.00 / output $40.00 per MTok (standardTokenMix = $0.788/MTok); >272K API tier cached $0.80 / input $16.00 / output $60.00."
+  },
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "gap_fraction_medium_cap": 0.25,
+    "interpretation": "Local evidence rubric for partial-delta extrapolation; complete 0%->100% full-burn exhaustions directly observe total cycle capacity without extrapolation (CONVENTIONS section 3)."
+  },
+  "cross_cycle_mechanism_findings": {
+    "reproducibility_across_3_cycles_285pp": {
+      "cycle1_pr340_100pp_usd_per_week": {
+        "to_429": 2292.733,
+        "at_first_0pct": 2283.886
+      },
+      "cycle2_this_pr_100pp_usd_per_week": 2283.862,
+      "cycle3_this_pr_85pp_usd_per_week": 2234.812,
+      "two_full_exhaustions_mean_usd_per_week": 2288.3,
+      "two_full_exhaustions_standard_load_monthly_yi": 116.16,
+      "two_full_exhaustions_first0_mean_usd_per_week": 2283.87,
+      "three_cycle_285pp_weighted_usd_per_week": 2272.35,
+      "three_cycle_285pp_standard_load_monthly_yi": 115.35,
+      "real_usd_per_mtok_at_200_two_full_mean": 0.017218,
+      "note": "Cycle 2 (local+US merged, 100pp to HTTP 429) matches PR #340 Cycle 1 first-0% ($2,283.89) to $0.03 (0.001%) and Cycle 1 to-429 ($2,292.73) to 0.39%."
+    },
+    "resolves_pr340_codex_auto_review_question": {
+      "cycle1_pr340_auto_review_share_and_astra_worth": {
+        "token_share": 0.053,
+        "at_astra_price_usd_per_week": 151.88,
+        "astra_plus_ar_weekly_usd": 2444.61
+      },
+      "cycle2_auto_review_share_and_astra_worth": {
+        "token_share": 0.2452,
+        "at_astra_price_usd_per_week": 551.54,
+        "astra_plus_ar_weekly_usd": 2835.4
+      },
+      "cycle3_auto_review_share_and_astra_worth": {
+        "token_share": 0.2654,
+        "at_astra_price_usd_per_week": 631.64,
+        "astra_plus_ar_weekly_usd": 2866.45
+      },
+      "conclusion": "When codex-auto-review increased 3.6x-4.2x in Astra-equivalent dollar volume ($152 -> $552 -> $632/week), gpt-6.3-astra-only weekly capacity remained flat ($2,284-$2,293 -> $2,284 -> $2,235/week), whereas adding codex-auto-review at Astra prices breaks invariance (+17.5%, $2,445 -> $2,866/week). This resolves PR #340's open caveat: codex-auto-review does not draw from the Pro weekly pool at Astra prices (either separate/free allowance or negligible Luna-tier pricing ~$7-$15/week)."
+    },
+    "reconfirms_no_gt272k_2x_surcharge": {
+      "gt272k_token_shares": {
+        "cycle1": 0.4304,
+        "cycle2": 0.3418,
+        "cycle3": 0.4478
+      },
+      "one_pp_step_correlations": {
+        "cycle1_pr340": 0.054,
+        "cycle2": 0.0552,
+        "cycle3": 0.1151
+      },
+      "tiered_weekly_worth_divergence": {
+        "cycle1": 3069.42,
+        "cycle2": 2798.63,
+        "cycle3": 2987.4
+      },
+      "conclusion": "Applying >272K 2x API list pricing creates a 9.7% swing between Cycle 1 ($3,069) and Cycle 2 ($2,799) as >272K share shifted from 43.0% to 34.2%, whereas flat short-context pricing remains invariant to 0.39% and shows near-zero step-level correlation (0.054 / 0.055 / 0.115)."
+    }
+  },
+  "measurements": [
+    {
+      "id": "chatgpt-pro20x-gpt63-astra-cycle2-full-2026-12-26",
+      "account_ref": "C01",
+      "provider": "ChatGPT / Codex subscription (via Magpie gateways)",
+      "gateways_merged": [
+        "local-magpie",
+        "us-vps-magpie"
+      ],
+      "plan": "ChatGPT Pro 20x ($200/month, user-confirmed; plan_type=pro in logs)",
+      "model": "gpt-6.3-astra",
+      "quota_window": "7 days",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "weekly_official_api_equivalent_usd": 2283.862,
+      "monthly_official_api_equivalent_usd_4wk": 9135.45,
+      "standard_load_monthly_tokens": 11593210152,
+      "standard_load_monthly_yi": 115.93,
+      "standard_load_blend_usd_per_mtok": 0.788,
+      "real_usd_per_mtok_at_200": 0.017251,
+      "raw_monthly_tokens_4wk": 12605457020,
+      "sample_value_usd": 2283.862,
+      "delta_pp": 100.0,
+      "calls": 22810,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "cycle_start_utc": "2026-12-26T02:52:45Z",
+      "cycle_reset_utc": "2027-01-02T02:52:45Z",
+      "first_reading_utc": "2026-12-26T04:11:14Z",
+      "end_reading_utc": "2026-12-26T21:10:00Z",
+      "weekly_used_observed_pct": [
+        0,
+        100.0
+      ],
+      "first_http_429_utc": "2026-12-26T21:08:10.775129Z",
+      "post_zero_successful_calls": 0,
+      "reference_rates_usd_per_MTok": {
+        "input": 8,
+        "cache_read": 0.4,
+        "output": 40,
+        "long_context_threshold_input_tokens": 272000,
+        "long_context": {
+          "input": 16,
+          "cache_read": 0.8,
+          "output": 60
+        }
+      },
+      "observed_token_counts": {
+        "input": 89798185,
+        "cache_read": 3052958734,
+        "cache_write": 0,
+        "output": 8607336,
+        "reasoning_subset_of_output": 1828984,
+        "total_in_cache_out": 3151364255,
+        "cache_hit_rate": 0.971427,
+        "gt272k_calls": 2716,
+        "gt272k_tokens": 1077097804,
+        "gt272k_share_of_astra_tokens": 0.3418
+      },
+      "co_running_models": {
+        "codex_auto_review": {
+          "calls": 5846,
+          "input": 16252078,
+          "cache_read": 1008249041,
+          "output": 455484,
+          "total_tokens": 1024956603,
+          "share_of_all_tokens": 0.2452,
+          "weekly_worth_if_gpt63_astra_price_usd": 551.54,
+          "weekly_worth_if_gpt6_luna_price_usd": 30.18
+        },
+        "minor_other_models": {
+          "calls": 41,
+          "input": 3271654,
+          "cache_read": 901836,
+          "output": 47322
+        }
+      },
+      "confidence_assessment": {
+        "grade": "high",
+        "internal_5pp_bins_diagnostic": {
+          "segments": 20,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 2283.862,
+          "effective_segments": 19.92,
+          "weighted_cv": 0.0759,
+          "leave_one_out_max_relative_change": 0.0085,
+          "rounding_delta_relative_error": 0.2
+        },
+        "one_pp_step_count": 86,
+        "one_pp_corr_usd_per_pp_vs_gt272k_share": 0.0552
+      },
+      "sensitivity_checks": {
+        "long_context_tiered_weekly_usd": 2798.63,
+        "including_auto_review_at_astra_price_weekly_usd": 2835.4,
+        "including_auto_review_at_luna_price_weekly_usd": 2314.04
+      },
+      "bins_5pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-26T02:52:45Z",
+          "end_utc": "2026-12-26T11:23:26Z",
+          "remaining_pct": [
+            100.0,
+            95.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 101.41,
+          "usd_per_pp": 20.28,
+          "gpt63_astra_calls": 1235,
+          "long_context_share_of_astra_short_worth": 0.0,
+          "codex_auto_review_calls": 255,
+          "codex_auto_review_at_astra_price_usd": 17.72
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-26T11:23:26Z",
+          "end_utc": "2026-12-26T13:32:36Z",
+          "remaining_pct": [
+            95.0,
+            90.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 111.45,
+          "usd_per_pp": 22.29,
+          "gpt63_astra_calls": 1431,
+          "long_context_share_of_astra_short_worth": 0.0,
+          "codex_auto_review_calls": 355,
+          "codex_auto_review_at_astra_price_usd": 31.69
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-26T13:32:36Z",
+          "end_utc": "2026-12-26T15:27:10Z",
+          "remaining_pct": [
+            90.0,
+            85.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 119.58,
+          "usd_per_pp": 23.92,
+          "gpt63_astra_calls": 1224,
+          "long_context_share_of_astra_short_worth": 0.2382,
+          "codex_auto_review_calls": 306,
+          "codex_auto_review_at_astra_price_usd": 22.0
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-26T15:27:10Z",
+          "end_utc": "2026-12-26T16:12:46Z",
+          "remaining_pct": [
+            85.0,
+            80.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 116.71,
+          "usd_per_pp": 23.34,
+          "gpt63_astra_calls": 1091,
+          "long_context_share_of_astra_short_worth": 0.1556,
+          "codex_auto_review_calls": 167,
+          "codex_auto_review_at_astra_price_usd": 13.55
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-26T16:12:46Z",
+          "end_utc": "2026-12-26T16:29:14Z",
+          "remaining_pct": [
+            80.0,
+            75.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 115.95,
+          "usd_per_pp": 23.19,
+          "gpt63_astra_calls": 1139,
+          "long_context_share_of_astra_short_worth": 0.0887,
+          "codex_auto_review_calls": 86,
+          "codex_auto_review_at_astra_price_usd": 6.03
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-26T16:29:14Z",
+          "end_utc": "2026-12-26T16:45:32Z",
+          "remaining_pct": [
+            75.0,
+            70.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 126.41,
+          "usd_per_pp": 25.28,
+          "gpt63_astra_calls": 1392,
+          "long_context_share_of_astra_short_worth": 0.0091,
+          "codex_auto_review_calls": 248,
+          "codex_auto_review_at_astra_price_usd": 11.92
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-26T16:45:32Z",
+          "end_utc": "2026-12-26T16:57:56Z",
+          "remaining_pct": [
+            70.0,
+            65.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 99.87,
+          "usd_per_pp": 19.97,
+          "gpt63_astra_calls": 1119,
+          "long_context_share_of_astra_short_worth": 0.0,
+          "codex_auto_review_calls": 236,
+          "codex_auto_review_at_astra_price_usd": 14.15
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-26T16:57:56Z",
+          "end_utc": "2026-12-26T17:14:13Z",
+          "remaining_pct": [
+            65.0,
+            60.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 119.82,
+          "usd_per_pp": 23.96,
+          "gpt63_astra_calls": 1233,
+          "long_context_share_of_astra_short_worth": 0.1172,
+          "codex_auto_review_calls": 268,
+          "codex_auto_review_at_astra_price_usd": 19.66
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-26T17:14:13Z",
+          "end_utc": "2026-12-26T17:38:59Z",
+          "remaining_pct": [
+            60.0,
+            55.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 120.74,
+          "usd_per_pp": 24.15,
+          "gpt63_astra_calls": 1089,
+          "long_context_share_of_astra_short_worth": 0.3197,
+          "codex_auto_review_calls": 398,
+          "codex_auto_review_at_astra_price_usd": 37.22
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-26T17:38:59Z",
+          "end_utc": "2026-12-26T18:08:14Z",
+          "remaining_pct": [
+            55.0,
+            50.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 106.69,
+          "usd_per_pp": 21.34,
+          "gpt63_astra_calls": 1023,
+          "long_context_share_of_astra_short_worth": 0.3697,
+          "codex_auto_review_calls": 422,
+          "codex_auto_review_at_astra_price_usd": 42.22
+        },
+        {
+          "bin": 11,
+          "start_utc": "2026-12-26T18:08:14Z",
+          "end_utc": "2026-12-26T18:33:58Z",
+          "remaining_pct": [
+            50.0,
+            45.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 117.75,
+          "usd_per_pp": 23.55,
+          "gpt63_astra_calls": 970,
+          "long_context_share_of_astra_short_worth": 0.4181,
+          "codex_auto_review_calls": 315,
+          "codex_auto_review_at_astra_price_usd": 40.84
+        },
+        {
+          "bin": 12,
+          "start_utc": "2026-12-26T18:33:58Z",
+          "end_utc": "2026-12-26T18:59:44Z",
+          "remaining_pct": [
+            45.0,
+            40.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 116.6,
+          "usd_per_pp": 23.32,
+          "gpt63_astra_calls": 974,
+          "long_context_share_of_astra_short_worth": 0.5178,
+          "codex_auto_review_calls": 274,
+          "codex_auto_review_at_astra_price_usd": 37.79
+        },
+        {
+          "bin": 13,
+          "start_utc": "2026-12-26T18:59:44Z",
+          "end_utc": "2026-12-26T19:16:10Z",
+          "remaining_pct": [
+            40.0,
+            35.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 119.09,
+          "usd_per_pp": 23.82,
+          "gpt63_astra_calls": 1035,
+          "long_context_share_of_astra_short_worth": 0.3604,
+          "codex_auto_review_calls": 294,
+          "codex_auto_review_at_astra_price_usd": 30.14
+        },
+        {
+          "bin": 14,
+          "start_utc": "2026-12-26T19:16:10Z",
+          "end_utc": "2026-12-26T19:28:30Z",
+          "remaining_pct": [
+            35.0,
+            30.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 95.81,
+          "usd_per_pp": 19.16,
+          "gpt63_astra_calls": 1068,
+          "long_context_share_of_astra_short_worth": 0.1436,
+          "codex_auto_review_calls": 276,
+          "codex_auto_review_at_astra_price_usd": 18.16
+        },
+        {
+          "bin": 15,
+          "start_utc": "2026-12-26T19:28:30Z",
+          "end_utc": "2026-12-26T19:44:47Z",
+          "remaining_pct": [
+            30.0,
+            25.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 122.32,
+          "usd_per_pp": 24.46,
+          "gpt63_astra_calls": 1350,
+          "long_context_share_of_astra_short_worth": 0.0799,
+          "codex_auto_review_calls": 327,
+          "codex_auto_review_at_astra_price_usd": 24.87
+        },
+        {
+          "bin": 16,
+          "start_utc": "2026-12-26T19:44:47Z",
+          "end_utc": "2026-12-26T19:57:59Z",
+          "remaining_pct": [
+            25.0,
+            20.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 103.99,
+          "usd_per_pp": 20.8,
+          "gpt63_astra_calls": 966,
+          "long_context_share_of_astra_short_worth": 0.2285,
+          "codex_auto_review_calls": 262,
+          "codex_auto_review_at_astra_price_usd": 24.11
+        },
+        {
+          "bin": 17,
+          "start_utc": "2026-12-26T19:57:59Z",
+          "end_utc": "2026-12-26T20:18:29Z",
+          "remaining_pct": [
+            20.0,
+            15.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 126.37,
+          "usd_per_pp": 25.27,
+          "gpt63_astra_calls": 1282,
+          "long_context_share_of_astra_short_worth": 0.3809,
+          "codex_auto_review_calls": 386,
+          "codex_auto_review_at_astra_price_usd": 38.6
+        },
+        {
+          "bin": 18,
+          "start_utc": "2026-12-26T20:18:29Z",
+          "end_utc": "2026-12-26T20:34:49Z",
+          "remaining_pct": [
+            15.0,
+            10.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 109.92,
+          "usd_per_pp": 21.98,
+          "gpt63_astra_calls": 1024,
+          "long_context_share_of_astra_short_worth": 0.426,
+          "codex_auto_review_calls": 331,
+          "codex_auto_review_at_astra_price_usd": 38.28
+        },
+        {
+          "bin": 19,
+          "start_utc": "2026-12-26T20:34:49Z",
+          "end_utc": "2026-12-26T20:55:15Z",
+          "remaining_pct": [
+            10.0,
+            4.0
+          ],
+          "delta_pp": 6.0,
+          "gpt63_astra_short_price_usd": 146.19,
+          "usd_per_pp": 24.36,
+          "gpt63_astra_calls": 1328,
+          "long_context_share_of_astra_short_worth": 0.4062,
+          "codex_auto_review_calls": 384,
+          "codex_auto_review_at_astra_price_usd": 48.94
+        },
+        {
+          "bin": 20,
+          "start_utc": "2026-12-26T20:55:15Z",
+          "end_utc": "2026-12-26T21:10:00Z",
+          "remaining_pct": [
+            4.0,
+            0.0
+          ],
+          "delta_pp": 4.0,
+          "gpt63_astra_short_price_usd": 87.2,
+          "usd_per_pp": 21.8,
+          "gpt63_astra_calls": 837,
+          "long_context_share_of_astra_short_worth": 0.349,
+          "codex_auto_review_calls": 256,
+          "codex_auto_review_at_astra_price_usd": 33.66
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-pro20x-gpt63-astra-cycle3-85pp-2026-12-27",
+      "account_ref": "C01",
+      "provider": "ChatGPT / Codex subscription (via Magpie gateways)",
+      "gateways_merged": [
+        "local-magpie"
+      ],
+      "plan": "ChatGPT Pro 20x ($200/month, user-confirmed; plan_type=pro in logs)",
+      "model": "gpt-6.3-astra",
+      "quota_window": "7 days",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_85pp_continuous_weekly_burn",
+      "weekly_official_api_equivalent_usd": 2234.812,
+      "monthly_official_api_equivalent_usd_4wk": 8939.249,
+      "standard_load_monthly_tokens": 11344224545,
+      "standard_load_monthly_yi": 113.44,
+      "standard_load_blend_usd_per_mtok": 0.788,
+      "real_usd_per_mtok_at_200": 0.01763,
+      "raw_monthly_tokens_4wk": 13383886664,
+      "sample_value_usd": 1899.59,
+      "delta_pp": 85.0,
+      "calls": 17226,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "cycle_start_utc": "2026-12-26T22:38:01Z",
+      "cycle_reset_utc": "2027-01-02T22:38:01Z",
+      "first_reading_utc": "2026-12-26T22:39:44Z",
+      "end_reading_utc": "2026-12-27T10:42:15Z",
+      "weekly_used_observed_pct": [
+        0,
+        85.0
+      ],
+      "first_http_429_utc": null,
+      "post_zero_successful_calls": null,
+      "reference_rates_usd_per_MTok": {
+        "input": 8,
+        "cache_read": 0.4,
+        "output": 40,
+        "long_context_threshold_input_tokens": 272000,
+        "long_context": {
+          "input": 16,
+          "cache_read": 0.8,
+          "output": 60
+        }
+      },
+      "observed_token_counts": {
+        "input": 65874156,
+        "cache_read": 2771602860,
+        "cache_write": 0,
+        "output": 6598900,
+        "reasoning_subset_of_output": 1954897,
+        "total_in_cache_out": 2844075916,
+        "cache_hit_rate": 0.976784,
+        "gt272k_calls": 3243,
+        "gt272k_tokens": 1273553328,
+        "gt272k_share_of_astra_tokens": 0.4478
+      },
+      "co_running_models": {
+        "codex_auto_review": {
+          "calls": 5596,
+          "input": 14295773,
+          "cache_read": 1012856634,
+          "output": 434610,
+          "total_tokens": 1027587017,
+          "share_of_all_tokens": 0.2654,
+          "weekly_worth_if_gpt63_astra_price_usd": 631.64,
+          "weekly_worth_if_gpt6_luna_price_usd": 35.02
+        },
+        "minor_other_models": {
+          "calls": 21,
+          "input": 77706,
+          "cache_read": 240378,
+          "output": 2662
+        }
+      },
+      "confidence_assessment": {
+        "grade": "high",
+        "internal_5pp_bins_diagnostic": {
+          "segments": 17,
+          "total_delta_pp": 85.0,
+          "pooled_per_100pp": 2234.811,
+          "effective_segments": 16.763,
+          "weighted_cv": 0.099,
+          "leave_one_out_max_relative_change": 0.012,
+          "rounding_delta_relative_error": 0.2
+        },
+        "one_pp_step_count": 74,
+        "one_pp_corr_usd_per_pp_vs_gt272k_share": 0.1151
+      },
+      "sensitivity_checks": {
+        "long_context_tiered_weekly_usd": 2987.4,
+        "including_auto_review_at_astra_price_weekly_usd": 2866.45,
+        "including_auto_review_at_luna_price_weekly_usd": 2269.83
+      },
+      "bins_5pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-26T22:38:01Z",
+          "end_utc": "2026-12-27T01:33:28Z",
+          "remaining_pct": [
+            100.0,
+            95.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 104.77,
+          "usd_per_pp": 20.95,
+          "gpt63_astra_calls": 958,
+          "long_context_share_of_astra_short_worth": 0.0391,
+          "codex_auto_review_calls": 0,
+          "codex_auto_review_at_astra_price_usd": 0.0
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-27T01:33:28Z",
+          "end_utc": "2026-12-27T02:01:03Z",
+          "remaining_pct": [
+            95.0,
+            90.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 115.89,
+          "usd_per_pp": 23.18,
+          "gpt63_astra_calls": 1342,
+          "long_context_share_of_astra_short_worth": 0.131,
+          "codex_auto_review_calls": 600,
+          "codex_auto_review_at_astra_price_usd": 32.0
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-27T02:01:03Z",
+          "end_utc": "2026-12-27T02:21:36Z",
+          "remaining_pct": [
+            90.0,
+            85.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 111.3,
+          "usd_per_pp": 22.26,
+          "gpt63_astra_calls": 927,
+          "long_context_share_of_astra_short_worth": 0.4193,
+          "codex_auto_review_calls": 364,
+          "codex_auto_review_at_astra_price_usd": 30.94
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-27T02:21:36Z",
+          "end_utc": "2026-12-27T02:47:31Z",
+          "remaining_pct": [
+            85.0,
+            80.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 127.15,
+          "usd_per_pp": 25.43,
+          "gpt63_astra_calls": 1046,
+          "long_context_share_of_astra_short_worth": 0.4424,
+          "codex_auto_review_calls": 297,
+          "codex_auto_review_at_astra_price_usd": 32.52
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-27T02:47:31Z",
+          "end_utc": "2026-12-27T02:59:45Z",
+          "remaining_pct": [
+            80.0,
+            75.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 98.99,
+          "usd_per_pp": 19.8,
+          "gpt63_astra_calls": 807,
+          "long_context_share_of_astra_short_worth": 0.6339,
+          "codex_auto_review_calls": 199,
+          "codex_auto_review_at_astra_price_usd": 22.28
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-27T02:59:45Z",
+          "end_utc": "2026-12-27T03:20:18Z",
+          "remaining_pct": [
+            75.0,
+            70.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 112.81,
+          "usd_per_pp": 22.56,
+          "gpt63_astra_calls": 908,
+          "long_context_share_of_astra_short_worth": 0.5658,
+          "codex_auto_review_calls": 310,
+          "codex_auto_review_at_astra_price_usd": 34.93
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-27T03:20:18Z",
+          "end_utc": "2026-12-27T03:41:53Z",
+          "remaining_pct": [
+            70.0,
+            65.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 120.41,
+          "usd_per_pp": 24.08,
+          "gpt63_astra_calls": 1068,
+          "long_context_share_of_astra_short_worth": 0.3053,
+          "codex_auto_review_calls": 271,
+          "codex_auto_review_at_astra_price_usd": 39.16
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-27T03:41:53Z",
+          "end_utc": "2026-12-27T03:58:13Z",
+          "remaining_pct": [
+            65.0,
+            60.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 122.82,
+          "usd_per_pp": 24.56,
+          "gpt63_astra_calls": 1061,
+          "long_context_share_of_astra_short_worth": 0.4417,
+          "codex_auto_review_calls": 298,
+          "codex_auto_review_at_astra_price_usd": 36.32
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-27T03:58:13Z",
+          "end_utc": "2026-12-27T04:14:39Z",
+          "remaining_pct": [
+            60.0,
+            55.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 91.49,
+          "usd_per_pp": 18.3,
+          "gpt63_astra_calls": 843,
+          "long_context_share_of_astra_short_worth": 0.3135,
+          "codex_auto_review_calls": 274,
+          "codex_auto_review_at_astra_price_usd": 18.51
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-27T04:14:39Z",
+          "end_utc": "2026-12-27T04:35:11Z",
+          "remaining_pct": [
+            55.0,
+            49.0
+          ],
+          "delta_pp": 6.0,
+          "gpt63_astra_short_price_usd": 146.62,
+          "usd_per_pp": 24.44,
+          "gpt63_astra_calls": 1231,
+          "long_context_share_of_astra_short_worth": 0.4887,
+          "codex_auto_review_calls": 291,
+          "codex_auto_review_at_astra_price_usd": 20.48
+        },
+        {
+          "bin": 11,
+          "start_utc": "2026-12-27T04:35:11Z",
+          "end_utc": "2026-12-27T04:51:37Z",
+          "remaining_pct": [
+            49.0,
+            43.0
+          ],
+          "delta_pp": 6.0,
+          "gpt63_astra_short_price_usd": 120.75,
+          "usd_per_pp": 20.12,
+          "gpt63_astra_calls": 1154,
+          "long_context_share_of_astra_short_worth": 0.3952,
+          "codex_auto_review_calls": 299,
+          "codex_auto_review_at_astra_price_usd": 22.41
+        },
+        {
+          "bin": 12,
+          "start_utc": "2026-12-27T04:51:37Z",
+          "end_utc": "2026-12-27T05:07:57Z",
+          "remaining_pct": [
+            43.0,
+            38.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 106.06,
+          "usd_per_pp": 21.21,
+          "gpt63_astra_calls": 1097,
+          "long_context_share_of_astra_short_worth": 0.2537,
+          "codex_auto_review_calls": 319,
+          "codex_auto_review_at_astra_price_usd": 27.2
+        },
+        {
+          "bin": 13,
+          "start_utc": "2026-12-27T05:07:57Z",
+          "end_utc": "2026-12-27T05:32:30Z",
+          "remaining_pct": [
+            38.0,
+            33.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 133.13,
+          "usd_per_pp": 26.62,
+          "gpt63_astra_calls": 1315,
+          "long_context_share_of_astra_short_worth": 0.2543,
+          "codex_auto_review_calls": 399,
+          "codex_auto_review_at_astra_price_usd": 43.23
+        },
+        {
+          "bin": 14,
+          "start_utc": "2026-12-27T05:32:30Z",
+          "end_utc": "2026-12-27T05:53:09Z",
+          "remaining_pct": [
+            33.0,
+            28.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 111.06,
+          "usd_per_pp": 22.21,
+          "gpt63_astra_calls": 1011,
+          "long_context_share_of_astra_short_worth": 0.4107,
+          "codex_auto_review_calls": 379,
+          "codex_auto_review_at_astra_price_usd": 46.08
+        },
+        {
+          "bin": 15,
+          "start_utc": "2026-12-27T05:53:09Z",
+          "end_utc": "2026-12-27T06:46:51Z",
+          "remaining_pct": [
+            28.0,
+            23.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 103.86,
+          "usd_per_pp": 20.77,
+          "gpt63_astra_calls": 840,
+          "long_context_share_of_astra_short_worth": 0.4688,
+          "codex_auto_review_calls": 424,
+          "codex_auto_review_at_astra_price_usd": 61.56
+        },
+        {
+          "bin": 16,
+          "start_utc": "2026-12-27T06:46:51Z",
+          "end_utc": "2026-12-27T07:14:25Z",
+          "remaining_pct": [
+            23.0,
+            18.0
+          ],
+          "delta_pp": 5.0,
+          "gpt63_astra_short_price_usd": 100.29,
+          "usd_per_pp": 20.06,
+          "gpt63_astra_calls": 825,
+          "long_context_share_of_astra_short_worth": 0.2153,
+          "codex_auto_review_calls": 295,
+          "codex_auto_review_at_astra_price_usd": 16.02
+        },
+        {
+          "bin": 17,
+          "start_utc": "2026-12-27T07:14:25Z",
+          "end_utc": "2026-12-27T10:42:15Z",
+          "remaining_pct": [
+            18.0,
+            15.0
+          ],
+          "delta_pp": 3.0,
+          "gpt63_astra_short_price_usd": 72.2,
+          "usd_per_pp": 24.07,
+          "gpt63_astra_calls": 793,
+          "long_context_share_of_astra_short_worth": 0.0057,
+          "codex_auto_review_calls": 577,
+          "codex_auto_review_at_astra_price_usd": 53.28
+        }
+      ]
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "Cycle 2 (100pp, local+US merged, 22810 gpt-6.3-astra calls): $2283.862/week -> 115.93 yi/month (5pp bins wCV=0.0759, LOO=0.0085). Cycle 3 (85pp, 17226 calls): $2234.812/week -> 113.44 yi/month.",
+    "pii_scan": "Zero emails, account identifiers, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

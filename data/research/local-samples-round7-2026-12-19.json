@@ -1,0 +1,893 @@
+{
+  "collectedAt": "2026-12-19",
+  "adoptionStatus": "adopted (2026-12-19) — independent geminiHeliumTokenMix (90/9.5/0.5, $0.2475/MTok) and derived Google AI Pro / Ultra 5x / Ultra 20x x gemini-4-helium rows added to source files; generated artifacts rebuilt by CI after merge.",
+  "scopeNote": "Sanitized single-maintainer measurement (2026-12-12 19:43:55 PT through 2026-12-19 17:34:27 PT) verifying (1) that Google AI / Antigravity bills Gemini 4 Helium from the same API-list-worth pool as Gemini 4 Neon at published 1:2 list prices ($1.50/$0.075/$7.50 vs $3.00/$0.15/$15.00 per MTok, flat 1M context without >200k multiplier), and (2) that observed Gemini 4 Helium cache share sits at ~90% (vs ~94% for Neon), supporting an independent 90/9.5/0.5 workload tier for Helium ($0.2475/MTok) alongside the existing 94/5.5/0.5 Gemini tier for Neon ($0.381/MTok). All account identifiers, emails, local paths, session IDs, session titles, and project names are omitted; screenshots are not committed.",
+  "method": {
+    "telemetrySource": "Local Antigravity SQLite conversation databases (gen_metadata + steps.metadata protobuf fields), deduplicated by provider response ID; across Sample C full weekly cycle: parse skips = 0, missing timestamps = 0, no-usage rows = 2, all 3,784 rows have trajectory_source = CORTEX_TRAJECTORY_SOURCE_CLI. Separate from round6 transcript.jsonl extraction (no SYSTEM/CHECKPOINT rows appear in gen_metadata). Cross-checked token-for-token against local TokenView aggregate for overlapping intervals prior to 2026-12-19 05:39:45 PT (zero discrepancy on Helium and Claude Opus 5.5 segments).",
+    "quotaSource": "Floating-point usageLimits readings (gemini-5h and gemini-weekly) from Antigravity quota responses paired with maintainer dashboard screenshots at 2026-12-18 22:14 PT (baseline), 2026-12-19 02:30 PT, 2026-12-19 07:35 PT, and 2026-12-19 17:44 PT.",
+    "accountIsolation": "Verified that Desktop IDE logs belong to a separate Ultra 20x account (Account E) and do not contaminate Sample C (primary Ultra 5x account). Follow-up round8 log audit (2026-12-20) clarified that CLI actually authenticated as Sample D during 2026-12-11 06:41 - 12-17 21:51 PT (241 calls / $31.55 inside this window belonged to Sample D rather than Account E), Sample D's primary ACP root briefly logged into Account E for 10 minutes on 2026-12-19 06:17-06:27 PT (27 calls / $1.13), and Sample D also used a separate secondary local CLI profile; Sample C itself remained 100% uncontaminated and all Sample C figures are unchanged (see local-samples-round8-2026-12-20.json).",
+    "separatePoolsExcluded": "37 Claude Opus 5.5 calls ($2.639 worth, 2026-12-15 06:33-06:49 PT) on the independent Claude & GPT pool are excluded from Gemini weekly totals.",
+    "pricesPerMtok": {
+      "gemini-4-helium": {
+        "input": 1.5,
+        "cacheRead": 0.075,
+        "cacheWrite": 0,
+        "output": 7.5,
+        "contextNote": "Uniform 1M context; output includes thinking tokens."
+      },
+      "gemini-4-neon": {
+        "input": 3.0,
+        "cacheRead": 0.15,
+        "cacheWrite": 0,
+        "output": 15.0,
+        "contextNote": "Uniform 1M context; output includes thinking tokens. High, XHigh, and variant labels (gemini-4-neon-r, gemini-4-neon-d) priced at the same rates."
+      }
+    }
+  },
+  "primaryAccountSampleC": {
+    "inferredPlan": "Google AI Ultra 5x ($99.99/mo)",
+    "inferredPlanBasis": "Plan name string is not recorded in local oauth-personal metadata; inferred from close convergence with adopted google_ai_ultra_5x_us x gemini-4-neon benchmark ($536.15/wk, high 208pp; 5h side-evidence $125.38-$142.11).",
+    "weeklyWindowStartUtc": "2026-12-13T03:43:55Z",
+    "weeklyWindowResetUtc": "2026-12-20T03:43:55Z",
+    "weeklyWindowStartPt": "2026-12-12 19:43:55",
+    "weeklyWindowResetPt": "2026-12-19 19:43:55",
+    "screenshotCheckpoints": [
+      {
+        "label": "baseline_T0",
+        "atPt": "2026-12-18 22:14",
+        "sessionRemainingPct": 100,
+        "weeklyRemainingPct": 54,
+        "weeklyResetCountdown": "21h 29m"
+      },
+      {
+        "label": "mid_T1",
+        "atPt": "2026-12-19 02:30",
+        "sessionRemainingPct": 98,
+        "weeklyRemainingPct": 54,
+        "weeklyResetCountdown": "17h 13m"
+      },
+      {
+        "label": "post_helium_T2",
+        "atPt": "2026-12-19 07:35",
+        "sessionRemainingPct": 88,
+        "weeklyRemainingPct": 50,
+        "weeklyResetCountdown": "12h 09m",
+        "claudeAndGptSessionRemainingPct": 100,
+        "claudeAndGptWeeklyRemainingPct": 100
+      },
+      {
+        "label": "later_T3",
+        "atPt": "2026-12-19 17:44",
+        "sessionRemainingPct": 100,
+        "weeklyRemainingPct": 48,
+        "weeklyResetCountdown": "1h 59m",
+        "claudeAndGptSessionRemainingPct": 100,
+        "claudeAndGptWeeklyRemainingPct": 100
+      }
+    ],
+    "apiQuotaReadings": [
+      {
+        "label": "T2_api",
+        "checkedAtUtc": "2026-12-19T15:39:26.822Z",
+        "gemini5hUsedPct": 12.311882,
+        "gemini5hResetsAtUtc": "2026-12-19T17:44:28.000Z",
+        "geminiWeeklyUsedPct": 50.25048,
+        "geminiWeeklyResetsAtUtc": "2026-12-20T03:43:55.000Z",
+        "thirdParty5hUsedPct": 0,
+        "thirdPartyWeeklyUsedPct": 0
+      },
+      {
+        "label": "T3_api",
+        "checkedAtUtc": "2026-12-20T01:34:27.281Z",
+        "gemini5hUsedPct": 0,
+        "gemini5hResetsAtUtc": "2026-12-20T06:34:32.000Z",
+        "geminiWeeklyUsedPct": 52.392972,
+        "geminiWeeklyResetsAtUtc": "2026-12-20T03:43:55.000Z",
+        "thirdParty5hUsedPct": 0,
+        "thirdPartyWeeklyUsedPct": 0
+      }
+    ],
+    "segments": {
+      "session_W1a_pureNeon": {
+        "rangePt": "2026-12-18 23:44:28 - 2026-12-19 02:30:00",
+        "sessionUsedPctApprox": 2,
+        "sessionUsedPctBasis": "Screenshot T1 showed 98% remaining (integer rounding band [1.5%, 2.5%]).",
+        "implied5hWorthUsd": 137.65,
+        "implied5hRoundingBandUsd": [
+          110.12,
+          183.53
+        ],
+        "usage": {
+          "totalGeminiListWorthUsd": 2.753,
+          "byModel": {
+            "neon": {
+              "calls": 59,
+              "sessions": 1,
+              "callsPerSession": 59.0,
+              "input": 445374,
+              "cacheRead": 6512988,
+              "cacheWrite": 0,
+              "output": 29331,
+              "thinkingIncludedInOutput": 16477,
+              "rawTotal": 6987693,
+              "cacheShare": 0.9321,
+              "inputShare": 0.0637,
+              "outputShare": 0.0042,
+              "hitRate": 0.936,
+              "zeroCacheCallShare": 0.0508,
+              "gt200kCalls": 0,
+              "gt200kFlatWorthUsd": 0.0,
+              "listWorthUsd": 2.753,
+              "worthShare": 1.0,
+              "blendedUsdPerMtok": 0.394,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 59
+              }
+            }
+          }
+        }
+      },
+      "session_W2a_heliumHeavy_cleanBoundary": {
+        "rangePt": "2026-12-19 04:44:28 - 2026-12-19 07:39:27",
+        "boundaryNote": "Clean reset boundary: zero calls during 04:41:39-04:51:36 PT (9m57s silence across 04:44:28 reset) and zero calls during 07:34:02-07:39:27 PT.",
+        "sessionUsedPctExact": 12.311882,
+        "implied5hWorthUsd": 138.27,
+        "counterfactuals": {
+          "ifHeliumPricedAtNeonRate_5hUsd": 262.8,
+          "if2xOver200kContext_5hUsd": 209.11,
+          "conclusion": "Flat 1x published Helium pricing ($1.50/$0.075/$7.50) yields $138.27/5h, matching pure-Neon W1a ($137.65/5h) and round6 Ultra 5x 5h depletions ($125.38-$142.11). Treating Helium as Neon-priced ($262.80/5h) or applying 2x >200k pricing ($209.11/5h) breaks consistency sharply."
+        },
+        "usage": {
+          "totalGeminiListWorthUsd": 17.024,
+          "byModel": {
+            "helium": {
+              "calls": 334,
+              "sessions": 9,
+              "callsPerSession": 37.1,
+              "input": 5337083,
+              "cacheRead": 58172693,
+              "cacheWrite": 0,
+              "output": 395041,
+              "thinkingIncludedInOutput": 167952,
+              "rawTotal": 63904817,
+              "cacheShare": 0.9103,
+              "inputShare": 0.0835,
+              "outputShare": 0.0062,
+              "hitRate": 0.916,
+              "zeroCacheCallShare": 0.0778,
+              "gt200kCalls": 147,
+              "gt200kFlatWorthUsd": 8.7215,
+              "listWorthUsd": 15.3314,
+              "worthShare": 0.9006,
+              "blendedUsdPerMtok": 0.2399,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 334
+              }
+            },
+            "neon": {
+              "calls": 15,
+              "sessions": 3,
+              "callsPerSession": 5.0,
+              "input": 279734,
+              "cacheRead": 1067043,
+              "cacheWrite": 0,
+              "output": 46224,
+              "thinkingIncludedInOutput": 32431,
+              "rawTotal": 1393001,
+              "cacheShare": 0.766,
+              "inputShare": 0.2008,
+              "outputShare": 0.0332,
+              "hitRate": 0.7923,
+              "zeroCacheCallShare": 0.2,
+              "gt200kCalls": 0,
+              "gt200kFlatWorthUsd": 0.0,
+              "listWorthUsd": 1.6926,
+              "worthShare": 0.0994,
+              "blendedUsdPerMtok": 1.2151,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 15
+              }
+            }
+          }
+        }
+      },
+      "weekly_T0_to_T2_heliumHeavy": {
+        "rangePt": "2026-12-18 22:14:00 - 2026-12-19 07:39:27",
+        "weeklyDeltaPpApprox": 4.25048,
+        "weeklyDeltaNote": "T0 screenshot showed 54% remaining (used in [45.5%, 46.5%]); T2 API exact used = 50.250480%.",
+        "impliedWeekWorthUsd": 587.93,
+        "impliedWeekRoundingBandUsd": [
+          526.05,
+          666.31
+        ],
+        "usage": {
+          "totalGeminiListWorthUsd": 24.9899,
+          "byModel": {
+            "helium": {
+              "calls": 434,
+              "sessions": 11,
+              "callsPerSession": 39.5,
+              "input": 6880106,
+              "cacheRead": 71816902,
+              "cacheWrite": 0,
+              "output": 498984,
+              "thinkingIncludedInOutput": 216737,
+              "rawTotal": 79195992,
+              "cacheShare": 0.9068,
+              "inputShare": 0.0869,
+              "outputShare": 0.0063,
+              "hitRate": 0.9126,
+              "zeroCacheCallShare": 0.0829,
+              "gt200kCalls": 188,
+              "gt200kFlatWorthUsd": 10.6518,
+              "listWorthUsd": 19.4488,
+              "worthShare": 0.7783,
+              "blendedUsdPerMtok": 0.2456,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 434
+              }
+            },
+            "neon": {
+              "calls": 89,
+              "sessions": 6,
+              "callsPerSession": 14.8,
+              "input": 909657,
+              "cacheRead": 8779307,
+              "cacheWrite": 0,
+              "output": 99684,
+              "thinkingIncludedInOutput": 67962,
+              "rawTotal": 9788648,
+              "cacheShare": 0.8969,
+              "inputShare": 0.0929,
+              "outputShare": 0.0102,
+              "hitRate": 0.9061,
+              "zeroCacheCallShare": 0.0899,
+              "gt200kCalls": 0,
+              "gt200kFlatWorthUsd": 0.0,
+              "listWorthUsd": 5.5411,
+              "worthShare": 0.2217,
+              "blendedUsdPerMtok": 0.5661,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 89
+              }
+            }
+          }
+        }
+      },
+      "weekly_T0_to_T3_mixed": {
+        "rangePt": "2026-12-18 22:14:00 - 2026-12-19 17:34:27",
+        "weeklyDeltaPpApprox": 6.392972,
+        "impliedWeekWorthUsd": 591.98,
+        "impliedWeekRoundingBandUsd": [
+          549.04,
+          642.21
+        ],
+        "usage": {
+          "totalGeminiListWorthUsd": 37.845,
+          "byModel": {
+            "helium": {
+              "calls": 451,
+              "sessions": 11,
+              "callsPerSession": 41.0,
+              "input": 8247352,
+              "cacheRead": 76168459,
+              "cacheWrite": 0,
+              "output": 506950,
+              "thinkingIncludedInOutput": 221655,
+              "rawTotal": 84922761,
+              "cacheShare": 0.8969,
+              "inputShare": 0.0971,
+              "outputShare": 0.006,
+              "hitRate": 0.9023,
+              "zeroCacheCallShare": 0.0887,
+              "gt200kCalls": 205,
+              "gt200kFlatWorthUsd": 13.0888,
+              "listWorthUsd": 21.8858,
+              "worthShare": 0.5783,
+              "blendedUsdPerMtok": 0.2577,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 451
+              }
+            },
+            "neon": {
+              "calls": 217,
+              "sessions": 14,
+              "callsPerSession": 15.5,
+              "input": 2046949,
+              "cacheRead": 18597188,
+              "cacheWrite": 0,
+              "output": 468588,
+              "thinkingIncludedInOutput": 331580,
+              "rawTotal": 21112725,
+              "cacheShare": 0.8809,
+              "inputShare": 0.097,
+              "outputShare": 0.0222,
+              "hitRate": 0.9008,
+              "zeroCacheCallShare": 0.0783,
+              "gt200kCalls": 0,
+              "gt200kFlatWorthUsd": 0.0,
+              "listWorthUsd": 15.9592,
+              "worthShare": 0.4217,
+              "blendedUsdPerMtok": 0.7559,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 217
+              }
+            }
+          }
+        }
+      },
+      "weekly_T2_to_T3_exactApi": {
+        "rangePt": "2026-12-19 07:39:27 - 2026-12-19 17:34:27",
+        "weeklyDeltaPpExact": 2.142492,
+        "impliedWeekWorthUsd": 600.01,
+        "usage": {
+          "totalGeminiListWorthUsd": 12.8551,
+          "byModel": {
+            "helium": {
+              "calls": 17,
+              "sessions": 1,
+              "callsPerSession": 17.0,
+              "input": 1367246,
+              "cacheRead": 4351557,
+              "cacheWrite": 0,
+              "output": 7966,
+              "thinkingIncludedInOutput": 4918,
+              "rawTotal": 5726769,
+              "cacheShare": 0.7599,
+              "inputShare": 0.2387,
+              "outputShare": 0.0014,
+              "hitRate": 0.7609,
+              "zeroCacheCallShare": 0.2353,
+              "gt200kCalls": 17,
+              "gt200kFlatWorthUsd": 2.437,
+              "listWorthUsd": 2.437,
+              "worthShare": 0.1896,
+              "blendedUsdPerMtok": 0.4255,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 17
+              }
+            },
+            "neon": {
+              "calls": 128,
+              "sessions": 8,
+              "callsPerSession": 16.0,
+              "input": 1137292,
+              "cacheRead": 9817881,
+              "cacheWrite": 0,
+              "output": 368904,
+              "thinkingIncludedInOutput": 263618,
+              "rawTotal": 11324077,
+              "cacheShare": 0.867,
+              "inputShare": 0.1004,
+              "outputShare": 0.0326,
+              "hitRate": 0.8962,
+              "zeroCacheCallShare": 0.0703,
+              "gt200kCalls": 0,
+              "gt200kFlatWorthUsd": 0.0,
+              "listWorthUsd": 10.4181,
+              "worthShare": 0.8104,
+              "blendedUsdPerMtok": 0.92,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 128
+              }
+            }
+          }
+        }
+      },
+      "fullCycle_to_T2_exactApi": {
+        "rangePt": "2026-12-12 19:43:55 - 2026-12-19 07:39:27",
+        "weeklyUsedPctExact": 50.25048,
+        "impliedWeekWorthUsd": 579.28,
+        "usage": {
+          "totalGeminiListWorthUsd": 291.0922,
+          "byModel": {
+            "helium": {
+              "calls": 450,
+              "sessions": 11,
+              "callsPerSession": 40.9,
+              "input": 6953015,
+              "cacheRead": 72407022,
+              "cacheWrite": 0,
+              "output": 514317,
+              "thinkingIncludedInOutput": 221301,
+              "rawTotal": 79874354,
+              "cacheShare": 0.9065,
+              "inputShare": 0.087,
+              "outputShare": 0.0064,
+              "hitRate": 0.9124,
+              "zeroCacheCallShare": 0.0822,
+              "gt200kCalls": 188,
+              "gt200kFlatWorthUsd": 10.6518,
+              "listWorthUsd": 19.7174,
+              "worthShare": 0.0677,
+              "blendedUsdPerMtok": 0.2469,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 450
+              }
+            },
+            "neon": {
+              "calls": 3152,
+              "sessions": 77,
+              "callsPerSession": 40.9,
+              "input": 35069835,
+              "cacheRead": 600313441,
+              "cacheWrite": 0,
+              "output": 5074547,
+              "thinkingIncludedInOutput": 3159866,
+              "rawTotal": 640457823,
+              "cacheShare": 0.9373,
+              "inputShare": 0.0548,
+              "outputShare": 0.0079,
+              "hitRate": 0.9448,
+              "zeroCacheCallShare": 0.0406,
+              "gt200kCalls": 1547,
+              "gt200kFlatWorthUsd": 154.5584,
+              "listWorthUsd": 271.3747,
+              "worthShare": 0.9323,
+              "blendedUsdPerMtok": 0.4237,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 2748,
+                "gemini-4-neon-r": 404
+              }
+            }
+          }
+        }
+      },
+      "fullCycle_to_T3_exactApi": {
+        "rangePt": "2026-12-12 19:43:55 - 2026-12-19 17:34:27",
+        "weeklyUsedPctExact": 52.392972,
+        "impliedWeekWorthUsd": 580.13,
+        "weeklyTo5hRatio": 4.2,
+        "ratioVsAdoptedUltra5xBenchmark": 1.082,
+        "usage": {
+          "totalGeminiListWorthUsd": 303.9473,
+          "byModel": {
+            "helium": {
+              "calls": 467,
+              "sessions": 11,
+              "callsPerSession": 42.5,
+              "input": 8320261,
+              "cacheRead": 76758579,
+              "cacheWrite": 0,
+              "output": 522283,
+              "thinkingIncludedInOutput": 226219,
+              "rawTotal": 85601123,
+              "cacheShare": 0.8967,
+              "inputShare": 0.0972,
+              "outputShare": 0.0061,
+              "hitRate": 0.9022,
+              "zeroCacheCallShare": 0.0878,
+              "gt200kCalls": 205,
+              "gt200kFlatWorthUsd": 13.0888,
+              "listWorthUsd": 22.1544,
+              "worthShare": 0.0729,
+              "blendedUsdPerMtok": 0.2588,
+              "modelLabelsSeen": {
+                "gemini-4-helium": 467
+              }
+            },
+            "neon": {
+              "calls": 3280,
+              "sessions": 85,
+              "callsPerSession": 38.6,
+              "input": 36207127,
+              "cacheRead": 610131322,
+              "cacheWrite": 0,
+              "output": 5443451,
+              "thinkingIncludedInOutput": 3423484,
+              "rawTotal": 651781900,
+              "cacheShare": 0.9361,
+              "inputShare": 0.0556,
+              "outputShare": 0.0084,
+              "hitRate": 0.944,
+              "zeroCacheCallShare": 0.0418,
+              "gt200kCalls": 1547,
+              "gt200kFlatWorthUsd": 154.5584,
+              "listWorthUsd": 281.7928,
+              "worthShare": 0.9271,
+              "blendedUsdPerMtok": 0.4323,
+              "modelLabelsSeen": {
+                "gemini-4-neon": 2876,
+                "gemini-4-neon-r": 404
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "telemetryAuditHeliumVsNeon": {
+    "windowPt": "2026-12-12 19:43:55 - 2026-12-19 17:34:27",
+    "note": "Compares observed cacheShare (cacheRead / rawTotal), hitRate (cacheRead / (input + cacheRead)), and outputShare (output / rawTotal) across all local Antigravity instances (3 ACP accounts + Desktop IDE + CLI).",
+    "allAntigravity": {
+      "totalGeminiListWorthUsd": 2987.7137,
+      "byModel": {
+        "helium": {
+          "calls": 1794,
+          "sessions": 56,
+          "callsPerSession": 32.0,
+          "input": 23907575,
+          "cacheRead": 255639617,
+          "cacheWrite": 0,
+          "output": 3574560,
+          "thinkingIncludedInOutput": 1582947,
+          "rawTotal": 283121752,
+          "cacheShare": 0.9029,
+          "inputShare": 0.0844,
+          "outputShare": 0.0126,
+          "hitRate": 0.9145,
+          "zeroCacheCallShare": 0.0719,
+          "gt200kCalls": 488,
+          "gt200kFlatWorthUsd": 33.8495,
+          "listWorthUsd": 81.8435,
+          "worthShare": 0.0274,
+          "blendedUsdPerMtok": 0.2891,
+          "modelLabelsSeen": {
+            "gemini-4-helium": 1794
+          }
+        },
+        "neon": {
+          "calls": 34948,
+          "sessions": 640,
+          "callsPerSession": 54.6,
+          "input": 370190362,
+          "cacheRead": 7330225036,
+          "cacheWrite": 0,
+          "output": 46384356,
+          "thinkingIncludedInOutput": 24785948,
+          "rawTotal": 7746799754,
+          "cacheShare": 0.9462,
+          "inputShare": 0.0478,
+          "outputShare": 0.006,
+          "hitRate": 0.9519,
+          "zeroCacheCallShare": 0.0385,
+          "gt200kCalls": 17760,
+          "gt200kFlatWorthUsd": 1809.921,
+          "listWorthUsd": 2905.8702,
+          "worthShare": 0.9726,
+          "blendedUsdPerMtok": 0.3751,
+          "modelLabelsSeen": {
+            "gemini-4-neon": 34531,
+            "gemini-4-neon-d": 13,
+            "gemini-4-neon-r": 404
+          }
+        }
+      }
+    },
+    "byClientType": {
+      "sampleC_ultra5x_dailyInteractive": {
+        "totalGeminiListWorthUsd": 303.9473,
+        "byModel": {
+          "helium": {
+            "calls": 467,
+            "sessions": 11,
+            "callsPerSession": 42.5,
+            "input": 8320261,
+            "cacheRead": 76758579,
+            "cacheWrite": 0,
+            "output": 522283,
+            "thinkingIncludedInOutput": 226219,
+            "rawTotal": 85601123,
+            "cacheShare": 0.8967,
+            "inputShare": 0.0972,
+            "outputShare": 0.0061,
+            "hitRate": 0.9022,
+            "zeroCacheCallShare": 0.0878,
+            "gt200kCalls": 205,
+            "gt200kFlatWorthUsd": 13.0888,
+            "listWorthUsd": 22.1544,
+            "worthShare": 0.0729,
+            "blendedUsdPerMtok": 0.2588,
+            "modelLabelsSeen": {
+              "gemini-4-helium": 467
+            }
+          },
+          "neon": {
+            "calls": 3280,
+            "sessions": 85,
+            "callsPerSession": 38.6,
+            "input": 36207127,
+            "cacheRead": 610131322,
+            "cacheWrite": 0,
+            "output": 5443451,
+            "thinkingIncludedInOutput": 3423484,
+            "rawTotal": 651781900,
+            "cacheShare": 0.9361,
+            "inputShare": 0.0556,
+            "outputShare": 0.0084,
+            "hitRate": 0.944,
+            "zeroCacheCallShare": 0.0418,
+            "gt200kCalls": 1547,
+            "gt200kFlatWorthUsd": 154.5584,
+            "listWorthUsd": 281.7928,
+            "worthShare": 0.9271,
+            "blendedUsdPerMtok": 0.4323,
+            "modelLabelsSeen": {
+              "gemini-4-neon": 2876,
+              "gemini-4-neon-r": 404
+            }
+          }
+        }
+      },
+      "sampleD_ultra5x_dailyInteractive": {
+        "totalGeminiListWorthUsd": 300.4621,
+        "byModel": {
+          "helium": {
+            "calls": 162,
+            "sessions": 6,
+            "callsPerSession": 27.0,
+            "input": 1879579,
+            "cacheRead": 21123256,
+            "cacheWrite": 0,
+            "output": 310583,
+            "thinkingIncludedInOutput": 122514,
+            "rawTotal": 23313418,
+            "cacheShare": 0.9061,
+            "inputShare": 0.0806,
+            "outputShare": 0.0133,
+            "hitRate": 0.9183,
+            "zeroCacheCallShare": 0.0741,
+            "gt200kCalls": 44,
+            "gt200kFlatWorthUsd": 2.0151,
+            "listWorthUsd": 6.733,
+            "worthShare": 0.0224,
+            "blendedUsdPerMtok": 0.2888,
+            "modelLabelsSeen": {
+              "gemini-4-helium": 162
+            }
+          },
+          "neon": {
+            "calls": 3093,
+            "sessions": 124,
+            "callsPerSession": 24.9,
+            "input": 40997313,
+            "cacheRead": 544558148,
+            "cacheWrite": 0,
+            "output": 5936898,
+            "thinkingIncludedInOutput": 4144348,
+            "rawTotal": 591492359,
+            "cacheShare": 0.9207,
+            "inputShare": 0.0693,
+            "outputShare": 0.01,
+            "hitRate": 0.93,
+            "zeroCacheCallShare": 0.0721,
+            "gt200kCalls": 1290,
+            "gt200kFlatWorthUsd": 135.5601,
+            "listWorthUsd": 293.7291,
+            "worthShare": 0.9776,
+            "blendedUsdPerMtok": 0.4966,
+            "modelLabelsSeen": {
+              "gemini-4-neon": 3093
+            }
+          }
+        }
+      },
+      "accountE_ultra20x_acp": {
+        "totalGeminiListWorthUsd": 2189.0448,
+        "byModel": {
+          "helium": {
+            "calls": 21,
+            "sessions": 1,
+            "callsPerSession": 21.0,
+            "input": 156505,
+            "cacheRead": 991590,
+            "cacheWrite": 0,
+            "output": 13254,
+            "thinkingIncludedInOutput": 5087,
+            "rawTotal": 1161349,
+            "cacheShare": 0.8538,
+            "inputShare": 0.1348,
+            "outputShare": 0.0114,
+            "hitRate": 0.8637,
+            "zeroCacheCallShare": 0.0952,
+            "gt200kCalls": 0,
+            "gt200kFlatWorthUsd": 0.0,
+            "listWorthUsd": 0.4085,
+            "worthShare": 0.0002,
+            "blendedUsdPerMtok": 0.3518,
+            "modelLabelsSeen": {
+              "gemini-4-helium": 21
+            }
+          },
+          "neon": {
+            "calls": 27199,
+            "sessions": 391,
+            "callsPerSession": 69.6,
+            "input": 270431083,
+            "cacheRead": 5866251014,
+            "cacheWrite": 0,
+            "output": 33160355,
+            "thinkingIncludedInOutput": 16192414,
+            "rawTotal": 6169842452,
+            "cacheShare": 0.9508,
+            "inputShare": 0.0438,
+            "outputShare": 0.0054,
+            "hitRate": 0.9559,
+            "zeroCacheCallShare": 0.0327,
+            "gt200kCalls": 14153,
+            "gt200kFlatWorthUsd": 1421.2665,
+            "listWorthUsd": 2188.6362,
+            "worthShare": 0.9998,
+            "blendedUsdPerMtok": 0.3547,
+            "modelLabelsSeen": {
+              "gemini-4-neon": 27186,
+              "gemini-4-neon-d": 13
+            }
+          }
+        }
+      },
+      "desktopIde_onAccountE_frontendRedesignHeavy": {
+        "totalGeminiListWorthUsd": 47.7448,
+        "byModel": {
+          "helium": {
+            "calls": 595,
+            "sessions": 16,
+            "callsPerSession": 37.2,
+            "input": 9327811,
+            "cacheRead": 96538915,
+            "cacheWrite": 0,
+            "output": 1359639,
+            "thinkingIncludedInOutput": 313162,
+            "rawTotal": 107226365,
+            "cacheShare": 0.9003,
+            "inputShare": 0.087,
+            "outputShare": 0.0127,
+            "hitRate": 0.9119,
+            "zeroCacheCallShare": 0.079,
+            "gt200kCalls": 188,
+            "gt200kFlatWorthUsd": 15.619,
+            "listWorthUsd": 31.4294,
+            "worthShare": 0.6583,
+            "blendedUsdPerMtok": 0.2931,
+            "modelLabelsSeen": {
+              "gemini-4-helium": 595
+            }
+          },
+          "neon": {
+            "calls": 289,
+            "sessions": 9,
+            "callsPerSession": 32.1,
+            "input": 2687719,
+            "cacheRead": 29090565,
+            "cacheWrite": 0,
+            "output": 259245,
+            "thinkingIncludedInOutput": 133074,
+            "rawTotal": 32037529,
+            "cacheShare": 0.908,
+            "inputShare": 0.0839,
+            "outputShare": 0.0081,
+            "hitRate": 0.9154,
+            "zeroCacheCallShare": 0.0692,
+            "gt200kCalls": 31,
+            "gt200kFlatWorthUsd": 2.6065,
+            "listWorthUsd": 16.3154,
+            "worthShare": 0.3417,
+            "blendedUsdPerMtok": 0.5093,
+            "modelLabelsSeen": {
+              "gemini-4-neon": 289
+            }
+          }
+        }
+      },
+      "cli_onAccountE_xhighBenchmarkHeavy": {
+        "totalGeminiListWorthUsd": 146.5147,
+        "byModel": {
+          "helium": {
+            "calls": 549,
+            "sessions": 22,
+            "callsPerSession": 25.0,
+            "input": 4223419,
+            "cacheRead": 60227277,
+            "cacheWrite": 0,
+            "output": 1368801,
+            "thinkingIncludedInOutput": 915965,
+            "rawTotal": 65819497,
+            "cacheShare": 0.915,
+            "inputShare": 0.0642,
+            "outputShare": 0.0208,
+            "hitRate": 0.9345,
+            "zeroCacheCallShare": 0.0492,
+            "gt200kCalls": 51,
+            "gt200kFlatWorthUsd": 3.1266,
+            "listWorthUsd": 21.1182,
+            "worthShare": 0.1441,
+            "blendedUsdPerMtok": 0.3208,
+            "modelLabelsSeen": {
+              "gemini-4-helium": 549
+            }
+          },
+          "neon": {
+            "calls": 1087,
+            "sessions": 31,
+            "callsPerSession": 35.1,
+            "input": 19867120,
+            "cacheRead": 280193987,
+            "cacheWrite": 0,
+            "output": 1584407,
+            "thinkingIncludedInOutput": 892628,
+            "rawTotal": 301645514,
+            "cacheShare": 0.9289,
+            "inputShare": 0.0659,
+            "outputShare": 0.0053,
+            "hitRate": 0.9338,
+            "zeroCacheCallShare": 0.0699,
+            "gt200kCalls": 739,
+            "gt200kFlatWorthUsd": 95.9296,
+            "listWorthUsd": 125.3966,
+            "worthShare": 0.8559,
+            "blendedUsdPerMtok": 0.4157,
+            "modelLabelsSeen": {
+              "gemini-4-neon": 1087
+            }
+          }
+        }
+      }
+    },
+    "effortBreakdownFrozen": {
+      "helium": {
+        "Gemini Helium (XHigh)": 1773,
+        "Gemini Helium (High)": 21
+      },
+      "neon": {
+        "Gemini 4 Neon (XHigh)": 13502,
+        "Gemini 4 Neon (High)": 14800,
+        "Gemini Neon (High)": 2960,
+        "Gemini Neon (XHigh)": 3656,
+        "Gemini 4 Neon (Medium)": 13,
+        "Gemini 4 Neon (Low)": 17
+      }
+    },
+    "whyAggregateHeliumOutputWasHigher": "In Sample C daily interactive use, Helium outputShare (0.61%) is lower than Neon (0.84%). The higher aggregate Helium outputShare (1.26%) was skewed by (1) Desktop IDE sessions dominated by large frontend redesign outputs (outputShare 1.27%), (2) CLI benchmark runs on XHigh reasoning with long thinking traces (outputShare 2.08%), and (3) 98.8% of Helium calls running at XHigh vs roughly half of Neon calls at High.",
+    "whyIndependentHelium90Workload": "Across all Antigravity clients (cacheShare 90.29%), Sample C alone (89.67%), and Desktop IDE (90.03%), Helium cacheShare clusters around 90% (with higher zero-cache call share on Sample C: 8.8% vs Neon 4.2% despite similar session length 42.5 vs 38.6 calls/session). Holding outputShare equal to standard convention (0.5%), Helium maps to 90/9.5/0.5 ($0.2475/MTok) vs Neon 94/5.5/0.5 ($0.381/MTok) — an effective token ratio of 1.54x rather than the 2.00x list-price ratio."
+  },
+  "proposedHeliumTierDerivation": {
+    "status": "Adopted in data/conventions.json (geminiHeliumTokenMix) and scripts/build_adopted.py on 2026-12-19 (generated outputs rebuilt after merge).",
+    "heliumWorkloadMix": {
+      "cache": 0.9,
+      "input": 0.095,
+      "output": 0.005,
+      "blendedUsdPerMtok": 0.24750000000000003
+    },
+    "neonWorkloadMixRef": {
+      "cache": 0.94,
+      "input": 0.055,
+      "output": 0.005,
+      "blendedUsdPerMtok": 0.381
+    },
+    "effectiveTokenRatioVsNeon": 1.5394,
+    "monthWeeks": 4,
+    "derivedFromAdoptedNeonBenchmarks": [
+      {
+        "planId": "google_ai_pro_us",
+        "priceUsd": 19.99,
+        "adoptedNeonWeekWorthUsd": 87.89251,
+        "adoptedNeonMonthYi": 9.23,
+        "derivedHelium90MonthYi": 14.2,
+        "derivedHelium90UsdPerMtok": 0.01408,
+        "suggestedMethod": "derived",
+        "suggestedConfidence": "low"
+      },
+      {
+        "planId": "google_ai_ultra_5x_us",
+        "priceUsd": 99.99,
+        "adoptedNeonWeekWorthUsd": 536.14641,
+        "adoptedNeonMonthYi": 56.29,
+        "derivedHelium90MonthYi": 86.65,
+        "derivedHelium90UsdPerMtok": 0.01154,
+        "suggestedMethod": "derived",
+        "suggestedConfidence": "medium",
+        "standaloneSampleCHelium90MonthYi": 93.76
+      },
+      {
+        "planId": "google_ai_ultra_20x_us",
+        "priceUsd": 199.99,
+        "adoptedNeonWeekWorthUsd": 1751.72455,
+        "adoptedNeonMonthYi": 183.91,
+        "derivedHelium90MonthYi": 283.11,
+        "derivedHelium90UsdPerMtok": 0.00706,
+        "suggestedMethod": "derived",
+        "suggestedConfidence": "low"
+      }
+    ]
+  }
+}

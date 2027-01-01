@@ -1,0 +1,248 @@
+{
+  "collectedAt": "2026-12-07",
+  "collectionMethod": "Manual capture around 10:30 Beijing time / 02:30Z on 2026-12-07 of the official Command Code GOAT plan page (https://commandcode.ai/docs/plans/goat), the pricing-limits resource page (https://commandcode.ai/docs/resources/pricing-limits) and the public pricing page (https://commandcode.ai/pricing). https://commandcode.ai/plans/goat still 301-redirects to /docs/plans/goat. All surfaces were compared against the 2026-12-06 captures of the same URLs. Every price, limit, estimate and sentence below is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://commandcode.ai/pricing"
+  ],
+  "scope": "Command Code GOAT official catalog only. The change observed on 2026-12-07 is that the already-listed paid model 'SubQ Savant 1.4' (slug subq-savant-1-4, plan-page id 'subquadratic/subq-savant-1.4', pricing-limits id 'subq-savant-1.4'), first recorded as a paid GOAT row on 2026-12-04, now carries a 100% free deal while the free tier lasts. This is the same catalog id as the paid row, not a new free SKU. Effective billed rates are $0 / $0 / $0 per MTok (input / output / cache read); listRates remain $0.10 / $0.50 / $0.01. The deal id is subq-savant-1-4-free, discountPercent 100, endsWhen / term 'while the free tier lasts', label Free. The official estimated-requests table now publishes Free / Free / Free for this model (previously 4,410 / 11,000 / 22,100). The deal details page states: every request is billed $0; up to 1000 requests a day per account, resetting at midnight UTC; available to all customers (Go, GOAT, Pro, Max, Ultra, and Team Pro); $1 of credits is needed in the account to start a session; on GOAT and Pro the deal is applied automatically and free requests do not draw down per-model allowances; not routed under ZDR because the provider may keep prompts and outputs and train on them; a free tier can change or end without notice, after which requests are billed at the provider's price. Plan-page budgetUsd and the credits column stay 15 / '$15'. minPlanName stays Go. Request shape stays 800 / 200 / 50,000. Cache write stays unpublished ($undefined / rendered em dash). Paid budgetUsd row count stays 71. Plan-page counters moved Deals 5 → 6 and Free 4 → 5; All plans stays 114 and GOAT plan stays 83. The Deals $15 sentence is unchanged and still names SubQ Savant 1.4. Every other paid GOAT row keeps the same budgetUsd / rates / shape (GLM-5.3 stays at budgetUsd 70). Shared-pool wording did not change. The /pricing page nowMs moved 1796524304416 → 1796610609915; visible changelog is still v1.95.0; that page still does not list 'Free on SubQ Savant 1.4'. Research-only — not adopted; no computed allowance, no monthlyYi, no blended price, no script change, no leaderboard/score data.",
+  "adoptionStatus": "research-only; not adopted; no command_code_goat × subq-savant-1.4 row in adopted.csv yet — adding one requires a COMMAND_CODE_GOAT_MODELS entry in scripts/build_adopted.py, left to maintainer review. This file does not add that row and does not compute an adopted value under either the previous paid three-part price or today's $0 billed rates / 1000-requests-a-day free tier.",
+  "previousCapture": {
+    "capturedAt": "2026-12-06",
+    "file": "goat-inkling-m4-savant-round1-2026-12-04.json",
+    "previousCaptureNote": "The immediately preceding official-page capture used for today's comparison is the 2026-12-06 snapshot of docs/plans/goat, docs/resources/pricing-limits and /pricing, on which SubQ Savant 1.4 was still a paid row at $0.10 / $0.50 / $0.01 with no deal object. The related-file pointer below is the last stored Command Code GOAT research record that first documented this model as a paid catalog entry (2026-12-04). The 2026-12-05 research file goat-ergo-cache-write-round2-2026-12-05.json recorded that other already-listed paid rows, including this one, were unchanged that day; the 2026-12-06 official capture likewise left this row's paid rates and budgetUsd unchanged (the only Command Code catalog movement that day was the untracked free stealth preview Tinsel Alpha, snapshot-only).",
+    "baselineValues": {
+      "subqSavant14": {
+        "name": "SubQ Savant 1.4",
+        "slug": "subq-savant-1-4",
+        "planPageId": "subquadratic/subq-savant-1.4",
+        "pricingLimitsId": "subq-savant-1.4",
+        "budgetUsd": 15,
+        "creditsColumnDisplay": "$15",
+        "rates": {
+          "inputCost": 0.1,
+          "outputCost": 0.5,
+          "cacheReadCost": 0.01
+        },
+        "deal": null,
+        "dealNote": "On 2026-12-06 the plan-page RSC deal object was unpublished ($undefined) and the pricing-limits row had no deal / tip.",
+        "renderedTableName": "SubQ Savant 1.4",
+        "renderedInput": "$0.10",
+        "renderedOutput": "$0.50",
+        "renderedCachedRead": "$0.01",
+        "renderedCacheWrite": "—",
+        "shape": {
+          "inputTokens": 800,
+          "outputTokens": 200,
+          "cacheReadTokens": 50000
+        },
+        "officialRequestEstimates": "4,410 / 11,000 / 22,100",
+        "minPlanName": "Go",
+        "planBudgetUsd": {
+          "go": 6,
+          "goat": 15,
+          "pro": 25
+        },
+        "planAllowanceUsd": {
+          "go": 6,
+          "goat": 15,
+          "pro": 25
+        },
+        "rscBlendedCostPerMTok": 0.2
+      },
+      "goatModelCounters": {
+        "planPageAllPlansCount": 114,
+        "planPageGoatPlanCount": 83,
+        "planPageDealsCount": 5,
+        "planPageFreeCount": 4,
+        "planPagePaidBudgetUsdRowCount": 71,
+        "pricingLimitsNamedRowsCount": 116
+      },
+      "glm53": {
+        "rscBudgetUsd": 70,
+        "note": "GLM-5.3 keeps budgetUsd 70 on both the 2026-12-06 and the 2026-12-07 plan-page payloads; its rates, request shape and timeOfDay are unchanged."
+      },
+      "dealsSentence": "Qwen 4 Max, Tencent Hy4 Flash, Inkling 2 Mini, GLM-5.4 and SubQ Savant 1.4 start at $15.",
+      "goatSharedPoolWording": {
+        "fiveHour": "up to $20 of usage",
+        "weekly": "up to $50 of usage",
+        "monthly": "up to $100 of usage"
+      }
+    },
+    "diff": {
+      "modelsAdded": [],
+      "modelsRemoved": [],
+      "budgetUsdChanged": false,
+      "ratesChanged": true,
+      "ratesChangedDetail": "Only SubQ Savant 1.4: billed rates moved from $0.10 / $0.50 / $0.01 to $0 / $0 / $0, with listRates retaining the previous three-part price; a new 100% free deal (id subq-savant-1-4-free, 'while the free tier lasts', up to 1000 requests a day) is now attached to the same catalog id. budgetUsd stays 15. No other paid GOAT row changed rates or budgetUsd.",
+      "counterChange": {
+        "planPagePaidBudgetUsdRowCount": "71 -> 71",
+        "planPageAllPlansCount": "114 -> 114",
+        "planPageGoatPlanCount": "83 -> 83",
+        "planPageDealsCount": "5 -> 6",
+        "planPageFreeCount": "4 -> 5",
+        "pricingLimitsNamedRowsCount": "116 -> 116"
+      },
+      "note": "Compared with the 2026-12-06 capture of the same pages, the only paid GOAT catalog change is that SubQ Savant 1.4 is now on a 100% free deal while the free tier lasts. It remains a single catalog row (same slug / ids); this is not a newly added free model. Every other paid GOAT row keeps the same budgetUsd / rates / shape; GLM-5.3 stays at budgetUsd 70. The Deals and Free counters each rose by 1 because of this deal. The $15 Deals sentence is unchanged."
+    }
+  },
+  "observed": {
+    "paidModel": {
+      "name": "SubQ Savant 1.4",
+      "slug": "subq-savant-1-4",
+      "modelId": "subquadratic/subq-savant-1.4",
+      "idVariants": {
+        "planPageId": "subquadratic/subq-savant-1.4",
+        "apiId": "subquadratic/subq-savant-1.4",
+        "pricingLimitsId": "subq-savant-1.4"
+      },
+      "vendor": "Subquadratic",
+      "category": "opensource",
+      "blurb": "long-context reasoning model with 4M context",
+      "launchedAt": "2026-12-02",
+      "minPlanName": "Go",
+      "contextWindow": 4194304,
+      "reasoning": true,
+      "vision": true,
+      "availability": {
+        "individual-go": true,
+        "individual-go-v1": true,
+        "individual-goat": true,
+        "individual-pro": true,
+        "individual-pro-v1": true,
+        "individual-provider": true,
+        "individual-max": true,
+        "individual-ultra": true,
+        "teams-pro": true,
+        "all": true
+      },
+      "threePartPrice": {
+        "unit": "USD / MTok",
+        "inputPerMTokUsd": 0,
+        "outputPerMTokUsd": 0,
+        "cachedReadPerMTokUsd": 0,
+        "cacheWritePerMTokUsd": null,
+        "cacheWriteNote": "cacheWriteCost is still unpublished on the plan-page RSC payload ($undefined). The rendered models table still shows an em dash in the cache-write column.",
+        "listRates": {
+          "inputPerMTokUsd": 0.1,
+          "outputPerMTokUsd": 0.5,
+          "cachedReadPerMTokUsd": 0.01,
+          "source": "plan-page and pricing-limits tiers[].listRates, transcribed as published"
+        },
+        "rscBlendedCostPerMTok": 0,
+        "rscAgentLoopInputPerMTok": 0,
+        "blendedNote": "blendedCostPerMTok and agentLoopInputPerMTok are transcribed from the plan-page RSC payload as published (both 0 today); they are not computed or rounded in this file. On 2026-12-06 those published figures were 0.2 and 0.037000000000000005."
+      },
+      "renderedTableRow": {
+        "note": "Plan-page rendered models table row for this model, read field by field.",
+        "nameAsPublished": "SubQ Savant 1.4 Free",
+        "context": "4.2M",
+        "input": "$0.10 Free",
+        "output": "$0.50 Free",
+        "cachedRead": "$0.01 Free",
+        "cacheWrite": "—",
+        "credits": "$15"
+      },
+      "monthlyCredits": {
+        "goatBudgetUsd": 15,
+        "creditsColumnDisplay": "$15",
+        "planBudgetNote": "The plan-page budgetUsd row and the rendered monthly-credits column still publish 15 / '$15' (RSC credits field '$$15'). In the 2026-12-07 pricing-limits payload, the separate planBudgetUsd / planAllowanceUsd / list-price object for id subq-savant-1.4 is no longer present in that array (the array's planBudgetUsd key count moved 112 → 111, and no remaining object in that array is keyed to this id). This file does not copy the 2026-12-06 planBudgetUsd / planAllowanceUsd values (go 6 / goat 15 / pro 25) into today's pricing-limits observed fields. The model's remaining pricing-limits object is the availability / tiers / deal / tip row transcribed under deal."
+      },
+      "requestShape": {
+        "inputTokens": 800,
+        "outputTokens": 200,
+        "cacheReadTokens": 50000,
+        "source": "plan-page RSC budgetUsd row shape block; unchanged from 2026-12-06"
+      },
+      "officialRequestEstimates": {
+        "note": "Official estimated-requests table on the GOAT plan page. Today the three cells for this model publish the word Free rather than a request count. This file does not convert those cells into a number, and does not recompute estimates from the $0 billed rates or from the 1000-requests-a-day deal cap.",
+        "per5h": "Free",
+        "perWeek": "Free",
+        "perMonth": "Free",
+        "rowAsPublished": "SubQ Savant 1.4 Free Free Free",
+        "previousRowAsPublished": "SubQ Savant 1.4 4,410 11,000 22,100"
+      },
+      "deal": {
+        "id": "subq-savant-1-4-free",
+        "label": "Free",
+        "discountPercent": 100,
+        "free": true,
+        "href": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "term": "while the free tier lasts",
+        "endsWhen": "while the free tier lasts",
+        "note": "Free while the free tier lasts. Every request is billed $0. See the deal for details.",
+        "planPageTipTitle": "Free while the free tier lasts. Every request is billed $0. See the deal for details.",
+        "pricingLimitsTip": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR.",
+        "pricingLimitsBanner": "DEAL subq-savant-1.4 is free, up to 1000 requests a day. while the free tier lasts",
+        "autoAppliedWhen": "auto-applied when you pick subq-savant-1.4",
+        "dealArticleAsPublished": {
+          "heading": "DEAL subq-savant-1-4-free SubQ Savant 1.4",
+          "statusLine": "Free while the free tier lasts",
+          "discountLine": "100 % off",
+          "modelLine": "Model SubQ Savant 1.4",
+          "discount": "Discount 100%",
+          "term": "Term while the free tier lasts",
+          "lede": "SubQ Savant 1.4 is free.",
+          "modelBlurb": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model, with a 4M token context, image input, and low, high, and max reasoning effort.",
+          "requestsCostNoCredits": "Requests cost no credits: Input, output, and cache reads are all $0.00 per million tokens.",
+          "availability": "Available to all customers: Go, GOAT, Pro, Max, Ultra, and Team Pro. Need to have $1 of credits in your account to start a session.",
+          "dailyRequestCap": "1000 requests a day, per account: the quota resets at midnight UTC. Because requests cost nothing, credits cannot pace them; the daily count is what does.",
+          "goatAndPro": "On GOAT and Pro: applied automatically. Free requests cost $0, so they don't draw down your per-model allowances. Nothing to enable.",
+          "privacy": "Keep sensitive work elsewhere: the provider may keep your prompts and outputs and train on them, so SubQ Savant 1.4 won't run in a CMD_ZDR=1 session.",
+          "priceTable": {
+            "note": "Deal article 'Per 1M tokens' Was / Now / Off table, transcribed as published.",
+            "input": { "was": "$0.10", "now": "$0.00", "off": "100%" },
+            "output": { "was": "$0.50", "now": "$0.00", "off": "100%" },
+            "cacheRead": { "was": "$0.01", "now": "$0.00", "off": "100%" }
+          },
+          "changeNotice": "A free tier can change or end without notice. If the provider starts charging, requests are billed at its price from then on."
+        }
+      },
+      "scheduledChange": null,
+      "scheduledChangeNote": "scheduledChange is unpublished in the plan-page RSC payload ($undefined).",
+      "timeOfDay": null,
+      "sameCatalogIdNote": "This is the same Command Code catalog row first recorded as paid on 2026-12-04 (slug subq-savant-1-4 / id subquadratic/subq-savant-1.4). It is not a newly added free model and is not the OpenCode Go entry 'SubQ Savant 1.4 Free' (models API id subq-savant-1.4-free) recorded in opencode-go-subq-savant-free-round1-2026-12-06.json."
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Plan-page and pricing-limits counters",
+      "observation": "docs/plans/goat visible counters moved GOAT plan 83 / All plans 114 / Deals 5 → 6 / Free 4 → 5. The paid budgetUsd row count stays 71 (the SubQ Savant 1.4 row remains, now with $0 billed rates). docs/resources/pricing-limits named rows stay 116; visible counters there are All 116 / Deals 6 / Free 5 (yesterday All 116 / Deals 5 / Free 4).",
+      "note": "Recorded only. The Deals and Free +1 are this model's new free deal, not a newly added catalog id. No adopted value changed."
+    },
+    {
+      "topic": "Deals $15 sentence and shared-pool wording are unchanged",
+      "observation": "The plan page still publishes: 'Qwen 4 Max, Tencent Hy4 Flash, Inkling 2 Mini, GLM-5.4 and SubQ Savant 1.4 start at $15.' Shared-pool wording is still 5-hour up to $20, weekly up to $50, monthly up to $100.",
+      "note": "Recorded only. The script constant for the GOAT shared pool is not changed in this file, and no adopted value changed."
+    },
+    {
+      "topic": "/pricing did not yet list the SubQ free deal; changelog still v1.95.0",
+      "observation": "https://commandcode.ai/pricing nowMs moved 1796524304416 → 1796610609915. Visible changelog is still v1.95.0 (same as 2026-12-06; no new product release line). The pricing-page feature lists still say 'Free on Glyph Cluster', 'Free on Tinsel Alpha', 'Free on Flint 1.1' and 'Free on Beam 1.0 Contributor' and do not mention SubQ Savant 1.4. Visible dollar amounts and GOAT card '+ 18 more models' / '+ 35 more models' are unchanged.",
+      "note": "Recorded only. The official deal and $0 billed rates are taken from docs/plans/goat and docs/resources/pricing-limits, which did update. No adopted value changed."
+    },
+    {
+      "topic": "docs/moat shows the same SubQ free deal; /moat landing page is unchanged; MOAT still has no repository channel",
+      "observation": "docs/moat carries the same SubQ Savant 1.4 free-deal RSC fields as the GOAT plan page (billed $0 / $0 / $0, listRates $0.10 / $0.50 / $0.01, deal id subq-savant-1-4-free). The /moat landing page is byte-identical to the 2026-12-06 capture and still shows '[show all 112 models]'.",
+      "note": "Recorded only. MOAT membership still has no repository channel, so this file does not open a MOAT row, and no adopted value changed."
+    },
+    {
+      "topic": "https://commandcode.ai/plans/goat still 301-redirects",
+      "observation": "https://commandcode.ai/plans/goat still 301-redirects to https://commandcode.ai/docs/plans/goat, which remains the authoritative plan page (HTTP 200).",
+      "note": "Recorded only."
+    },
+    {
+      "topic": "Untracked free models and GLM-5.3 budgetUsd are unchanged",
+      "observation": "The previously untracked free rows Flint 1.1, Beam 1.0 Contributor, Glyph Cluster and Tinsel Alpha remain present. GLM-5.3 stays at budgetUsd 70. No other paid GOAT row changed budgetUsd, rates or shape.",
+      "note": "Recorded only; those free rows stay snapshot-only, and no adopted value changed."
+    }
+  ],
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no mixed unit price, no derived allowance and no adopted value; all numbers are transcribed as published on the official Command Code pages. The official estimated-requests cells that now publish the word Free are kept as published and are not converted into a request count or a dollar amount. Yesterday's planBudgetUsd / planAllowanceUsd figures are kept only under previousCapture.baselineValues and are not restated as today's pricing-limits values, because that object is absent from today's pricing-limits array.",
+  "relatedFiles": [
+    "goat-inkling-m4-savant-round1-2026-12-04.json",
+    "goat-ergo-cache-write-round2-2026-12-05.json",
+    "opencode-go-subq-savant-free-round1-2026-12-06.json"
+  ],
+  "confidence": "medium",
+  "basis": "official"
+}

@@ -1,0 +1,167 @@
+{
+  "collectedAt": "2026-12-28",
+  "scopeNote": "Community measurement archived verbatim from GitHub issue #349 (author: WIN233): Cognition / Devin Pro, Fusion pairing fusion-claude-opus-5-6-high-sidekick-swe-2-1-medium (all 21 deduplicated metered records in the local Devin CLI transcript are claude-opus-5-6-high), 2026-12-24 17:12:24 to 17:31:40 UTC+8. This file archives contributor-reported numbers and inferred allowances only; it does not modify adopted values.",
+  "source": {
+    "type": "github_issue_community_measurement",
+    "url": "https://github.com/Fei-Craft/real-api-pricing/issues/349",
+    "author": "WIN233",
+    "postedAt": "2026-12-24T10:03:49Z",
+    "screenshotCommentAt": "2026-12-24T10:06:40Z",
+    "screenshotUrls": [
+      "https://github.com/user-attachments/assets/fe5b8e2a-82cc-4040-b32b-8a9738a24a2f",
+      "https://github.com/user-attachments/assets/475c8d5b-8266-4b3f-9f37-c427fc2b12af"
+    ],
+    "followUpCommentAt": "2026-12-28T14:11:37Z",
+    "followUpNote": "Author confirmed USD $20/month Devin Pro paid with a China-issued American Express card, and noted the first screenshot was captured near the daily reset boundary."
+  },
+  "adoptionStatus": "research-only; not adopted; pending maintainer review",
+  "items": [
+    {
+      "id": "issue349-devin-pro-opus56-high-session",
+      "company": "Cognition / Devin",
+      "plan": "Devin Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "period": "month",
+        "paymentMethod": "China-issued American Express card"
+      },
+      "region": "international (paid with China-issued American Express card; author raw note: '20刀的Pro订阅，中国的运通卡付款的。第一张截图靠近重置边界（日重置）')",
+      "model": "claude-opus-5-6-high",
+      "fusionPairing": "fusion-claude-opus-5-6-high-sidekick-swe-2-1-medium",
+      "client": "Devin CLI",
+      "evidenceType": "community_issue_transcript_measurement",
+      "source": "https://github.com/Fei-Craft/real-api-pricing/issues/349",
+      "sourceDate": "2026-12-24 17:12:24 to 17:31:40 UTC+8",
+      "observed": {
+        "measurementTool": "local Devin CLI session transcript (~/.local/share/devin/cli/sessions/nifty-antique/log.jsonl) plus account quota-panel screenshots",
+        "measurementWindow": "2026-12-24 17:12:24 to 17:31:40 UTC+8 (session activity window; screenshots do not contain embedded capture timestamps)",
+        "quotaDailyUsedPct": {
+          "start": 37,
+          "end": 100
+        },
+        "quotaWeeklyUsedPct": {
+          "start": 24,
+          "end": 78
+        },
+        "extraUsageBalanceUsd": {
+          "start": 6.5,
+          "end": 4.36,
+          "decrease": 2.14
+        },
+        "tokens": {
+          "total": 4711807,
+          "freshInput": 4668,
+          "cacheRead": 3806497,
+          "cacheWrite": 856537,
+          "output": 44105
+        },
+        "fieldSemantics": {
+          "input": "Mutually exclusive with cache_read and cache_write in this transcript; their sum equals context_input_tokens for every measured inference record. Deduplicated by message_id.",
+          "output": "Provider-reported output_tokens; decomposition into reasoning, visible text, and tool-call tokens was not independently verified."
+        },
+        "sessionShape": {
+          "meteredGenerationRecords": 21,
+          "userTurns": 4,
+          "shellExecutions": 50,
+          "toolResultNodes": 55,
+          "toolResultCharsApprox": 537843,
+          "finalContextTokens": 321246,
+          "overlappingLocalSessions": false,
+          "nonLocalCloudUsageExcluded": false
+        },
+        "listRatesUsedUsdPer1M": {
+          "freshInput": 4.0,
+          "cacheWrite": 5.0,
+          "cacheRead": 0.2,
+          "output": 20.0
+        },
+        "phases": [
+          {
+            "phase": "Initial architecture review",
+            "freshInput": 4642,
+            "cacheRead": 1524000,
+            "cacheWrite": 222254,
+            "output": 23695,
+            "estimatedCostUsd": 1.908538
+          },
+          {
+            "phase": "Short 'wait' message",
+            "freshInput": 4,
+            "cacheRead": 0,
+            "cacheWrite": 225314,
+            "output": 52,
+            "estimatedCostUsd": 1.127626
+          },
+          {
+            "phase": "Follow-up architecture review",
+            "freshInput": 14,
+            "cacheRead": 1646384,
+            "cacheWrite": 87725,
+            "output": 19716,
+            "estimatedCostUsd": 1.162278
+          },
+          {
+            "phase": "Short 'what is the session ID?' message",
+            "freshInput": 8,
+            "cacheRead": 636113,
+            "cacheWrite": 321244,
+            "output": 642,
+            "estimatedCostUsd": 1.746315
+          }
+        ],
+        "totalEstimatedCostUsd": 5.9447564
+      },
+      "officialAllowancePublished": false
+    }
+  ],
+  "contributorDerived": {
+    "disclaimer": "All allowance estimates below are contributor inferences, not directly measured or adopted values.",
+    "includedAllowanceAbsorbedUsd": 3.8047564,
+    "dailyAllowanceInferenceUsd": {
+      "pointEstimate": 6.0393,
+      "roundedPctRange": [
+        5.99,
+        6.09
+      ],
+      "formula": "($5.9447564 - $2.14) / (1.00 - 0.37)"
+    },
+    "weeklyAllowanceInferenceUsd": {
+      "ifExtraUsageCountsTowardWeekly": {
+        "pointEstimate": 11.0088,
+        "roundedPctRange": [
+          10.81,
+          11.22
+        ],
+        "formula": "$5.9447564 / (0.78 - 0.24)"
+      },
+      "ifOnlyPreCapCountsTowardWeekly": {
+        "pointEstimate": 7.05,
+        "formula": "($5.9447564 - $2.14) / (0.78 - 0.24)"
+      }
+    }
+  },
+  "verification": {
+    "by": "Meruru automation (2026-12-28)",
+    "checks": [
+      "Token sum verified: 4668 + 3806497 + 856537 + 44105 = 4711807",
+      "Phase token sums match reported totals across all four columns",
+      "List-rate cost formula verified: 4668*4/1e6 + 856537*5/1e6 + 3806497*0.20/1e6 + 44105*20/1e6 = 5.9447564",
+      "Extra usage decrease verified: 6.50 - 4.36 = 2.14; absorbed = 5.9447564 - 2.14 = 3.8047564",
+      "Daily/weekly inference arithmetic matches reported values",
+      "Author follow-up (2026-12-28T14:11:37Z) confirmed USD $20/month Devin Pro plan, payment via China-issued Amex card, and first screenshot taken near the daily reset boundary."
+    ],
+    "notVerified": [
+      "Raw local Devin CLI transcript log.jsonl was not uploaded to the issue",
+      "Screenshots were not OCR-audited inside this automated archiving step"
+    ]
+  },
+  "openQuestions": [
+    "First screenshot reset label ('Resets 1 hour ago') was confirmed by the author to be near the daily reset boundary; exact screenshot capture timestamps remain unembedded.",
+    "Quota percentages are whole-number UI readings and may be rounded.",
+    "Devin docs note quota consumption can differ from extra-usage token rates.",
+    "Session used a Fusion pairing (fusion-claude-opus-5-6-high-sidekick-swe-2-1-medium); server-side SWE sidekick usage may not appear in local transcripts.",
+    "Non-local/cloud Devin usage during the measurement window cannot be excluded from local logs alone.",
+    "Whether post-daily-cap extra usage counts toward the weekly quota percentage is unconfirmed."
+  ]
+}

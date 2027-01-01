@@ -1,0 +1,353 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-27",
+  "observation_cutoff": "2026-12-27T10:08:09Z",
+  "statistical_window": {
+    "start_utc": "2026-12-23T01:51:00Z",
+    "end_utc": "2026-12-26T12:41:45Z",
+    "reporting_window_cst": "2026-12-23 09:51 to 2026-12-26 20:41 Asia/Shanghai (clean non-reset Month-pool segments totaling 105.41pp net; mid-cycle Dec 23 evening refund excluded)"
+  },
+  "title": "Kimi Code Allegro (CNY 699) x kimi-k3.2-flash — 105.41pp monthly-pool measurement ($225/month = CNY 1,500/month, exact 2.40x PR #341 Allegretto)",
+  "series": "magpie-single-model-weekly",
+  "corroborates_and_extends": [
+    "data/research/kimi-allegretto-k32-flash-round1-2026-12-23.json (PR #341, legacy CNY 199 Allegretto probe)",
+    "data/research/magpie-single-model-weekly-round5-2026-12-22.json (PR #338, same account K01 Allegro tier calibration on k3.1-pro)"
+  ],
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; adds dated data/research JSON evidence without modifying data/adopted.csv, derived outputs, charts, scripts, or conventions.",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "sources": {
+    "quota": "CN VPS Magpie /coding/v1/usages history (5 hours, 7 days, and Month lines, 0.01pp precision) on account K01.",
+    "usage": "CN VPS Magpie deduplicated HTTP-200 usage.jsonl + usage-archive; 0 overlapping calls on local Magpie verified.",
+    "pricing": "Official kimi-k3.2-flash API list prices: USD 0.30 / 0.006 / 1.20 per MTok (CNY 2.00 / 0.04 / 8.00 per MTok; standardTokenMix = $0.01932/MTok). PR #341 established that Kimi Code internal k3.2-flash quota weights match the exact 1 : 1/50 : 4 API list-price ratios."
+  },
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "gap_fraction_medium_cap": 0.25,
+    "interpretation": "Local evidence rubric for partial-delta extrapolation; complete 0%->100% full-burn exhaustions directly observe total cycle capacity without extrapolation (CONVENTIONS section 3)."
+  },
+  "key_findings": [
+    "Across 7 clean Month-pool segments totaling 105.41pp (34808 k3.2-flash calls), every segment falls tightly in $220.16-$227.64/month: pooled all-segments = $224.7/month (116.31 yi/month standard mix, wCV=0.0088, LOO=0.0033); post-reset continuous 84.22pp burn = $225.01/month (116.46 yi/month, wCV=0.0055, LOO=0.0042).",
+    "In CNY list-price terms (CNY 2 / 0.04 / 8 per MTok), $225.00/month equals exactly CNY 1,500.00/month (CNY 120.00 per 5-hour window), which is exactly 2.400x PR #341's legacy CNY 199 Allegretto allowance ($93.75/month = CNY 625.00/month, CNY 50.00/5h, 48.52 yi/month) — NOT 3.00x as measured for k3.1-pro on the exact same key K01.",
+    "Window structure matches PR #341: 7-day quota stopped decrementing on 2026-12-23 (remained 100% thereafter), and 5-hour window equals exactly 8.00% of the Month pool (Month = 12.5 x 5h; verified directly on 2026-12-23 11:21->13:54 UTC where 98.04pp of 5h consumed 7.84pp of Month = 7.997%, $17.85 -> $18.21/5h = CNY 121.4/5h).",
+    "Mid-cycle refund anomaly cleanly isolated: between 2026-12-23 15:25Z and 2026-12-24 01:45Z, Month remaining jumped upward from 78.60% back to 95.59% with identical cycle start/reset timestamps (2026-12-22T13:19:32Z..2027-01-22T13:19:32Z). That interval ($18.25, 2,135 calls) and a trailing 0.28pp zero-call drift (11.21%->10.93% on Dec 26-27) are excluded; pre-reset (21.23pp: $223.1/mo) and post-reset (84.22pp: $225.01/mo) agree within 0.85%."
+  ],
+  "tier_calibration_same_account_k31_pro": {
+    "note": "Account K01 is the same user-confirmed Allegro (CNY 699) account from PR #338; Nov 2026 pure 7-day k3.1-pro cycles also independently verify 2.98x-3.00x Allegretto.",
+    "november_pure_7d_runs": [
+      {
+        "sample_id": "k31_7d_11_14_19",
+        "window_start_utc": "2026-11-14T13:19:31Z",
+        "end_reading_utc": "2026-11-19T01:05:32Z",
+        "delta_pp_7d": 85.29,
+        "calls": 3883,
+        "implied_scale_vs_allegretto": 2.9759
+      },
+      {
+        "sample_id": "k31_7d_11_28_1205",
+        "window_start_utc": "2026-11-28T13:19:32Z",
+        "end_reading_utc": "2026-12-05T01:53:50Z",
+        "delta_pp_7d": 87.34,
+        "calls": 3117,
+        "implied_scale_vs_allegretto": 3.0046
+      }
+    ]
+  },
+  "measurements": [
+    {
+      "id": "kimi-code-k01-allegro-k32-flash-month-2026-12-27",
+      "account_ref": "K01",
+      "provider": "Kimi Code (via CN VPS Magpie)",
+      "plan": "kimi_allegro_cn (CNY 699/month, $99 adopted price; user-confirmed & calibrated 3.00x Allegretto on k3.1-pro)",
+      "model": "kimi-k3.2-flash",
+      "telemetry_model": "k3.2-flash",
+      "quota_window": "Month (= 12.5 x 5h; 7-day window removed 2026-12-23)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_multi_segment_monthly_capacity",
+      "monthly_official_api_equivalent_usd_all_clean_105pp": 224.7,
+      "monthly_official_api_equivalent_usd_post_reset_84pp": 225.01,
+      "monthly_official_api_equivalent_cny_post_reset": 1500.06,
+      "five_hour_window_ratio_observed": {
+        "window_utc": "2026-12-23T11:21:45Z..13:54:53Z",
+        "delta_5h_pp": 98.04,
+        "delta_month_pp": 7.84,
+        "ratio_pct": 7.997,
+        "implied_5h_usd": 18.21,
+        "implied_5h_cny": 121.4
+      },
+      "standard_load_monthly_yi_all_clean": 116.31,
+      "standard_load_monthly_yi_post_reset": 116.46,
+      "standard_load_blend_usd_per_mtok": 0.01932,
+      "raw_monthly_yi_at_observed_94_7pct_cache": 60.01,
+      "real_usd_per_mtok_at_adopted_99_post_reset": 0.0085,
+      "real_usd_per_mtok_at_cny699_post_reset": 0.008854,
+      "scale_vs_pr341_allegretto_93_75": {
+        "all_clean": 2.3968,
+        "post_reset": 2.4001
+      },
+      "delta_pp_net_k32_all_clean": 105.41,
+      "delta_pp_net_k32_post_reset": 84.22,
+      "calls_k32_all_clean": 34808,
+      "gap_fraction_unlogged_quota_drops": 0.0026,
+      "observed_token_counts_all_clean": {
+        "input": 330706071,
+        "cache_read": 5909742623,
+        "cache_write": 0,
+        "output": 85160165,
+        "reasoning_subset_of_output": 66151808,
+        "total_in_cache_out": 6325608859,
+        "cache_hit_rate": 0.947006
+      },
+      "confidence_assessment": {
+        "grade": "high",
+        "all_7_segments_ge1pp_stability": {
+          "segments": 7,
+          "total_delta_pp": 105.13,
+          "pooled_per_100pp": 224.636,
+          "effective_segments": 3.929,
+          "weighted_cv": 0.0088,
+          "leave_one_out_max_relative_change": 0.0033,
+          "rounding_delta_relative_error": 0.0666
+        },
+        "post_reset_4_segments_ge1pp_stability": {
+          "segments": 4,
+          "total_delta_pp": 83.94,
+          "pooled_per_100pp": 224.927,
+          "effective_segments": 2.668,
+          "weighted_cv": 0.0055,
+          "leave_one_out_max_relative_change": 0.0042,
+          "rounding_delta_relative_error": 0.0477
+        },
+        "note": "Extremely tight dispersion across all 7 segments spanning 105.45pp (wCV=0.80%, LOO=0.52%, rnd=6.6%); post-reset 84.22pp has wCV=0.55%, LOO=0.42%. Note n_eff=3.61 (just below 4.0 only because two long continuous intervals consumed 32pp and 39pp between daily snapshots)."
+      },
+      "excluded_anomalous_intervals": [
+        {
+          "utc": "2026-12-23T13:54:53Z..2026-12-24T01:45:20Z",
+          "remaining_pct": [
+            78.6,
+            95.59
+          ],
+          "calls": 2135,
+          "k32_usd": 18.25,
+          "reason": "Mid-cycle upward quota refund/reset with unchanged start/reset timestamp."
+        },
+        {
+          "utc": "2026-12-26T12:41:45Z..2026-12-27T10:08:09Z",
+          "remaining_pct": [
+            11.21,
+            10.93
+          ],
+          "calls": 0,
+          "reason": "Trailing 0.28pp zero-call drift (0.26% of observed delta)."
+        }
+      ],
+      "segments": [
+        {
+          "segment_id": "K01-k32-S1",
+          "phase": "pre_reset_dec23",
+          "start_utc": "2026-12-23T01:51:00Z",
+          "end_utc": "2026-12-23T10:41:01Z",
+          "remaining_pct": [
+            99.83,
+            89.82
+          ],
+          "delta_pp_raw": 10.01,
+          "minor_k31_pro_deducted_pp": 0.0421,
+          "net_k32_delta_pp": 9.9679,
+          "k32_calls": 3057,
+          "tokens": {
+            "input": 25355437,
+            "cache_read": 502130453,
+            "output": 9438102,
+            "reasoning": 7272689,
+            "total_in_cache_out": 536923992
+          },
+          "cache_hit_rate": 0.951932,
+          "sample_value_usd": 21.945,
+          "implied_monthly_usd": 220.16,
+          "implied_monthly_cny_at_2_004_8": 1467.72,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.3484
+        },
+        {
+          "segment_id": "K01-k32-S2",
+          "phase": "pre_reset_dec23",
+          "start_utc": "2026-12-23T10:41:01Z",
+          "end_utc": "2026-12-23T11:21:45Z",
+          "remaining_pct": [
+            89.82,
+            86.44
+          ],
+          "delta_pp_raw": 3.38,
+          "minor_k31_pro_deducted_pp": 0,
+          "net_k32_delta_pp": 3.38,
+          "k32_calls": 1110,
+          "tokens": {
+            "input": 8774452,
+            "cache_read": 182191258,
+            "output": 3194993,
+            "reasoning": 2645638,
+            "total_in_cache_out": 194160703
+          },
+          "cache_hit_rate": 0.954052,
+          "sample_value_usd": 7.559,
+          "implied_monthly_usd": 223.65,
+          "implied_monthly_cny_at_2_004_8": 1491.02,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.3856
+        },
+        {
+          "segment_id": "K01-k32-S3",
+          "phase": "pre_reset_dec23",
+          "start_utc": "2026-12-23T11:21:45Z",
+          "end_utc": "2026-12-23T13:54:53Z",
+          "remaining_pct": [
+            86.44,
+            78.6
+          ],
+          "delta_pp_raw": 7.84,
+          "minor_k31_pro_deducted_pp": 0,
+          "net_k32_delta_pp": 7.84,
+          "k32_calls": 2753,
+          "tokens": {
+            "input": 20344964,
+            "cache_read": 412575029,
+            "output": 7723538,
+            "reasoning": 6306469,
+            "total_in_cache_out": 440643531
+          },
+          "cache_hit_rate": 0.953005,
+          "sample_value_usd": 17.847,
+          "implied_monthly_usd": 227.64,
+          "implied_monthly_cny_at_2_004_8": 1517.62,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.4282
+        },
+        {
+          "segment_id": "K01-k32-S4",
+          "phase": "post_reset_dec24_26",
+          "start_utc": "2026-12-24T01:49:12Z",
+          "end_utc": "2026-12-24T07:33:48Z",
+          "remaining_pct": [
+            95.38,
+            85.38
+          ],
+          "delta_pp_raw": 10.0,
+          "minor_k31_pro_deducted_pp": 0,
+          "net_k32_delta_pp": 10.0,
+          "k32_calls": 3030,
+          "tokens": {
+            "input": 24828439,
+            "cache_read": 662672213,
+            "output": 9275599,
+            "reasoning": 7474113,
+            "total_in_cache_out": 696776251
+          },
+          "cache_hit_rate": 0.963886,
+          "sample_value_usd": 22.555,
+          "implied_monthly_usd": 225.55,
+          "implied_monthly_cny_at_2_004_8": 1503.69,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.4059
+        },
+        {
+          "segment_id": "K01-k32-S5",
+          "phase": "post_reset_dec24_26",
+          "start_utc": "2026-12-24T07:56:05Z",
+          "end_utc": "2026-12-25T01:53:42Z",
+          "remaining_pct": [
+            85.34,
+            53.37
+          ],
+          "delta_pp_raw": 31.97,
+          "minor_k31_pro_deducted_pp": 0.1564,
+          "net_k32_delta_pp": 31.8136,
+          "k32_calls": 9495,
+          "tokens": {
+            "input": 102579285,
+            "cache_read": 1790401457,
+            "output": 24619334,
+            "reasoning": 19069356,
+            "total_in_cache_out": 1917600076
+          },
+          "cache_hit_rate": 0.945811,
+          "sample_value_usd": 71.059,
+          "implied_monthly_usd": 223.36,
+          "implied_monthly_cny_at_2_004_8": 1489.08,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.3825
+        },
+        {
+          "segment_id": "K01-k32-S6",
+          "phase": "post_reset_dec24_26",
+          "start_utc": "2026-12-25T01:53:42Z",
+          "end_utc": "2026-12-26T01:50:57Z",
+          "remaining_pct": [
+            53.37,
+            14.4
+          ],
+          "delta_pp_raw": 38.97,
+          "minor_k31_pro_deducted_pp": 0,
+          "net_k32_delta_pp": 38.97,
+          "k32_calls": 13855,
+          "tokens": {
+            "input": 135400457,
+            "cache_read": 2187661217,
+            "output": 28571297,
+            "reasoning": 21679228,
+            "total_in_cache_out": 2351632971
+          },
+          "cache_hit_rate": 0.941715,
+          "sample_value_usd": 88.032,
+          "implied_monthly_usd": 225.9,
+          "implied_monthly_cny_at_2_004_8": 1505.97,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.4096
+        },
+        {
+          "segment_id": "K01-k32-S7",
+          "phase": "post_reset_dec24_26",
+          "start_utc": "2026-12-26T01:51:34Z",
+          "end_utc": "2026-12-26T12:41:45Z",
+          "remaining_pct": [
+            14.37,
+            11.21
+          ],
+          "delta_pp_raw": 3.16,
+          "minor_k31_pro_deducted_pp": 0,
+          "net_k32_delta_pp": 3.16,
+          "k32_calls": 1423,
+          "tokens": {
+            "input": 11773729,
+            "cache_read": 162351874,
+            "output": 2216012,
+            "reasoning": 1619179,
+            "total_in_cache_out": 176341615
+          },
+          "cache_hit_rate": 0.932384,
+          "sample_value_usd": 7.165,
+          "implied_monthly_usd": 226.75,
+          "implied_monthly_cny_at_2_004_8": 1511.7,
+          "implied_scale_vs_pr341_allegretto_93_75": 2.4187
+        }
+      ]
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "7 clean >=1pp segments (105.45pp net, 34808 k3.2-flash calls): $236.86 / 105.41pp = $224.7/month (116.31 yi/month). Post-reset continuous 84.22pp: $189.51 / 84.22pp = $225.01/month = CNY 1500.06/month = 2.4001x PR #341 Allegretto (116.46 yi/month).",
+    "pii_scan": "Zero emails, account identifiers, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

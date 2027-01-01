@@ -1,0 +1,18 @@
+{
+  "collectedAt": "2026-12-19",
+  "sourceType": "verified local pricing audit",
+  "scope": "2026-12-19 Gemini 4 Helium flat 1M context rates ($0.075/$1.50/$7.50 per MTok, cache write $0), added to LIST_PRICE_FILES so compute.py attaches list_price to Google AI x gemini-4-helium rows for website cache-rate rescaling and CLI detail display (no metered API row added).",
+  "models": [
+    {
+      "model": "gemini-4-helium",
+      "vendor": "Google",
+      "input": 1.5,
+      "cachedInput": 0.075,
+      "output": 7.5,
+      "currency": "USD",
+      "source": "data/research/local-samples-round7-2026-12-19.json",
+      "checkedAt": "2026-12-19",
+      "note": "Flat 1M context rates verified against Sample C shared-pool billing (exact 1:2 vs Gemini 4 Neon $0.15/$3/$15, no >200k multiplier; output includes thinking tokens). See local-samples-round7-2026-12-19.json."
+    }
+  ]
+}

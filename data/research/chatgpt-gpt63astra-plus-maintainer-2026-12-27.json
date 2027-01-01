@@ -1,0 +1,194 @@
+{
+  "collectedAt": "2026-12-27",
+  "adoptionStatus": "Adopted 2026-12-27 into scripts/build_adopted.py: chatgpt_plus x gpt-6.3-astra (6.31 亿/月, high, standard-load normalized from full-window 16pp weekly / 100pp 5h measurement), chatgpt_pro_10x x gpt-6.3-astra (63.13 亿/月, medium, strict official 10x), chatgpt_pro_20x x gpt-6.3-astra (126.27 亿/月, medium, strict official 20x), and openai_astra63_api (metered $0.788/MTok).",
+  "scopeNote": "维护者本机 ChatGPT Plus 账号 Codex Desktop（service_tier=default，非 Fast，reasoning_effort=xhigh）2026-12-26 19:28 PST 基线零起点至 2026-12-27 05:52 PST 实打满 5h 窗实测。日志来源 ~/.codex/sessions/2026/12/27/*.jsonl（按 token_usage_record 唯一 response_id 去重，含 1 次被 token_count 漏记的 compaction 调用）与 logs_2.sqlite 全量审计；面板读数来自维护者 T0/T1 两张 Codex Desktop 用量截图（原图不入库）。维护者拍板按整窗 16pp 直算，Pro 10x / Pro 20x 按 OpenAI 严格 10× / 20× 倍率派生并标 medium。",
+  "method": "CONVENTIONS.md §2.4：按 GPT-6.3 Astra 短上下文官方标价（≤272K：cached $0.40 / uncached input $8 / output $40 per MTok，全段最大单次输入 244,737 tokens、0 次超 272K）折算段内 list-worth，÷ 周消耗 16pp → 周 worth × 4 周，再 ÷ 项目标准负载混合价 $0.788/MTok（97%×$0.40 + 2.5%×$8 + 0.5%×$40）得月额度。",
+  "officialContext": {
+    "releaseDate": "2026-12-11",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+    ],
+    "includedUsageBoost": "OpenAI 官方宣布 ChatGPT Plus / Pro / Business（Work 与 Codex，标准速度）的 GPT-6.3 Astra 包含额度为 GPT-6.2 Astra 的 3×，而 API 标价与 GPT-6.2 Astra 持平（$0.40/$8/$40，标准混合价 $0.788/MTok）。",
+    "crossCheck3x": {
+      "impliedGpt62WeeklyUsdFullWindow": 41.4582,
+      "impliedGpt62MonthlyYiFullWindow": 2.1045,
+      "impliedGpt62WeeklyUsdSlope1to16": 42.986,
+      "impliedGpt62MonthlyYiSlope1to16": 2.182,
+      "vsNov2026PlusSol61WeeklyUsd": 67.94,
+      "impliedAstraVsSolPenalty": "67.94 / 41.46 = 1.64x（与 round14 实测 Pro 20x 同池 Astra 相对 Sol 约 1.6×–1.9× 计权惩罚精准吻合）"
+    }
+  },
+  "sample": {
+    "id": "chatgpt-plus-gpt63astra-full-5h-2026-12-27",
+    "planId": "chatgpt_plus",
+    "plan": "ChatGPT Plus",
+    "priceUsd": 20,
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "xhigh",
+    "serviceTier": "default",
+    "client": "Codex Desktop",
+    "window": {
+      "timezone": "America/Los_Angeles",
+      "t0ScreenshotPt": "2026-12-26 19:28",
+      "t1ScreenshotPt": "2026-12-27 05:52",
+      "activeCallRangePt": "2026-12-27 00:57:17–05:44:15",
+      "pauseGapPt": "2026-12-27 01:17:13–05:19:21 (5h remained flat at 35%→35%, 7d flat at 5%→5%)",
+      "fiveHourResetsAtPt": "2026-12-27 05:57:11",
+      "weeklyResetsCountdownAtT1": "6d 19h",
+      "readings": [
+        {
+          "atPt": "2026-12-26 19:28",
+          "source": "Codex Desktop usage panel screenshot (T0)",
+          "fiveHourRemainingPct": 100,
+          "weeklyRemainingPct": 100,
+          "creditsBalance": 0
+        },
+        {
+          "atPt": "2026-12-27 05:52",
+          "source": "Codex Desktop usage panel screenshot (T1)",
+          "fiveHourRemainingPct": 0,
+          "weeklyRemainingPct": 84,
+          "creditsBalance": 0
+        }
+      ],
+      "fiveHourDeltaPp": 100,
+      "weeklyDeltaPp": 16,
+      "weeklyDeltaPpRoundingHalf": [15.5, 16.5],
+      "weeklyDeltaPpInteger": [15, 17],
+      "observed7dTo5hRatioFrom15Crossings": 6.375
+    },
+    "threads": [
+      {
+        "threadId": "01a2b6b6-b65f-75d2-8ba5-a6544ea96902",
+        "model": "gpt-6.3-astra",
+        "calls": 265,
+        "includesCompactionCalls": 1,
+        "compactionCallTokens": {
+          "input": 244737,
+          "cachedInput": 244519,
+          "uncachedInput": 218,
+          "output": 5469,
+          "reasoningOutput": 0,
+          "total": 250206,
+          "listWorthUsd": 0.318312,
+          "note": "05:31:39 PST compaction call recorded in token_usage_record but omitted from token_count/state_5.sqlite; confirmed metered because 5h jumped 73%→76% immediately after."
+        },
+        "uncachedInput": 335882,
+        "cachedInput": 33692095,
+        "output": 78817,
+        "reasoningOutputSubsetOfOutput": 10640,
+        "totalTokens": 34106794
+      },
+      {
+        "threadId": "01a2b7bb-e1e6-7720-bd10-30699ca1eadb",
+        "model": "gpt-6.3-astra",
+        "calls": 7,
+        "uncachedInput": 50506,
+        "cachedInput": 245833,
+        "output": 2025,
+        "reasoningOutputSubsetOfOutput": 37,
+        "totalTokens": 298364
+      }
+    ],
+    "tokens": {
+      "calls": 272,
+      "maxSingleCallInputTokens": 244737,
+      "callsExceeding272k": 0,
+      "inputTotal": 34324316,
+      "uncachedInput": 386388,
+      "cachedInput": 33937928,
+      "cacheWriteInput": 0,
+      "output": 80842,
+      "reasoningOutputSubsetOfOutput": 10677,
+      "total": 34405158,
+      "cacheHitRate": 0.988743,
+      "uncachedShareOfTotal": 0.011231,
+      "cachedShareOfTotal": 0.98642,
+      "outputShareOfTotal": 0.00235,
+      "reasoningShareOfOutput": 0.132072
+    },
+    "purityAudit": {
+      "guardianAutoReview": {
+        "model": "codex-auto-review",
+        "effort": "low",
+        "rolloutSubagentThreads": 6,
+        "uniqueRolloutCalls": 49,
+        "uncachedInput": 176236,
+        "cachedInput": 1995196,
+        "output": 4470,
+        "totalTokens": 2175902,
+        "ephemeralCallsInLogs2": 6,
+        "regressionFinding": "19 independent 5pp-bin OLS shows Guardian coefficient is statistically negligible/unmetered (even at Sol pricing all 49 rollout calls would be $0.60 = 3% of window)."
+      },
+      "ephemeralStartupHelpers": {
+        "gpt61Terra": {
+          "threadId": "01a2b6b7-ef42-7770-9b04-4e24fafe1bdc",
+          "timeRangePt": "2026-12-27 00:57:17–00:58:35",
+          "calls": 8,
+          "approxTotalTokens": 259225,
+          "note": "Ran during 5h 0%→3% only; zero terra calls after 00:59:43 (5h 5%→100% / 7d 1%→16%)."
+        },
+        "gpt6LunaTitleGen": {
+          "calls": 2,
+          "totalTokens": 24093
+        }
+      },
+      "cleanPostTerraSlopeCheck": {
+        "fiveHour5to100WorthUsd": 19.1639,
+        "impliedFiveHourPoolUsd": 20.17,
+        "weekly1to16WorthUsd": 19.3437,
+        "impliedWeeklyPoolUsd1to16": 128.96,
+        "impliedMonthlyYi1to16": 6.55,
+        "olsWeeklyPoolUsd2to16": 132.68,
+        "olsMonthlyYi2to16": 6.73
+      }
+    },
+    "pricesPerMtok": {
+      "cachedInput": 0.4,
+      "input": 8.0,
+      "output": 40.0,
+      "standardBlend": 0.788
+    },
+    "listWorthUsd": 19.899955,
+    "listWorthBreakdownUsd": {
+      "uncachedInput": 3.091104,
+      "cachedInput": 13.575171,
+      "output": 3.23368
+    },
+    "pools": {
+      "fiveHourWorthUsd": 19.9,
+      "fiveHourWorthUsdAtFirst100Pct": 19.8564,
+      "weeklyWorthUsd": 124.3747,
+      "weeklyWorthUsdRoundingHalf": [120.6058, 128.3868],
+      "weeklyWorthUsdInteger": [117.0586, 132.6664],
+      "monthlyWorthUsd4w": 497.4989
+    },
+    "standardLoad": {
+      "weeklyTokens": 157835938,
+      "weeklyYi": 1.5784,
+      "monthlyTokensExact": 631343750,
+      "monthlyYi": 6.31,
+      "monthlyYiRoundingHalf": [6.12, 6.52],
+      "monthlyYiInteger": [5.94, 6.73],
+      "realUsdPerMtok": 0.031695721,
+      "rawMonthlyYiForReference": 8.6
+    },
+    "derivedTiers": {
+      "chatgpt_pro_10x": {
+        "multiplier": 10,
+        "priceUsd": 100,
+        "monthlyYi": 63.13,
+        "confidence": "medium",
+        "basis": "维护者确认 OpenAI GPT 订阅严格按 10× / 20× 倍率执行，由 Plus 整窗实测 6.3134 亿/月 × 10 派生。"
+      },
+      "chatgpt_pro_20x": {
+        "multiplier": 20,
+        "priceUsd": 200,
+        "monthlyYi": 126.27,
+        "confidence": "medium",
+        "basis": "维护者确认 OpenAI GPT 订阅严格按 10× / 20× 倍率执行，由 Plus 整窗实测 6.3134 亿/月 × 20 派生。"
+      }
+    }
+  }
+}

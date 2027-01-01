@@ -1,0 +1,1063 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-27",
+  "observation_cutoff": "2026-12-27T10:08:12Z",
+  "statistical_window": {
+    "start_utc": "2026-12-17T08:52:12Z",
+    "end_utc": "2026-12-26T01:50:57Z",
+    "reporting_window_cst": "2026-12-17 16:52 to 2026-12-26 09:50 Asia/Shanghai (4 complete 100pp weekly exhaustions across MM01 CN Build and MM02 Global Build)"
+  },
+  "title": "MiniMax M Plan Build (CN Annual CNY 469 & Global Monthly $132) x DeepSeek V4.1 Flash & MiniMax-M4 — four 100pp full weekly exhaustions",
+  "series": "magpie-single-model-weekly",
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; adds dated data/research JSON evidence without modifying data/adopted.csv, derived outputs, charts, scripts, or conventions.",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "sources": {
+    "quota": "CN VPS Magpie quota history (7 days window, integer remaining %) for MM01 (CN Build Annual) and MM02 (Global Build Monthly).",
+    "usage": "CN VPS Magpie deduplicated HTTP-200 usage.jsonl + usage-archive; 0 overlapping calls on local Magpie verified across all four 100pp windows.",
+    "pricing": "CN DeepSeek-Flash off-peak CNY 1.00 / 0.02 / 4.00 per MTok (2x BJT weekday peak 09-12/14-18, from PR #350); CN MiniMax-M4 CNY 5.00 / 0.30 / 20.00; International DeepSeek-Flash off-peak USD 0.15 / 0.003 / 0.60 (2x BJT weekday peak)."
+  },
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "gap_fraction_medium_cap": 0.25,
+    "interpretation": "Local evidence rubric for partial-delta extrapolation; complete 0%->100% full-burn exhaustions directly observe total cycle capacity without extrapolation (CONVENTIONS section 3)."
+  },
+  "cross_account_mechanism_findings": [
+    "Unified ~0.53x monthly-fee-per-week shared pool across CN and Global Build: CN Build Annual (CNY 469 list) yields CNY 247.2/wk (0.5271x) across 200pp of pure DeepSeek-Flash and CNY 251.84/wk (0.537x) daytime base on 100pp of pure MiniMax-M4; Global Build ($132/mo) yields $69.14-$70.36/wk (0.5238x-0.533x) on 100pp of DeepSeek-Flash.",
+    "Distinct off-peak discount schedules by model on the exact same Build pool: (a) First-party MiniMax-M4 gets 0.5x nighttime deduction (23:00-09:00 CST) vs 1.0x daytime (09:00-23:00 CST) with NO weekday 09-12 2x surcharge (19-bin wCV drops from 0.304 to 0.0854); (b) Third-party DeepSeek V4.1 Flash applies 2.0x Beijing weekday peak (09:00-12:00 & 14:00-18:00 CST) on BOTH CN and International endpoints, with NO nighttime 0.5x discount.",
+    "Upgrades PR #350's 2.3%-delta Build anchor (CNY 234.5/wk -> 145.65 yi/mo) with 200pp of 100% pure DeepSeek-Flash full burns averaging CNY 247.2/wk (+5.4% above half-price rule -> 153.54 yi/mo off-peak, 76.77 yi/mo peak)."
+  ],
+  "measurements": [
+    {
+      "id": "minimax-cn-build-dsv41-flash-cycle1-full-2026-12-25",
+      "account_ref": "MM01",
+      "provider": "MiniMax Code CN (M Plan Build Annual, via CN VPS Magpie)",
+      "plan": "minimax_m_plan_build_cn_annual (CNY 4,690/year; CNY 469/month list equivalent)",
+      "model": "deepseek-v4.1-flash",
+      "telemetry_model": "DeepSeek-Flash",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "purity": "100.0% DeepSeek-Flash (0 overlap on local Magpie verified)",
+      "cycle_start_utc": "2026-12-23T17:52:41Z",
+      "cycle_reset_utc": "2026-12-30T17:52:41Z",
+      "first_reading_utc": "2026-12-23T19:56:09Z",
+      "end_reading_utc": "2026-12-25T16:58:04Z",
+      "delta_pp": 100.0,
+      "calls": 15924,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "observed_token_counts": {
+        "input": 63545773,
+        "cache_read": 2335912960,
+        "cache_write": 0,
+        "output": 27885934,
+        "reasoning_subset_of_output": 23704810,
+        "total_in_cache_out": 2427344667,
+        "cache_hit_rate": 0.973517
+      },
+      "pre_first_reading_calls_before_100pct_snapshot": {
+        "calls": 136,
+        "worth_cny": 1.84
+      },
+      "weekly_official_api_equivalent_cny_incl_pre": 243.0,
+      "weekly_official_api_equivalent_cny_excl_pre": 241.16,
+      "weekly_worth_ratio_to_monthly_fee_469": 0.5181,
+      "monthly_official_api_equivalent_cny_4wk": 972.0,
+      "standard_load_monthly_yi_offpeak": 150.93,
+      "standard_load_monthly_yi_peak": 75.47,
+      "raw_monthly_yi_4wk": 97.09,
+      "real_usd_per_mtok_annual390_83_offpeak": 0.00382,
+      "real_usd_per_mtok_monthly469_offpeak": 0.004584,
+      "confidence_assessment": {
+        "grade": "high",
+        "bins_10pp_stability_with_ds_2x_weekday_peak": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 241.163,
+          "effective_segments": 9.94,
+          "weighted_cv": 0.0952,
+          "leave_one_out_max_relative_change": 0.0277,
+          "rounding_delta_relative_error": 0.1
+        },
+        "sensitivity_bins_10pp_if_night05x_applied": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 199.036,
+          "effective_segments": 9.94,
+          "weighted_cv": 0.2496,
+          "leave_one_out_max_relative_change": 0.046,
+          "rounding_delta_relative_error": 0.1
+        },
+        "nighttime_discount_test": "Confirmed NO nighttime 0.5x discount on DeepSeek-Flash: off-peak daytime bins and nighttime bins yield identical ~CNY 240-255/week; applying 0.5x nighttime degrades wCV sharply and halves nighttime bins."
+      },
+      "bins_10pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-23T19:56:09Z",
+          "end_utc": "2026-12-24T11:44:50Z",
+          "remaining_pct": [
+            100.0,
+            90.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1314,
+          "offpeak_day_cny": 6.55,
+          "offpeak_night_cny": 3.67,
+          "weekday_peak_1x_cny": 7.37,
+          "worth_with_2x_weekday_peak_cny": 24.97,
+          "implied_weekly_cny_2x_peak": 249.68,
+          "sensitivity_implied_weekly_cny_if_night05x": 231.32
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-24T11:44:50Z",
+          "end_utc": "2026-12-25T09:54:36Z",
+          "remaining_pct": [
+            90.0,
+            79.0
+          ],
+          "delta_pp": 11.0,
+          "calls": 1302,
+          "offpeak_day_cny": 4.68,
+          "offpeak_night_cny": 5.42,
+          "weekday_peak_1x_cny": 9.07,
+          "worth_with_2x_weekday_peak_cny": 28.24,
+          "implied_weekly_cny_2x_peak": 256.69,
+          "sensitivity_implied_weekly_cny_if_night05x": 232.05
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-25T09:54:36Z",
+          "end_utc": "2026-12-25T10:20:35Z",
+          "remaining_pct": [
+            79.0,
+            68.0
+          ],
+          "delta_pp": 11.0,
+          "calls": 1782,
+          "offpeak_day_cny": 17.01,
+          "offpeak_night_cny": 0.0,
+          "weekday_peak_1x_cny": 4.75,
+          "worth_with_2x_weekday_peak_cny": 26.51,
+          "implied_weekly_cny_2x_peak": 241.03,
+          "sensitivity_implied_weekly_cny_if_night05x": 241.03
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-25T10:20:35Z",
+          "end_utc": "2026-12-25T10:51:48Z",
+          "remaining_pct": [
+            68.0,
+            58.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1794,
+          "offpeak_day_cny": 23.9,
+          "offpeak_night_cny": 0.0,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 23.9,
+          "implied_weekly_cny_2x_peak": 238.97,
+          "sensitivity_implied_weekly_cny_if_night05x": 238.97
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-25T10:51:48Z",
+          "end_utc": "2026-12-25T11:36:33Z",
+          "remaining_pct": [
+            58.0,
+            48.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1815,
+          "offpeak_day_cny": 25.2,
+          "offpeak_night_cny": 0.0,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 25.2,
+          "implied_weekly_cny_2x_peak": 252.02,
+          "sensitivity_implied_weekly_cny_if_night05x": 252.02
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-25T11:36:33Z",
+          "end_utc": "2026-12-25T12:24:29Z",
+          "remaining_pct": [
+            48.0,
+            38.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1279,
+          "offpeak_day_cny": 18.11,
+          "offpeak_night_cny": 0.0,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 18.11,
+          "implied_weekly_cny_2x_peak": 181.14,
+          "sensitivity_implied_weekly_cny_if_night05x": 181.14
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-25T12:24:29Z",
+          "end_utc": "2026-12-25T15:25:44Z",
+          "remaining_pct": [
+            38.0,
+            28.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1736,
+          "offpeak_day_cny": 19.07,
+          "offpeak_night_cny": 5.03,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 24.1,
+          "implied_weekly_cny_2x_peak": 240.98,
+          "sensitivity_implied_weekly_cny_if_night05x": 215.85
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-25T15:25:44Z",
+          "end_utc": "2026-12-25T15:55:55Z",
+          "remaining_pct": [
+            28.0,
+            18.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1986,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 27.5,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 27.5,
+          "implied_weekly_cny_2x_peak": 275.02,
+          "sensitivity_implied_weekly_cny_if_night05x": 137.51
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-25T15:55:55Z",
+          "end_utc": "2026-12-25T16:25:16Z",
+          "remaining_pct": [
+            18.0,
+            8.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1570,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 23.32,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 23.32,
+          "implied_weekly_cny_2x_peak": 233.23,
+          "sensitivity_implied_weekly_cny_if_night05x": 116.62
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-25T16:25:16Z",
+          "end_utc": "2026-12-25T16:58:04Z",
+          "remaining_pct": [
+            8.0,
+            0.0
+          ],
+          "delta_pp": 8.0,
+          "calls": 1210,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 19.31,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 19.31,
+          "implied_weekly_cny_2x_peak": 241.36,
+          "sensitivity_implied_weekly_cny_if_night05x": 120.68
+        }
+      ]
+    },
+    {
+      "id": "minimax-cn-build-dsv41-flash-cycle2-pure-offpeak-full-2026-12-26",
+      "account_ref": "MM01",
+      "provider": "MiniMax Code CN (M Plan Build Annual, via CN VPS Magpie)",
+      "plan": "minimax_m_plan_build_cn_annual (CNY 4,690/year; CNY 469/month list equivalent)",
+      "model": "deepseek-v4.1-flash",
+      "telemetry_model": "DeepSeek-Flash",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "purity": "100.0% DeepSeek-Flash (0 overlap on local Magpie verified)",
+      "cycle_start_utc": "2026-12-25T17:02:08Z",
+      "cycle_reset_utc": "2027-01-01T17:02:08Z",
+      "first_reading_utc": "2026-12-25T17:05:34Z",
+      "end_reading_utc": "2026-12-26T01:46:23Z",
+      "delta_pp": 100.0,
+      "calls": 17190,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "observed_token_counts": {
+        "input": 83485526,
+        "cache_read": 2152133888,
+        "cache_write": 0,
+        "output": 31217343,
+        "reasoning_subset_of_output": 26237224,
+        "total_in_cache_out": 2266836757,
+        "cache_hit_rate": 0.962657
+      },
+      "pre_first_reading_calls_before_100pct_snapshot": {
+        "calls": 207,
+        "worth_cny": 2.35
+      },
+      "weekly_official_api_equivalent_cny_incl_pre": 251.4,
+      "weekly_official_api_equivalent_cny_excl_pre": 249.05,
+      "weekly_worth_ratio_to_monthly_fee_469": 0.536,
+      "monthly_official_api_equivalent_cny_4wk": 1005.59,
+      "standard_load_monthly_yi_offpeak": 156.15,
+      "standard_load_monthly_yi_peak": 78.07,
+      "raw_monthly_yi_4wk": 90.67,
+      "real_usd_per_mtok_annual390_83_offpeak": 0.003692,
+      "real_usd_per_mtok_monthly469_offpeak": 0.004431,
+      "confidence_assessment": {
+        "grade": "high",
+        "bins_10pp_stability_with_ds_2x_weekday_peak": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 249.048,
+          "effective_segments": 9.881,
+          "weighted_cv": 0.0287,
+          "leave_one_out_max_relative_change": 0.0065,
+          "rounding_delta_relative_error": 0.1
+        },
+        "sensitivity_bins_10pp_if_night05x_applied": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 126.637,
+          "effective_segments": 9.881,
+          "weighted_cv": 0.0608,
+          "leave_one_out_max_relative_change": 0.0149,
+          "rounding_delta_relative_error": 0.1
+        },
+        "nighttime_discount_test": "Confirmed NO nighttime 0.5x discount on DeepSeek-Flash: off-peak daytime bins and nighttime bins yield identical ~CNY 240-255/week; applying 0.5x nighttime degrades wCV sharply and halves nighttime bins."
+      },
+      "bins_10pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-25T17:05:34Z",
+          "end_utc": "2026-12-25T17:30:43Z",
+          "remaining_pct": [
+            100.0,
+            89.0
+          ],
+          "delta_pp": 11.0,
+          "calls": 1692,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 26.52,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 26.52,
+          "implied_weekly_cny_2x_peak": 241.05,
+          "sensitivity_implied_weekly_cny_if_night05x": 120.53
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-25T17:30:43Z",
+          "end_utc": "2026-12-25T17:56:39Z",
+          "remaining_pct": [
+            89.0,
+            79.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1811,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 25.48,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 25.48,
+          "implied_weekly_cny_2x_peak": 254.79,
+          "sensitivity_implied_weekly_cny_if_night05x": 127.39
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-25T17:56:39Z",
+          "end_utc": "2026-12-25T18:20:48Z",
+          "remaining_pct": [
+            79.0,
+            69.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1761,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 25.39,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 25.39,
+          "implied_weekly_cny_2x_peak": 253.91,
+          "sensitivity_implied_weekly_cny_if_night05x": 126.96
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-25T18:20:48Z",
+          "end_utc": "2026-12-25T20:30:30Z",
+          "remaining_pct": [
+            69.0,
+            59.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1789,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 24.08,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 24.08,
+          "implied_weekly_cny_2x_peak": 240.76,
+          "sensitivity_implied_weekly_cny_if_night05x": 120.38
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-25T20:30:30Z",
+          "end_utc": "2026-12-25T21:11:27Z",
+          "remaining_pct": [
+            59.0,
+            48.0
+          ],
+          "delta_pp": 11.0,
+          "calls": 1944,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 28.84,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 28.84,
+          "implied_weekly_cny_2x_peak": 262.19,
+          "sensitivity_implied_weekly_cny_if_night05x": 131.09
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-25T21:11:27Z",
+          "end_utc": "2026-12-25T21:49:20Z",
+          "remaining_pct": [
+            48.0,
+            38.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1823,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 25.13,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 25.13,
+          "implied_weekly_cny_2x_peak": 251.27,
+          "sensitivity_implied_weekly_cny_if_night05x": 125.63
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-25T21:49:20Z",
+          "end_utc": "2026-12-25T22:24:23Z",
+          "remaining_pct": [
+            38.0,
+            27.0
+          ],
+          "delta_pp": 11.0,
+          "calls": 1967,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 27.88,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 27.88,
+          "implied_weekly_cny_2x_peak": 253.47,
+          "sensitivity_implied_weekly_cny_if_night05x": 126.74
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-25T22:24:23Z",
+          "end_utc": "2026-12-25T22:49:47Z",
+          "remaining_pct": [
+            27.0,
+            17.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1557,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 24.63,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 24.63,
+          "implied_weekly_cny_2x_peak": 246.31,
+          "sensitivity_implied_weekly_cny_if_night05x": 123.16
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-25T22:49:47Z",
+          "end_utc": "2026-12-25T23:16:16Z",
+          "remaining_pct": [
+            17.0,
+            7.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1643,
+          "offpeak_day_cny": 0.0,
+          "offpeak_night_cny": 24.1,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 24.1,
+          "implied_weekly_cny_2x_peak": 240.96,
+          "sensitivity_implied_weekly_cny_if_night05x": 120.48
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-25T23:16:16Z",
+          "end_utc": "2026-12-26T01:46:23Z",
+          "remaining_pct": [
+            7.0,
+            0.0
+          ],
+          "delta_pp": 7.0,
+          "calls": 996,
+          "offpeak_day_cny": 4.23,
+          "offpeak_night_cny": 12.78,
+          "weekday_peak_1x_cny": 0.0,
+          "worth_with_2x_weekday_peak_cny": 17.01,
+          "implied_weekly_cny_2x_peak": 242.99,
+          "sensitivity_implied_weekly_cny_if_night05x": 151.68
+        }
+      ]
+    },
+    {
+      "id": "minimax-cn-build-minimax-m4-full-2026-12-18",
+      "account_ref": "MM01",
+      "provider": "MiniMax Code CN (M Plan Build Annual, via CN VPS Magpie)",
+      "plan": "minimax_m_plan_build_cn_annual (CNY 4,690/year; CNY 469/month list equivalent)",
+      "model": "minimax-m4",
+      "telemetry_model": "MiniMax-M4",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "purity": "100.0% MiniMax-M4 (2,996 calls, 0 overlap on local Magpie verified)",
+      "cycle_start_utc": "2026-12-17T08:52:12Z",
+      "cycle_reset_utc": "2026-12-24T08:52:12Z",
+      "first_reading_utc": "2026-12-17T13:35:40Z",
+      "end_reading_utc": "2026-12-18T04:02:35Z",
+      "delta_pp": 100.0,
+      "calls": 2996,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "reference_rates_cny_per_MTok": {
+        "input": 5.0,
+        "cache_read": 0.3,
+        "output": 20.0,
+        "standard_mix_blend": 0.516
+      },
+      "observed_token_counts": {
+        "input": 23212488,
+        "cache_read": 684458932,
+        "cache_write": 0,
+        "output": 3864453,
+        "reasoning_subset_of_output": 2377653,
+        "total_in_cache_out": 711535873,
+        "cache_hit_rate": 0.967199
+      },
+      "pre_first_reading_calls_before_100pct_snapshot": {
+        "calls": 34,
+        "worth_cny": 2.5
+      },
+      "offpeak_rule_finding": {
+        "rule": "First-party MiniMax-M4 uses 0.5x nighttime deduction (23:00-09:00 CST) vs 1.0x daytime (09:00-23:00 CST), and does NOT apply DeepSeek's weekday 09:00-12:00 2x peak surcharge.",
+        "evidence": "10 consecutive pure nighttime bins (remaining 90%->38%) yield CNY 471-535/week flat (CNY 235-268/week at 0.5x); 7 pure daytime bins (evening 21:35-22:16 CST and weekday morning 09:07-12:02 CST) yield CNY 215-300/week flat. Applying 0.5x nighttime collapses 19-bin wCV from 0.3040 to 0.0854 (LOO 0.0107) and aligns the base weekly pool (CNY 249.3-251.8/week) with MM01's DeepSeek-Flash pool (CNY 243.0-251.4/week)."
+      },
+      "weekly_daytime_base_cny_incl_pre": 251.84,
+      "weekly_daytime_base_cny_excl_pre": 249.34,
+      "weekly_nighttime_05x_equiv_cny_incl_pre": 503.67,
+      "weekly_daytime_ratio_to_monthly_fee_469": 0.537,
+      "standard_load_monthly_yi_daytime_1x": 19.52,
+      "standard_load_monthly_yi_nighttime_05x": 39.04,
+      "raw_monthly_yi_4wk_observed_mix": 28.46,
+      "real_usd_per_mtok_annual390_83_daytime": 0.029534,
+      "real_usd_per_mtok_annual390_83_nighttime": 0.014767,
+      "real_usd_per_mtok_monthly469_daytime": 0.03544,
+      "confidence_assessment": {
+        "grade": "high",
+        "bins_5pp_stability_with_night05x": {
+          "segments": 19,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 249.341,
+          "effective_segments": 18.657,
+          "weighted_cv": 0.0854,
+          "leave_one_out_max_relative_change": 0.0107,
+          "rounding_delta_relative_error": 0.19
+        },
+        "sensitivity_bins_5pp_flat_1x": {
+          "segments": 19,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 396.193,
+          "effective_segments": 18.657,
+          "weighted_cv": 0.304,
+          "leave_one_out_max_relative_change": 0.0326,
+          "rounding_delta_relative_error": 0.19
+        }
+      },
+      "bins_5pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-17T13:35:40Z",
+          "end_utc": "2026-12-17T14:16:44Z",
+          "remaining_pct": [
+            100.0,
+            95.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 136,
+          "period_cst": "day_evening_cst",
+          "day_09_23_cny": 11.07,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 221.38,
+          "implied_weekly_cny_day_equiv_with_night05x": 221.38
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-17T14:16:44Z",
+          "end_utc": "2026-12-17T15:40:26Z",
+          "remaining_pct": [
+            95.0,
+            90.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 182,
+          "period_cst": "boundary_mix",
+          "day_09_23_cny": 6.25,
+          "night_23_09_cny": 13.89,
+          "implied_weekly_cny_flat_1x": 402.82,
+          "implied_weekly_cny_day_equiv_with_night05x": 263.9
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-17T15:40:26Z",
+          "end_utc": "2026-12-17T16:14:57Z",
+          "remaining_pct": [
+            90.0,
+            85.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 253,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 24.94,
+          "implied_weekly_cny_flat_1x": 498.8,
+          "implied_weekly_cny_day_equiv_with_night05x": 249.4
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-17T16:14:57Z",
+          "end_utc": "2026-12-17T16:58:24Z",
+          "remaining_pct": [
+            85.0,
+            80.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 312,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 25.18,
+          "implied_weekly_cny_flat_1x": 503.51,
+          "implied_weekly_cny_day_equiv_with_night05x": 251.75
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-17T16:58:24Z",
+          "end_utc": "2026-12-17T19:18:57Z",
+          "remaining_pct": [
+            80.0,
+            75.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 87,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 25.71,
+          "implied_weekly_cny_flat_1x": 514.13,
+          "implied_weekly_cny_day_equiv_with_night05x": 257.06
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-17T19:18:57Z",
+          "end_utc": "2026-12-17T19:45:22Z",
+          "remaining_pct": [
+            75.0,
+            70.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 160,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 25.66,
+          "implied_weekly_cny_flat_1x": 513.16,
+          "implied_weekly_cny_day_equiv_with_night05x": 256.58
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-17T19:45:22Z",
+          "end_utc": "2026-12-17T20:23:41Z",
+          "remaining_pct": [
+            70.0,
+            65.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 168,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 24.52,
+          "implied_weekly_cny_flat_1x": 490.42,
+          "implied_weekly_cny_day_equiv_with_night05x": 245.21
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-17T20:23:41Z",
+          "end_utc": "2026-12-17T21:44:19Z",
+          "remaining_pct": [
+            65.0,
+            58.0
+          ],
+          "delta_pp": 7.0,
+          "calls": 178,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 32.96,
+          "implied_weekly_cny_flat_1x": 470.81,
+          "implied_weekly_cny_day_equiv_with_night05x": 235.4
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-17T21:44:19Z",
+          "end_utc": "2026-12-17T22:45:16Z",
+          "remaining_pct": [
+            58.0,
+            53.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 220,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 26.77,
+          "implied_weekly_cny_flat_1x": 535.33,
+          "implied_weekly_cny_day_equiv_with_night05x": 267.67
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-17T22:45:16Z",
+          "end_utc": "2026-12-17T23:07:39Z",
+          "remaining_pct": [
+            53.0,
+            48.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 242,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 24.84,
+          "implied_weekly_cny_flat_1x": 496.83,
+          "implied_weekly_cny_day_equiv_with_night05x": 248.41
+        },
+        {
+          "bin": 11,
+          "start_utc": "2026-12-17T23:07:39Z",
+          "end_utc": "2026-12-17T23:59:10Z",
+          "remaining_pct": [
+            48.0,
+            43.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 196,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 24.84,
+          "implied_weekly_cny_flat_1x": 496.89,
+          "implied_weekly_cny_day_equiv_with_night05x": 248.45
+        },
+        {
+          "bin": 12,
+          "start_utc": "2026-12-17T23:59:10Z",
+          "end_utc": "2026-12-18T00:30:08Z",
+          "remaining_pct": [
+            43.0,
+            38.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 208,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 0.0,
+          "night_23_09_cny": 25.37,
+          "implied_weekly_cny_flat_1x": 507.33,
+          "implied_weekly_cny_day_equiv_with_night05x": 253.66
+        },
+        {
+          "bin": 13,
+          "start_utc": "2026-12-18T00:30:08Z",
+          "end_utc": "2026-12-18T01:07:53Z",
+          "remaining_pct": [
+            38.0,
+            32.0
+          ],
+          "delta_pp": 6.0,
+          "calls": 171,
+          "period_cst": "night_23_09_cst",
+          "day_09_23_cny": 4.72,
+          "night_23_09_cny": 19.04,
+          "implied_weekly_cny_flat_1x": 395.92,
+          "implied_weekly_cny_day_equiv_with_night05x": 237.29
+        },
+        {
+          "bin": 14,
+          "start_utc": "2026-12-18T01:07:53Z",
+          "end_utc": "2026-12-18T01:50:16Z",
+          "remaining_pct": [
+            32.0,
+            27.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 134,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 15.01,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 300.27,
+          "implied_weekly_cny_day_equiv_with_night05x": 300.27
+        },
+        {
+          "bin": 15,
+          "start_utc": "2026-12-18T01:50:16Z",
+          "end_utc": "2026-12-18T02:15:23Z",
+          "remaining_pct": [
+            27.0,
+            20.0
+          ],
+          "delta_pp": 7.0,
+          "calls": 44,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 15.72,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 224.5,
+          "implied_weekly_cny_day_equiv_with_night05x": 224.5
+        },
+        {
+          "bin": 16,
+          "start_utc": "2026-12-18T02:15:23Z",
+          "end_utc": "2026-12-18T02:23:11Z",
+          "remaining_pct": [
+            20.0,
+            15.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 52,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 12.25,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 245.01,
+          "implied_weekly_cny_day_equiv_with_night05x": 245.01
+        },
+        {
+          "bin": 17,
+          "start_utc": "2026-12-18T02:23:11Z",
+          "end_utc": "2026-12-18T03:12:39Z",
+          "remaining_pct": [
+            15.0,
+            10.0
+          ],
+          "delta_pp": 5.0,
+          "calls": 95,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 14.81,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 296.29,
+          "implied_weekly_cny_day_equiv_with_night05x": 296.29
+        },
+        {
+          "bin": 18,
+          "start_utc": "2026-12-18T03:12:39Z",
+          "end_utc": "2026-12-18T03:25:54Z",
+          "remaining_pct": [
+            10.0,
+            4.0
+          ],
+          "delta_pp": 6.0,
+          "calls": 69,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 12.89,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 214.85,
+          "implied_weekly_cny_day_equiv_with_night05x": 214.85
+        },
+        {
+          "bin": 19,
+          "start_utc": "2026-12-18T03:25:54Z",
+          "end_utc": "2026-12-18T04:02:35Z",
+          "remaining_pct": [
+            4.0,
+            0.0
+          ],
+          "delta_pp": 4.0,
+          "calls": 55,
+          "period_cst": "day_09_12_cst",
+          "day_09_23_cny": 9.77,
+          "night_23_09_cny": 0.0,
+          "implied_weekly_cny_flat_1x": 244.18,
+          "implied_weekly_cny_day_equiv_with_night05x": 244.18
+        }
+      ]
+    },
+    {
+      "id": "minimax-global-build-dsv41-flash-full-2026-12-26",
+      "account_ref": "MM02",
+      "provider": "MiniMax International (api.minimax.io, via CN VPS Magpie)",
+      "plan": "minimax_m_plan_build_global ($132/month monthly billing, user-confirmed)",
+      "price_usd_per_month": 132,
+      "model": "deepseek-v4.1-flash",
+      "telemetry_model": "DeepSeek-Flash",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "scope": "single_account_full_weekly_exhaustion",
+      "purity": "99.96% DeepSeek-Flash by calls (25,980 DS + 10 minor MiniMax-M4 calls worth $1.22); 0 overlap on local Magpie verified",
+      "cycle_start_utc": "2026-12-23T16:56:05Z",
+      "cycle_reset_utc": "2026-12-30T16:56:05Z",
+      "end_reading_utc": "2026-12-26T01:50:57Z",
+      "delta_pp": 100.0,
+      "calls": 25990,
+      "gap_fraction_unlogged_quota_drops": 0,
+      "reference_rates_usd_per_MTok": {
+        "offpeak": {
+          "input": 0.15,
+          "cache_read": 0.003,
+          "output": 0.6,
+          "standard_mix_blend": 0.00966
+        },
+        "peak_multiplier": 2.0
+      },
+      "observed_ds_token_counts": {
+        "calls": 25980,
+        "input": 114682007,
+        "cache_read": 3781694464,
+        "cache_write": 0,
+        "output": 42430045,
+        "reasoning_subset_of_output": 36363957,
+        "total_in_cache_out": 3938806516,
+        "cache_hit_rate": 0.970567
+      },
+      "minor_co_running_m4": {
+        "calls": 10,
+        "estimated_flat_worth_usd": 1.22
+      },
+      "weekly_official_api_equivalent_usd_ds_only": 69.14,
+      "weekly_official_api_equivalent_usd_incl_m4": 70.36,
+      "weekly_worth_ratio_to_monthly_fee_132": {
+        "ds_only": 0.5238,
+        "incl_m4": 0.533
+      },
+      "monthly_official_api_equivalent_usd_4wk_ds_only": 276.55,
+      "standard_load_monthly_yi_offpeak_ds_only": 286.29,
+      "standard_load_monthly_yi_peak_ds_only": 143.14,
+      "standard_load_monthly_yi_offpeak_incl_m4": 291.34,
+      "real_usd_per_mtok_132_offpeak_ds_only": 0.004611,
+      "real_usd_per_mtok_132_peak_ds_only": 0.009222,
+      "confidence_assessment": {
+        "grade": "high",
+        "four_segment_100pp_stability_ds_only": {
+          "segments": 4,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 69.138,
+          "effective_segments": 3.115,
+          "weighted_cv": 0.0256,
+          "leave_one_out_max_relative_change": 0.0168,
+          "rounding_delta_relative_error": 0.04
+        },
+        "four_segment_100pp_stability_incl_m4": {
+          "segments": 4,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 70.358,
+          "effective_segments": 3.115,
+          "weighted_cv": 0.0226,
+          "leave_one_out_max_relative_change": 0.0095,
+          "rounding_delta_relative_error": 0.04
+        },
+        "peak_2x_proof": "Across 4 consecutive segments spanning 100% off-peak (16pp: $66.83/wk), 72% weekday peak (9pp: $68.50/wk), 96% off-peak (43pp: $68.29/wk), and 99.9% weekday peak (32pp: $71.60/wk), 2.0x Beijing weekday peak pricing holds weekly worth constant (wCV=2.56%, LOO=1.68%), whereas flat 1x collapses to $35.81/wk in the 99.9%-peak segment."
+      },
+      "segments": [
+        {
+          "segment": 1,
+          "start_utc": "2026-12-23T16:56:05Z",
+          "end_utc": "2026-12-24T01:45:21Z",
+          "remaining_pct": [
+            100.0,
+            84.0
+          ],
+          "delta_pp": 16.0,
+          "calls": 5377,
+          "profile": "100% off-peak (nighttime CST)",
+          "ds_offpeak_usd": 10.694,
+          "ds_peak_1x_usd": 0.0,
+          "minor_m4_usd": 0.0,
+          "implied_weekly_usd_flat1x": 66.83,
+          "implied_weekly_usd_ds_only_2x_peak": 66.83,
+          "implied_weekly_usd_incl_m4_2x_peak": 66.83
+        },
+        {
+          "segment": 2,
+          "start_utc": "2026-12-24T01:45:21Z",
+          "end_utc": "2026-12-24T07:33:49Z",
+          "remaining_pct": [
+            84.0,
+            75.0
+          ],
+          "delta_pp": 9.0,
+          "calls": 1900,
+          "profile": "72% weekday peak",
+          "ds_offpeak_usd": 1.013,
+          "ds_peak_1x_usd": 2.576,
+          "minor_m4_usd": 0.198,
+          "implied_weekly_usd_flat1x": 39.88,
+          "implied_weekly_usd_ds_only_2x_peak": 68.5,
+          "implied_weekly_usd_incl_m4_2x_peak": 70.7
+        },
+        {
+          "segment": 3,
+          "start_utc": "2026-12-24T07:33:49Z",
+          "end_utc": "2026-12-25T01:53:43Z",
+          "remaining_pct": [
+            75.0,
+            32.0
+          ],
+          "delta_pp": 43.0,
+          "calls": 12628,
+          "profile": "96% off-peak",
+          "ds_offpeak_usd": 27.158,
+          "ds_peak_1x_usd": 1.104,
+          "minor_m4_usd": 1.022,
+          "implied_weekly_usd_flat1x": 65.73,
+          "implied_weekly_usd_ds_only_2x_peak": 68.29,
+          "implied_weekly_usd_incl_m4_2x_peak": 70.67
+        },
+        {
+          "segment": 4,
+          "start_utc": "2026-12-25T01:53:43Z",
+          "end_utc": "2026-12-26T01:50:57Z",
+          "remaining_pct": [
+            32.0,
+            0.0
+          ],
+          "delta_pp": 32.0,
+          "calls": 6085,
+          "profile": "99.9% weekday peak",
+          "ds_offpeak_usd": 0.009,
+          "ds_peak_1x_usd": 11.452,
+          "minor_m4_usd": 0.0,
+          "implied_weekly_usd_flat1x": 35.81,
+          "implied_weekly_usd_ds_only_2x_peak": 71.6,
+          "implied_weekly_usd_incl_m4_2x_peak": 71.6
+        }
+      ]
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "MM01 DS Run1 CNY 243.0/wk, Run2 CNY 251.4/wk (avg CNY 247.2/wk -> 153.54 yi/mo off-peak). MM01 M4 daytime base CNY 251.84/wk (19.52 yi/mo day, 39.04 yi/mo night 0.5x). MM02 Global Build 100pp $69.14/wk DS-only ($70.36/wk incl 10 M4 calls) -> 286.29-291.34 yi/mo off-peak.",
+    "pii_scan": "Zero emails, account identifiers, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

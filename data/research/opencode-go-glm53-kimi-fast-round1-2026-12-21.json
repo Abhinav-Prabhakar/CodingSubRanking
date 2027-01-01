@@ -1,0 +1,339 @@
+{
+  "collectedAt": "2026-12-21",
+  "collectionMethod": "Manual capture around 10:34 Beijing time / 02:34Z on 2026-12-21 of the official OpenCode Go documentation (https://opencode.ai/docs/console/go), the documentation markdown export (https://opencode.ai/docs/console/go.md), the Go landing page (https://opencode.ai/console/go), the OpenCode console changelog RSS feed (https://opencode.ai/console/changelog/rss.xml) and the model catalog endpoint (https://opencode.ai/inference/go/v1/models). https://opencode.ai/docs/go redirects to /docs/console/go/ and https://opencode.ai/go redirects to /console/go. https://opencode.ai/v1/docs/v2/docs/console/go still returns 404. All surfaces were compared against the 2026-12-20 captures of the same URLs. Every price, limit and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://opencode.ai/console/go",
+    "https://opencode.ai/docs/console/go",
+    "https://opencode.ai/docs/console/go.md",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/console/changelog/rss.xml"
+  ],
+  "scope": "OpenCode Go official catalog only. The change on 2026-12-21 is that the models API catalog grows from 38 to 40 entries with two new chat models and no removals: id 'glm-5.3-fast' (name 'GLM-5.3 Fast', canonical_id zhipuai/glm-5.3, family glm, open_weights true, release_date / last_updated 2026-12-20, limit context 1000000 / output 131072, cost input $2.8 / output $8.8 / cache read $0.52 per 1M tokens, go.monthly_usage go 20 / go-plus 80 / go-teams 25, go.training false, go.zdr true, go.limited_regions false, go.featured false) and id 'kimi-k3.1-pro-fast' (name 'Kimi K3.1 Pro Fast', canonical_id moonshotai/kimi-k3.1-pro, family kimi-pro, open_weights true, release_date / last_updated 2026-12-20, limit context 1048576 / output 1048576, cost input $4 / output $20 / cache read $0.4 / cache write $4 per 1M tokens, go.monthly_usage go 20 / go-plus 80 / go-teams 25, go.training false, go.zdr true, go.limited_regions false, go.featured false). Both are Fast variants of already-published base models at exactly double the per-token price: glm-5.3 (input $1.4 / output $4.4 / cache read $0.26, monthly_usage go 200 / go-plus 400 / go-teams 205) and kimi-k3.1-pro (input $2 / output $10 / cache read $0.2 / cache write $2, monthly_usage go 60 / go-plus 120 / go-teams 65). The Go landing page and the official documentation are unchanged and do not list either new model: the landing page still shows 'Go · Go Plus · 31 models' and 'View all 31 models' across 31 data-model rows with no glm-5.3-fast and no kimi-k3.1-pro-fast row, and the documentation has no note and no retention row for them. No 'Fast' wording appears anywhere in the documentation markdown export. The new go.monthly_usage values (go 20 / go-plus 80 / go-teams 25) match the Fast entry already recorded on 2026-12-12 and 2026-12-16, deepseek-v4.1-flash-fast. Research-only — not adopted.",
+  "previousCapture": {
+    "capturedAt": "2026-12-20",
+    "file": "opencode-go-muse-ember-1-1-round1-2026-12-17.json",
+    "note": "The most recent OpenCode Go research file in data/research/ is opencode-go-muse-ember-1-1-round1-2026-12-17.json. The byte-level comparison baseline used for today's capture is the 2026-12-20 official capture of the same five URLs: on that capture the models API had 38 entries with no glm-5.3-fast and no kimi-k3.1-pro-fast, the landing page had 31 data-model rows with the counters 'Go · Go Plus · 31 models' and 'View all 31 models', and the documentation, the documentation markdown export and the changelog RSS were as captured on 2026-12-20.",
+    "baselineValues": {
+      "glm53FastInModelsApi": false,
+      "kimiK31ProFastInModelsApi": false,
+      "modelsApiCatalogCount": 38,
+      "landingPageModelRowCount": 31,
+      "landingPageCounters": [
+        "Go · Go Plus · 31 models",
+        "View all 31 models"
+      ],
+      "landingPageVisibleText": "identical to the 2026-12-20 capture",
+      "docsConsoleGoBytes": "identical to the 2026-12-20 capture",
+      "docsConsoleGoMdBytes": "identical to the 2026-12-20 capture",
+      "changelogRssBytes": "identical to the 2026-12-20 capture"
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; adopted.csv has no opencode_go × glm-5.3-fast row and no opencode_go × kimi-k3.1-pro-fast row (and no opencode_go × deepseek-v4.1-flash-fast row) — adding one would require maintainer review. The adopted opencode_go × glm-5.3 row (6.468 亿, data_date 2026-11-18) and opencode_go × kimi-k3.1-pro row (2.041 亿, data_date 2026-12-02) are unaffected. This file changes no adopted row.",
+  "observed": {
+    "modelsApiCatalog": {
+      "catalogCount": {
+        "before": 38,
+        "after": 40
+      },
+      "added": [
+        "glm-5.3-fast",
+        "kimi-k3.1-pro-fast"
+      ],
+      "removed": [],
+      "createdTimestamp": {
+        "before": 1797734164,
+        "after": 1797820489,
+        "note": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field."
+      }
+    },
+    "modelsApiEntries": [
+      {
+        "id": "glm-5.3-fast",
+        "name": "GLM-5.3 Fast",
+        "canonicalId": "zhipuai/glm-5.3",
+        "ownedBy": "opencode",
+        "type": "chat",
+        "family": "glm",
+        "openWeights": true,
+        "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+        "releaseDate": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "created": 1797820489,
+        "createdNote": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "capabilities": {
+          "tools": {
+            "supported": true
+          },
+          "reasoning": {
+            "supported": true,
+            "effort": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "cache": {
+            "implicit": true
+          },
+          "structured_output": true,
+          "temperature": true,
+          "top_p": true,
+          "top_k": true,
+          "system_updates": true,
+          "effort_updates": false
+        },
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "recommendedApi": "chat-completions",
+        "threePartPrice": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 2.8,
+          "outputPerMTokUsd": 8.8,
+          "cachedReadPerMTokUsd": 0.52,
+          "note": "Transcribed from the models API cost block; no cache write price is published for this entry and no multipliers entry is published."
+        },
+        "monthlyUsage": {
+          "go": 20,
+          "goPlus": 80,
+          "goTeams": 25
+        },
+        "goFlags": {
+          "training": false,
+          "zdr": true,
+          "limitedRegions": false,
+          "featured": false
+        },
+        "listedOn": {
+          "modelsApi": true,
+          "landingPage": false,
+          "documentation": false
+        },
+        "relatedModel": {
+          "id": "glm-5.3",
+          "name": "GLM-5.3",
+          "canonicalId": "zhipuai/glm-5.3",
+          "releaseDate": "2026-08-14",
+          "cost": {
+            "inputPerMTokUsd": 1.4,
+            "outputPerMTokUsd": 4.4,
+            "cachedReadPerMTokUsd": 0.26
+          },
+          "monthlyUsage": {
+            "go": 200,
+            "goPlus": 400,
+            "goTeams": 205
+          },
+          "goFlags": {
+            "training": false,
+            "zdr": true,
+            "limitedRegions": false,
+            "featured": true
+          },
+          "note": "Listed for context; unchanged on 2026-12-21. The Fast entry has exactly double the per-token price and a much lower monthly allowance."
+        }
+      },
+      {
+        "id": "kimi-k3.1-pro-fast",
+        "name": "Kimi K3.1 Pro Fast",
+        "canonicalId": "moonshotai/kimi-k3.1-pro",
+        "ownedBy": "opencode",
+        "type": "chat",
+        "family": "kimi-pro",
+        "openWeights": true,
+        "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+        "releaseDate": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "created": 1797820489,
+        "createdNote": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field.",
+        "modalities": {
+          "input": [
+            "text",
+            "image/jpeg",
+            "image/png",
+            "image/gif",
+            "image/webp",
+            "image/bmp",
+            "image/heic",
+            "image/heif",
+            "video/mp4",
+            "video/mpeg",
+            "video/mov",
+            "video/avi",
+            "video/x-flv",
+            "video/mpg",
+            "video/webm",
+            "video/wmv",
+            "video/3gpp"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "capabilities": {
+          "tools": {
+            "supported": true
+          },
+          "reasoning": {
+            "supported": true,
+            "default": {
+              "type": "effort",
+              "value": "max"
+            },
+            "effort": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "structured_output": true,
+          "temperature": false,
+          "top_p": false,
+          "top_k": false,
+          "system_updates": false,
+          "effort_updates": false
+        },
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "recommendedApi": "chat-completions",
+        "fourPartPrice": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 4,
+          "outputPerMTokUsd": 20,
+          "cachedReadPerMTokUsd": 0.4,
+          "cachedWritePerMTokUsd": 4,
+          "note": "Transcribed from the models API cost block; no multipliers entry is published."
+        },
+        "monthlyUsage": {
+          "go": 20,
+          "goPlus": 80,
+          "goTeams": 25
+        },
+        "goFlags": {
+          "training": false,
+          "zdr": true,
+          "limitedRegions": false,
+          "featured": false
+        },
+        "listedOn": {
+          "modelsApi": true,
+          "landingPage": false,
+          "documentation": false
+        },
+        "relatedModel": {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "canonicalId": "moonshotai/kimi-k3.1-pro",
+          "releaseDate": "2026-10-23",
+          "cost": {
+            "inputPerMTokUsd": 2,
+            "outputPerMTokUsd": 10,
+            "cachedReadPerMTokUsd": 0.2,
+            "cachedWritePerMTokUsd": 2
+          },
+          "monthlyUsage": {
+            "go": 60,
+            "goPlus": 120,
+            "goTeams": 65
+          },
+          "goFlags": {
+            "training": false,
+            "zdr": true,
+            "limitedRegions": false,
+            "featured": true
+          },
+          "note": "Listed for context; unchanged on 2026-12-21. The Fast entry has exactly double the per-token price and a much lower monthly allowance."
+        }
+      }
+    ],
+    "fastFamilyMonthlyUsage": {
+      "go": 20,
+      "goPlus": 80,
+      "goTeams": 25,
+      "note": "Both new Fast entries publish exactly the same go.monthly_usage. The same triple is already published for deepseek-v4.1-flash-fast, recorded research-only on 2026-12-12 (opencode-go-dsv41-flash-fast-round1-2026-12-12.json) and 2026-12-16 (opencode-go-dsv41-flash-fast-round2-2026-12-16.json). Listed for context only."
+    },
+    "landingPage": {
+      "unchanged": true,
+      "landingPageCounters": {
+        "before": [
+          "Go · Go Plus · 31 models",
+          "View all 31 models"
+        ],
+        "after": [
+          "Go · Go Plus · 31 models",
+          "View all 31 models"
+        ]
+      },
+      "landingRowCount": {
+        "before": 31,
+        "after": 31
+      },
+      "newRows": [],
+      "absentModelIds": [
+        "glm-5.3-fast",
+        "kimi-k3.1-pro-fast"
+      ],
+      "visibleTextIdenticalTo20261220": true,
+      "byteDiffNote": "The landing page HTML differs from the 2026-12-20 capture only in the front-end build hash (data-build 65834757c4b7 → 4b3f7f73beea) and the hashed asset filenames; the extracted visible text is identical.",
+      "note": "The landing page lists the base models 'GLM-5.3' and 'Kimi K3.1 Pro', but no GLM-5.3 Fast and no Kimi K3.1 Pro Fast row."
+    },
+    "documentation": {
+      "unchanged": true,
+      "docsConsoleGoBytesIdentical": true,
+      "docsConsoleGoMdBytesIdentical": true,
+      "retentionRowsPresent": [
+        "GLM-5.3 | 0 days",
+        "GLM-5.3-Flash | 0 days",
+        "Kimi K3.1 Pro | 0 days"
+      ],
+      "retentionRowsAbsent": [
+        "GLM-5.3 Fast",
+        "Kimi K3.1 Pro Fast"
+      ],
+      "fastWordingOccurrences": 0,
+      "note": "The documentation markdown export contains no occurrence of 'Fast' and no note, retention row or setup note for either new model."
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Models API non-price field changes",
+      "observation": "Every existing entry has a new catalog-wide created timestamp (1797734164 → 1797820489). go.zdr changes false → true for minimax-m3, minimax-m3.1-flash and minimax-m4. No cost or go.monthly_usage difference for any existing entry.",
+      "note": "Recorded only."
+    },
+    {
+      "topic": "Landing page and documentation unchanged",
+      "observation": "The Go landing page visible text, the documentation page and the documentation markdown export are unchanged from the 2026-12-20 capture; the landing-page byte difference is only the front-end build hash and hashed asset filenames. Neither new Fast model appears on the landing page or in the documentation.",
+      "note": "Recorded only."
+    },
+    {
+      "topic": "Changelog RSS",
+      "observation": "The OpenCode console changelog RSS is byte-identical to the 2026-12-20 capture (5743 bytes) and does not mention either new model.",
+      "note": "Recorded only."
+    }
+  ],
+  "notAdopted": {
+    "reason": "Research-only. No adopted.csv change. GLM-5.3 Fast and Kimi K3.1 Pro Fast are new OpenCode Go chat models published only in the models API on 2026-12-21; whether and how to adopt them is left to maintainer review.",
+    "scriptsChangeRequired": "A new adopted row would need maintainer review; this file does not touch scripts.",
+    "adoptedValueWouldChange": false
+  },
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no derived allowance and no adopted value; all numbers are transcribed as published in the official OpenCode Go models API, the Go landing page and the official documentation.",
+  "relatedFiles": [
+    "opencode-go-dsv41-flash-fast-round2-2026-12-16.json",
+    "opencode-go-dsv41-flash-fast-round1-2026-12-12.json",
+    "opencode-go-muse-ember-1-1-round1-2026-12-17.json"
+  ],
+  "confidence": "medium",
+  "confidenceNote": "Source is the official OpenCode Go models API, but the Go landing page and the official documentation do not yet list either new model, and no end date is published for either entry. Medium because the two Fast models are visible only in the models API while the user-facing surfaces are unchanged, and it is not published whether the Fast entries are limited-time promotions.",
+  "basis": "official"
+}

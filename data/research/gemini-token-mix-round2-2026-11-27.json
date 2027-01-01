@@ -1,0 +1,99 @@
+{
+  "recordedAt": "2026-11-27",
+  "sourceType": "user_confirmed_project_convention + local_telemetry_audit",
+  "supersedes": "data/research/gemini-token-mix-round1-2026-11-24.json",
+  "userDecision": "2026-11-27 维护者拍板（2026-12-05 合并入主干）：将 Gemini 负载档（conventions.geminiTokenMix）由 90% 上调至 94%（缓存读 94% / 普通输入 5.5% / 输出 0.5%）。适用范围：Google AI Pro/Ultra 在用订阅行（Gemini 4 Neon / Argon 与 Gemini 3.8 Flash；待下架的 Gemini 3.6 Flash 留低缓存 85% 档）以及 Devin Max × Gemini 4 Carbon / Neon、Devin Pro × Gemini 4 Neon。Step 3.5/3.7 Flash 保持低缓存 85% 档，所有 Gemini 按量 API 行保持标准 97% 档横向标尺。",
+  "adopted": {
+    "geminiTokenMix": {
+      "cache": 0.94,
+      "input": 0.055,
+      "output": 0.005
+    },
+    "previousGeminiTokenMix": {
+      "cache": 0.9,
+      "input": 0.095,
+      "output": 0.005
+    }
+  },
+  "whyChange": "2026-11-24 裁定 90% 档后，本机 11-25~11-27 新增 43.26 亿 raw tokens（16,217 次 Gemini 4 Neon 调用），实测缓存占比达 94.67%（普通输入 4.78% / 输出 0.55%，输入侧命中率 95.19%）；近 7 天（11-21~11-27）合计 87.85 亿 raw（34,806 次调用）缓存占比 94.08%（命中率 94.60%），其中 163 个 ≥10M raw 会话分位数为 P10=91.28% / P25=93.70% / P50=95.43% / P75=96.88%（全量缓存占比中位 94.91%），90% 档已落至 P10 以下。后续 11-30~12-05 本机 Ultra 5x/20x 复核 55.65 亿 raw 合并命中率仍稳定在 94.9%（其中 Ultra 5x 三段 208pp 合并 95.09%、Ultra 20x 62pp 为 94.72%）。维护者裁定全系在用 Gemini 订阅行统一上调至 94% 档（94/5.5/0.5）。注：近期增量集中在 Antigravity/T3Code × Neon，Devin 侧（Carbon 88.4% / Argon 89.3%，但 Devin Pro × Neon #266 实测缓存读取 93.0%）与 3.8 Flash（89.0%）后续在有新实测时复核。",
+  "telemetryAudit": {
+    "source": "Maintainer local TokenView SQLite aggregate (2026-08-25 ~ 2026-11-27 19:02 PT, all Gemini events)",
+    "windows": {
+      "postNov24_1125_to_1127": {
+        "calls": 16217,
+        "rawTokens": 4326400000,
+        "cacheShare": 0.9467,
+        "inputShare": 0.0478,
+        "outputShare": 0.0055,
+        "hitRate": 0.9519
+      },
+      "last7Days_1121_to_1127": {
+        "calls": 34806,
+        "rawTokens": 8784800000,
+        "cacheShare": 0.9408,
+        "inputShare": 0.0537,
+        "outputShare": 0.0055,
+        "hitRate": 0.946
+      },
+      "sinceNeonLaunch_1118_to_1127": {
+        "calls": 40865,
+        "rawTokens": 10151500000,
+        "cacheShare": 0.9302,
+        "inputShare": 0.0643,
+        "outputShare": 0.0056,
+        "hitRate": 0.9354
+      },
+      "fullDbAllGemini": {
+        "calls": 54716,
+        "rawTokens": 12424300000,
+        "cacheShare": 0.9178,
+        "inputShare": 0.0765,
+        "outputShare": 0.0057,
+        "hitRate": 0.9231
+      }
+    },
+    "dailyRecent": [
+      {"datePt": "2026-11-21", "calls": 3133, "rawYi": 6.93, "cacheShare": 0.9492, "hitRate": 0.9537},
+      {"datePt": "2026-11-22", "calls": 3280, "rawYi": 8.316, "cacheShare": 0.9633, "hitRate": 0.9679},
+      {"datePt": "2026-11-23", "calls": 7206, "rawYi": 16.959, "cacheShare": 0.9176, "hitRate": 0.9233},
+      {"datePt": "2026-11-24", "calls": 4970, "rawYi": 12.378, "cacheShare": 0.932, "hitRate": 0.9373},
+      {"datePt": "2026-11-25", "calls": 6976, "rawYi": 18.471, "cacheShare": 0.9546, "hitRate": 0.9599},
+      {"datePt": "2026-11-26", "calls": 6191, "rawYi": 17.422, "cacheShare": 0.9435, "hitRate": 0.9485},
+      {"datePt": "2026-11-27", "calls": 3050, "rawYi": 7.371, "cacheShare": 0.9347, "hitRate": 0.9401}
+    ],
+    "neonSessionsGe10M_1121_to_1127": {
+      "sessionCount": 163,
+      "hitRateQuantiles": {"p10": 0.9128, "p25": 0.937, "p50": 0.9543, "p75": 0.9688, "p90": 0.9741},
+      "cacheShareQuantiles": {"p10": 0.9083, "p25": 0.9306, "p50": 0.9491, "p75": 0.9634, "p90": 0.9705}
+    },
+    "neonClientSplit_1123_to_1127": [
+      {"client": "Antigravity Desktop", "calls": 10240, "rawYi": 25.29, "cacheShare": 0.9309, "hitRate": 0.9357},
+      {"client": "T3Code ACP instance 1", "calls": 12245, "rawYi": 32.507, "cacheShare": 0.9474, "hitRate": 0.9525},
+      {"client": "T3Code ACP instance 2", "calls": 4585, "rawYi": 11.434, "cacheShare": 0.9294, "hitRate": 0.9363},
+      {"client": "T3Code ACP instance 3", "calls": 1119, "rawYi": 2.991, "cacheShare": 0.9343, "hitRate": 0.9399}
+    ]
+  },
+  "blendedPricesUsdPerMtok": {
+    "gemini-3.8-flash": {"old85": 0.19125, "old90": 0.1575, "new94": 0.1305, "standard97": 0.11025},
+    "gemini-4-argon": {"old85": 0.425, "old90": 0.33, "new94": 0.254, "standard97": 0.197},
+    "gemini-4-carbon": {"old85": 0.425, "old90": 0.33, "new94": 0.254, "standard97": 0.197},
+    "gemini-4-neon": {"old85": 0.6375, "old90": 0.495, "new94": 0.381, "standard97": 0.2955}
+  },
+  "affectedRows": [
+    "devin_pro::gemini-4-neon (1.55 -> 2.02 亿/月, $0.09901/MTok)",
+    "devin_max::gemini-4-carbon (24.24 -> 31.5 亿/月, $0.06349/MTok)",
+    "devin_max::gemini-4-neon (16.16 -> 21 亿/月, $0.09524/MTok)",
+    "google_ai_pro_us::gemini-3.8-flash (31.34 -> 37.83 亿/月, $0.00528/MTok)",
+    "google_ai_pro_us::gemini-4-argon (0.85 -> 1.11 亿/月, $0.18009/MTok)",
+    "google_ai_pro_us::gemini-4-neon (6.91 -> 8.98 亿/月, $0.02226/MTok)",
+    "google_ai_ultra_5x_us::gemini-3.8-flash (156.7 -> 189.15 亿/月, $0.00529/MTok)",
+    "google_ai_ultra_5x_us::gemini-4-neon (43.06 [90%, 36pp] -> 56.29 亿/月 [94%, 208pp], $0.01776/MTok)",
+    "google_ai_ultra_20x_us::gemini-3.8-flash (626.8 -> 756.6 亿/月, $0.00264/MTok)",
+    "google_ai_ultra_20x_us::gemini-4-neon (141.55 -> 183.91 亿/月, $0.01087/MTok)"
+  ],
+  "unaffectedRows": [
+    "google_ai_pro_us::gemini-3.6-flash (24.89 亿/月, 即将下架，保留 lowCache 85%)",
+    "stepfun_* (3.5/3.7 Flash 保留 lowCache 85%；step-5 已于 2026-12-02 迁回 standard 97%)",
+    "google_ai_*_api (4 行按量 API，保留 standard 97%)"
+  ]
+}

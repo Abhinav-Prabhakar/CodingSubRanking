@@ -1,0 +1,2404 @@
+{
+  "collectedAt": "2026-12-27",
+  "revises": "scores-code-arena-round5-2026-12-20.json",
+  "extraction": {
+    "method": "Official Hugging Face dataset lmarena-ai/leaderboard-dataset (public, CC BY 4.0), webdev/latest filtered to category=overall.",
+    "datasetCommit": "05c3ac2c66f3a2cfba56b99dcec7895f549cbca7",
+    "sourceFile": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/05c3ac2c66f3a2cfba56b99dcec7895f549cbca7/webdev/latest-00000-of-00001.parquet",
+    "pageDate": "Dec 23, 2026",
+    "totalModels": 177
+  },
+  "boards": [
+    {
+      "boardId": "arena_code",
+      "name": "Code Arena · WebDev Overall",
+      "url": "https://arena.ai/leaderboard/code",
+      "metric": "Arena Score",
+      "snapshotDate": "2026-12-23",
+      "note": "Official HF dataset commit 05c3ac2c66f3 (published 2026-12-23) · 177 Overall rows; adds GPT-6.3 Astra (Max) #1 (1938) and maps Gemini Helium."
+    }
+  ],
+  "scores": [
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6.3-astra",
+      "variantLabel": "GPT-6.3 Astra (Max)",
+      "score": 1938,
+      "secondary": {
+        "rank": 1,
+        "rankSpread": null,
+        "ciPlus": 18.2,
+        "ciMinus": 18.2,
+        "ratingRaw": 1938.3975060274092,
+        "votes": 2226,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 85.81530309667151,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-opus-5.5",
+      "variantLabel": "Claude Opus 5.5 (Max)",
+      "score": 1820,
+      "secondary": {
+        "rank": 3,
+        "rankSpread": null,
+        "ciPlus": 9.4,
+        "ciMinus": 9.4,
+        "ratingRaw": 1819.5076558514338,
+        "votes": 6724,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 23.061944733229772,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-fable-5.2",
+      "variantLabel": "Claude Fable 5.2 (xHigh)",
+      "score": 1815,
+      "secondary": {
+        "rank": 4,
+        "rankSpread": null,
+        "ciPlus": 11.8,
+        "ciMinus": 11.8,
+        "ratingRaw": 1815.0885113887398,
+        "votes": 3696,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 36.35768350948795,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6.2-astra",
+      "variantLabel": "GPT-6.2 Astra (Max)",
+      "score": 1779,
+      "secondary": {
+        "rank": 6,
+        "rankSpread": null,
+        "ciPlus": 10.5,
+        "ciMinus": 10.5,
+        "ratingRaw": 1779.3733024266694,
+        "votes": 4516,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 28.635314122955855,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-sonnet-5.5",
+      "variantLabel": "Claude Sonnet 5.5 (xHigh)",
+      "score": 1771,
+      "secondary": {
+        "rank": 7,
+        "rankSpread": null,
+        "ciPlus": 8.2,
+        "ciMinus": 8.2,
+        "ratingRaw": 1770.910618718725,
+        "votes": 8872,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 17.293590874386126,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6-astra",
+      "variantLabel": "GPT-6 Astra (Max)",
+      "score": 1766,
+      "secondary": {
+        "rank": 8,
+        "rankSpread": null,
+        "ciPlus": 7.4,
+        "ciMinus": 7.4,
+        "ratingRaw": 1765.9288206818583,
+        "votes": 11357,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 14.381269214954003,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-4-neon",
+      "variantLabel": "Gemini 4 Neon (xHigh)",
+      "score": 1762,
+      "secondary": {
+        "rank": 9,
+        "rankSpread": null,
+        "ciPlus": 9.5,
+        "ciMinus": 9.5,
+        "ratingRaw": 1761.6882551848307,
+        "votes": 5166,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 23.4420709619749,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-4-carbon",
+      "variantLabel": "Gemini 4 Carbon (High)",
+      "score": 1758,
+      "secondary": {
+        "rank": 10,
+        "rankSpread": null,
+        "ciPlus": 9.6,
+        "ciMinus": 9.6,
+        "ratingRaw": 1758.405655629294,
+        "votes": 5538,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 23.832945747543366,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-4-helium",
+      "variantLabel": "Gemini Helium (xHigh)",
+      "score": 1756,
+      "secondary": {
+        "rank": 11,
+        "rankSpread": null,
+        "ciPlus": 13.8,
+        "ciMinus": 13.8,
+        "ratingRaw": 1755.9255360968668,
+        "votes": 3114,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 49.52948187728351,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6.2-sol",
+      "variantLabel": "GPT-6.2 Sol (Max)",
+      "score": 1756,
+      "secondary": {
+        "rank": 12,
+        "rankSpread": null,
+        "ciPlus": 10.4,
+        "ciMinus": 10.4,
+        "ratingRaw": 1755.6335826872755,
+        "votes": 4559,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 27.931288125575833,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6.1-sol",
+      "variantLabel": "GPT-6.1 Sol (Max)",
+      "score": 1750,
+      "secondary": {
+        "rank": 13,
+        "rankSpread": null,
+        "ciPlus": 8.2,
+        "ciMinus": 8.2,
+        "ratingRaw": 1750.067416752082,
+        "votes": 8429,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 17.346430148594436,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-fable-5.1",
+      "variantLabel": "Claude Fable 5.1 (Max)",
+      "score": 1742,
+      "secondary": {
+        "rank": 14,
+        "rankSpread": null,
+        "ciPlus": 7.0,
+        "ciMinus": 7.0,
+        "ratingRaw": 1742.2673895971302,
+        "votes": 12397,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 12.790554420647293,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen4-max",
+      "variantLabel": "Qwen4-Max (xHigh)",
+      "score": 1736,
+      "secondary": {
+        "rank": 16,
+        "rankSpread": null,
+        "ciPlus": 11.5,
+        "ciMinus": 11.5,
+        "ratingRaw": 1735.8542705067057,
+        "votes": 3251,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 34.67045279837757,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "minimax-m4",
+      "variantLabel": "MiniMax-M4",
+      "score": 1732,
+      "secondary": {
+        "rank": 17,
+        "rankSpread": null,
+        "ciPlus": 11.8,
+        "ciMinus": 11.8,
+        "ratingRaw": 1731.67595454217,
+        "votes": 3070,
+        "modelKey": null,
+        "modelOrganization": "minimax",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 36.45159416891318,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-sonnet-5.5",
+      "variantLabel": "Claude Sonnet 5.5 (High)",
+      "score": 1710,
+      "secondary": {
+        "rank": 19,
+        "rankSpread": null,
+        "ciPlus": 7.2,
+        "ciMinus": 7.2,
+        "ratingRaw": 1709.952889688585,
+        "votes": 10997,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 13.526773079395788,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "deepseek-v4.1-flash",
+      "variantLabel": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "score": 1701,
+      "secondary": {
+        "rank": 20,
+        "rankSpread": null,
+        "ciPlus": 10.3,
+        "ciMinus": 10.3,
+        "ratingRaw": 1700.8496532547606,
+        "votes": 5538,
+        "modelKey": null,
+        "modelOrganization": "deepseek",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 27.86717461541119,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-4-hydrogen",
+      "variantLabel": "Gemini 4 Hydrogen (xHigh)",
+      "score": 1697,
+      "secondary": {
+        "rank": 21,
+        "rankSpread": null,
+        "ciPlus": 9.7,
+        "ciMinus": 9.7,
+        "ratingRaw": 1696.668113918533,
+        "votes": 4712,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 24.495168789729593,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-opus-5",
+      "variantLabel": "Claude Opus 5 (Max)",
+      "score": 1692,
+      "secondary": {
+        "rank": 23,
+        "rankSpread": null,
+        "ciPlus": 6.1,
+        "ciMinus": 6.1,
+        "ratingRaw": 1691.8795329630584,
+        "votes": 19297,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.673108603982746,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5.4",
+      "variantLabel": "GLM-5.4 (Max)",
+      "score": 1692,
+      "secondary": {
+        "rank": 24,
+        "rankSpread": null,
+        "ciPlus": 10.3,
+        "ciMinus": 10.3,
+        "ratingRaw": 1691.7383261356867,
+        "votes": 3872,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "GLM-5.4 License",
+        "variance": 27.668014396180165,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-4-argon",
+      "variantLabel": "Gemini 4 Argon (High)",
+      "score": 1684,
+      "secondary": {
+        "rank": 25,
+        "rankSpread": null,
+        "ciPlus": 8.0,
+        "ciMinus": 8.0,
+        "ratingRaw": 1684.1341682673205,
+        "votes": 7960,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 16.513239453654265,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k3.1-pro",
+      "variantLabel": "Kimi K3.1 Pro (Max)",
+      "score": 1682,
+      "secondary": {
+        "rank": 26,
+        "rankSpread": null,
+        "ciPlus": 7.9,
+        "ciMinus": 7.9,
+        "ratingRaw": 1681.5639331654734,
+        "votes": 8149,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Kimi K3.1 Pro License",
+        "variance": 16.3359106502707,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6-sol",
+      "variantLabel": "GPT-6 Sol (Max)",
+      "score": 1674,
+      "secondary": {
+        "rank": 27,
+        "rankSpread": null,
+        "ciPlus": 7.2,
+        "ciMinus": 7.2,
+        "ratingRaw": 1673.7731441845135,
+        "votes": 10368,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 13.384888657341744,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.8-max",
+      "variantLabel": "Qwen3.8-Max",
+      "score": 1671,
+      "secondary": {
+        "rank": 29,
+        "rankSpread": null,
+        "ciPlus": 12.2,
+        "ciMinus": 12.2,
+        "ratingRaw": 1670.6930689433698,
+        "votes": 3334,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 38.463034575907095,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.8-max-0902",
+      "variantLabel": "Qwen3.8-Max (0902)",
+      "score": 1667,
+      "secondary": {
+        "rank": 30,
+        "rankSpread": null,
+        "ciPlus": 5.0,
+        "ciMinus": 5.0,
+        "ratingRaw": 1667.2510660238245,
+        "votes": 35485,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 6.561986428303151,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k3",
+      "variantLabel": "Kimi K3 (Max)",
+      "score": 1659,
+      "secondary": {
+        "rank": 31,
+        "rankSpread": null,
+        "ciPlus": 5.4,
+        "ciMinus": 5.4,
+        "ratingRaw": 1659.4490599630126,
+        "votes": 25287,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Kimi K3 license",
+        "variance": 7.510650101992592,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "deepseek-v4.1-flash",
+      "variantLabel": "DeepSeek-V4.1-Flash-20261017 (Max)",
+      "score": 1657,
+      "secondary": {
+        "rank": 32,
+        "rankSpread": null,
+        "ciPlus": 5.5,
+        "ciMinus": 5.5,
+        "ratingRaw": 1656.850383546157,
+        "votes": 25621,
+        "modelKey": null,
+        "modelOrganization": "deepseek",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 7.979822675030685,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-opus-5",
+      "variantLabel": "Claude Opus 5 (High)",
+      "score": 1657,
+      "secondary": {
+        "rank": 34,
+        "rankSpread": null,
+        "ciPlus": 5.2,
+        "ciMinus": 5.2,
+        "ratingRaw": 1656.6684660252504,
+        "votes": 26490,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 7.159479614370522,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "hy4",
+      "variantLabel": "Hy4",
+      "score": 1652,
+      "secondary": {
+        "rank": 36,
+        "rankSpread": null,
+        "ciPlus": 8.6,
+        "ciMinus": 8.6,
+        "ratingRaw": 1651.9352820824984,
+        "votes": 6232,
+        "modelKey": null,
+        "modelOrganization": "tencent",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 19.290629073642485,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "muse-spark-1.3",
+      "variantLabel": "Muse Spark 1.3 (Max)",
+      "score": 1651,
+      "secondary": {
+        "rank": 37,
+        "rankSpread": null,
+        "ciPlus": 6.2,
+        "ciMinus": 6.2,
+        "ratingRaw": 1650.9101978080516,
+        "votes": 15806,
+        "modelKey": null,
+        "modelOrganization": "meta",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.978347207219507,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "muse-wonder",
+      "variantLabel": "Muse Wonder (Max)",
+      "score": 1644,
+      "secondary": {
+        "rank": 38,
+        "rankSpread": null,
+        "ciPlus": 7.5,
+        "ciMinus": 7.5,
+        "ratingRaw": 1644.1325390523207,
+        "votes": 9007,
+        "modelKey": null,
+        "modelOrganization": "meta",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 14.770246929758102,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "grok-4.7",
+      "variantLabel": "Grok 4.7 (xHigh)",
+      "score": 1641,
+      "secondary": {
+        "rank": 39,
+        "rankSpread": null,
+        "ciPlus": 6.9,
+        "ciMinus": 6.9,
+        "ratingRaw": 1640.7429089914972,
+        "votes": 11396,
+        "modelKey": null,
+        "modelOrganization": "xai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 12.504044624386433,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "inkling-2-small",
+      "variantLabel": "Inkling 2 Small",
+      "score": 1639,
+      "secondary": {
+        "rank": 40,
+        "rankSpread": null,
+        "ciPlus": 17.6,
+        "ciMinus": 17.6,
+        "ratingRaw": 1638.6564128583982,
+        "votes": 1224,
+        "modelKey": null,
+        "modelOrganization": "thinky",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 80.30858505890303,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "mimo-v2.6-flash",
+      "variantLabel": "MiMo-V2.6-Flash",
+      "score": 1636,
+      "secondary": {
+        "rank": 41,
+        "rankSpread": null,
+        "ciPlus": 6.9,
+        "ciMinus": 6.9,
+        "ratingRaw": 1635.6849078781433,
+        "votes": 11915,
+        "modelKey": null,
+        "modelOrganization": "xiaomi",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 12.248044764189482,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "hy4-preview",
+      "variantLabel": "Hy4 preview",
+      "score": 1631,
+      "secondary": {
+        "rank": 42,
+        "rankSpread": null,
+        "ciPlus": 9.8,
+        "ciMinus": 9.8,
+        "ratingRaw": 1630.9793620440882,
+        "votes": 4527,
+        "modelKey": null,
+        "modelOrganization": "tencent",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 25.134240506512363,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-fable-5",
+      "variantLabel": "Claude Fable 5 (High)",
+      "score": 1625,
+      "secondary": {
+        "rank": 44,
+        "rankSpread": null,
+        "ciPlus": 6.0,
+        "ciMinus": 6.0,
+        "ratingRaw": 1625.3973979148864,
+        "votes": 16693,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.313996344377857,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "mimo-v2.6-pro",
+      "variantLabel": "MiMo-V2.6-Pro",
+      "score": 1625,
+      "secondary": {
+        "rank": 45,
+        "rankSpread": null,
+        "ciPlus": 6.6,
+        "ciMinus": 6.6,
+        "ratingRaw": 1624.635823553465,
+        "votes": 13389,
+        "modelKey": null,
+        "modelOrganization": "xiaomi",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 11.320913725037588,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5.3",
+      "variantLabel": "GLM-5.3 (Max)",
+      "score": 1620,
+      "secondary": {
+        "rank": 46,
+        "rankSpread": null,
+        "ciPlus": 6.2,
+        "ciMinus": 6.2,
+        "ratingRaw": 1619.9564528996812,
+        "votes": 16099,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 9.846607935236975,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "grok-4.6",
+      "variantLabel": "Grok 4.6 (High)",
+      "score": 1619,
+      "secondary": {
+        "rank": 47,
+        "rankSpread": null,
+        "ciPlus": 6.9,
+        "ciMinus": 6.9,
+        "ratingRaw": 1618.7664864212084,
+        "votes": 11965,
+        "modelKey": null,
+        "modelOrganization": "xai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 12.477564619211405,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "muse-spark-1.3",
+      "variantLabel": "Muse Spark 1.3 (xHigh)",
+      "score": 1617,
+      "secondary": {
+        "rank": 49,
+        "rankSpread": null,
+        "ciPlus": 6.2,
+        "ciMinus": 6.2,
+        "ratingRaw": 1616.8504773977102,
+        "votes": 15193,
+        "modelKey": null,
+        "modelOrganization": "meta",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 10.05857249936637,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.6-sol",
+      "variantLabel": "GPT-5.6 Sol (xHigh, Codex Harness)",
+      "score": 1615,
+      "secondary": {
+        "rank": 50,
+        "rankSpread": null,
+        "ciPlus": 5.7,
+        "ciMinus": 5.7,
+        "ratingRaw": 1615.4205582867166,
+        "votes": 18619,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.512852957142085,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "ergo-1.0",
+      "variantLabel": "Ergo",
+      "score": 1614,
+      "secondary": {
+        "rank": 51,
+        "rankSpread": null,
+        "ciPlus": 12.4,
+        "ciMinus": 12.4,
+        "ratingRaw": 1614.0824605850949,
+        "votes": 2549,
+        "modelKey": null,
+        "modelOrganization": "amazon",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Amazon Ergo Open-Weights License",
+        "variance": 40.285106943768895,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5.3-flash",
+      "variantLabel": "GLM-5.3-Flash",
+      "score": 1612,
+      "secondary": {
+        "rank": 52,
+        "rankSpread": null,
+        "ciPlus": 5.7,
+        "ciMinus": 5.7,
+        "ratingRaw": 1612.314847954061,
+        "votes": 27635,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 8.404680005313862,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5.2",
+      "variantLabel": "GLM-5.2 (Max)",
+      "score": 1608,
+      "secondary": {
+        "rank": 53,
+        "rankSpread": null,
+        "ciPlus": 5.9,
+        "ciMinus": 5.9,
+        "ratingRaw": 1608.0995416766377,
+        "votes": 17701,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 9.003746063434848,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-haiku-5.5",
+      "variantLabel": "Claude Haiku 5.5 (High)",
+      "score": 1595,
+      "secondary": {
+        "rank": 56,
+        "rankSpread": null,
+        "ciPlus": 6.5,
+        "ciMinus": 6.5,
+        "ratingRaw": 1594.8427034348688,
+        "votes": 13828,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 10.993647981252314,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.8-27b",
+      "variantLabel": "Qwen3.8-27B",
+      "score": 1591,
+      "secondary": {
+        "rank": 57,
+        "rankSpread": null,
+        "ciPlus": 5.8,
+        "ciMinus": 5.8,
+        "ratingRaw": 1590.527355930878,
+        "votes": 23192,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 8.633861114034968,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-3.7-flash",
+      "variantLabel": "Gemini 3.7 Flash (High)",
+      "score": 1589,
+      "secondary": {
+        "rank": 58,
+        "rankSpread": null,
+        "ciPlus": 6.5,
+        "ciMinus": 6.5,
+        "ratingRaw": 1589.454310931208,
+        "votes": 14328,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 10.856040587090527,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-3.8-flash",
+      "variantLabel": "Gemini 3.8 Flash (High)",
+      "score": 1585,
+      "secondary": {
+        "rank": 59,
+        "rankSpread": null,
+        "ciPlus": 6.0,
+        "ciMinus": 6.0,
+        "ratingRaw": 1585.2057832810465,
+        "votes": 17487,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.330664089052636,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "muse-ember",
+      "variantLabel": "Muse Ember 1.0 (Max)",
+      "score": 1584,
+      "secondary": {
+        "rank": 60,
+        "rankSpread": null,
+        "ciPlus": 5.8,
+        "ciMinus": 5.8,
+        "ratingRaw": 1583.964688447761,
+        "votes": 20570,
+        "modelKey": null,
+        "modelOrganization": "meta",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.633740857954345,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "deepseek-v4-flash",
+      "variantLabel": "DeepSeek-V4-Flash (High)",
+      "score": 1582,
+      "secondary": {
+        "rank": 61,
+        "rankSpread": null,
+        "ciPlus": 9.4,
+        "ciMinus": 9.4,
+        "ratingRaw": 1582.0077262855411,
+        "votes": 4775,
+        "modelKey": null,
+        "modelOrganization": "deepseek",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 23.156920165882564,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "deepseek-v4-pro",
+      "variantLabel": "DeepSeek-V4-Pro (High, 20260813)",
+      "score": 1582,
+      "secondary": {
+        "rank": 62,
+        "rankSpread": null,
+        "ciPlus": 9.5,
+        "ciMinus": 9.5,
+        "ratingRaw": 1581.6840848619627,
+        "votes": 4570,
+        "modelKey": null,
+        "modelOrganization": "deepseek",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 23.697583500942045,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "minimax-m3.1-flash",
+      "variantLabel": "MiniMax-M3.1-Flash",
+      "score": 1582,
+      "secondary": {
+        "rank": 63,
+        "rankSpread": null,
+        "ciPlus": 7.8,
+        "ciMinus": 7.8,
+        "ratingRaw": 1581.6099189318934,
+        "votes": 8233,
+        "modelKey": null,
+        "modelOrganization": "minimax",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MiniMax Community License",
+        "variance": 15.748131567797815,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-6-luna",
+      "variantLabel": "GPT-6 Luna (Max)",
+      "score": 1581,
+      "secondary": {
+        "rank": 65,
+        "rankSpread": null,
+        "ciPlus": 5.4,
+        "ciMinus": 5.4,
+        "ratingRaw": 1580.6903583814847,
+        "votes": 37163,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 7.46165822090432,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "hy4-flash",
+      "variantLabel": "Hy4 Flash",
+      "score": 1578,
+      "secondary": {
+        "rank": 66,
+        "rankSpread": null,
+        "ciPlus": 10.5,
+        "ciMinus": 10.5,
+        "ratingRaw": 1577.8288325991748,
+        "votes": 3986,
+        "modelKey": null,
+        "modelOrganization": "tencent",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "tencent-hy-license",
+        "variance": 28.962981370449146,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-opus-4.8",
+      "variantLabel": "Claude Opus 4.8 (High)",
+      "score": 1556,
+      "secondary": {
+        "rank": 72,
+        "rankSpread": null,
+        "ciPlus": 5.8,
+        "ciMinus": 5.8,
+        "ratingRaw": 1555.6233510422517,
+        "votes": 17806,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.77931124167194,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "grok-4.5",
+      "variantLabel": "Grok 4.5",
+      "score": 1553,
+      "secondary": {
+        "rank": 73,
+        "rankSpread": null,
+        "ciPlus": 6.7,
+        "ciMinus": 6.7,
+        "ratingRaw": 1552.8259930155177,
+        "votes": 10662,
+        "modelKey": null,
+        "modelOrganization": "xai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 11.788539584803123,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-sonnet-5",
+      "variantLabel": "Claude Sonnet 5 (High)",
+      "score": 1540,
+      "secondary": {
+        "rank": 76,
+        "rankSpread": null,
+        "ciPlus": 5.8,
+        "ciMinus": 5.8,
+        "ratingRaw": 1540.1277105266727,
+        "votes": 16529,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.784894497358227,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gemini-3.6-flash",
+      "variantLabel": "Gemini 3.6 Flash (High)",
+      "score": 1538,
+      "secondary": {
+        "rank": 77,
+        "rankSpread": null,
+        "ciPlus": 7.6,
+        "ciMinus": 7.6,
+        "ratingRaw": 1538.1705947104915,
+        "votes": 8401,
+        "modelKey": null,
+        "modelOrganization": "google",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 15.049121568325658,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "claude-opus-4.8",
+      "variantLabel": "Claude Opus 4.8",
+      "score": 1537,
+      "secondary": {
+        "rank": 78,
+        "rankSpread": null,
+        "ciPlus": 5.7,
+        "ciMinus": 5.7,
+        "ratingRaw": 1536.7575961715388,
+        "votes": 16752,
+        "modelKey": null,
+        "modelOrganization": "anthropic",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.561124456621881,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "muse-spark-1.2",
+      "variantLabel": "Muse Spark 1.2 (xHigh)",
+      "score": 1533,
+      "secondary": {
+        "rank": 80,
+        "rankSpread": null,
+        "ciPlus": 13.8,
+        "ciMinus": 13.8,
+        "ratingRaw": 1533.4538888069603,
+        "votes": 2097,
+        "modelKey": null,
+        "modelOrganization": "meta",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 49.87966701628296,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.6-terra",
+      "variantLabel": "GPT-5.6 Terra (xHigh, Codex Harness)",
+      "score": 1521,
+      "secondary": {
+        "rank": 82,
+        "rankSpread": null,
+        "ciPlus": 6.1,
+        "ciMinus": 6.1,
+        "ratingRaw": 1520.9189323040646,
+        "votes": 15203,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.620783349832276,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.6-luna",
+      "variantLabel": "GPT-5.6 Luna (xHigh, Codex Harness)",
+      "score": 1520,
+      "secondary": {
+        "rank": 84,
+        "rankSpread": null,
+        "ciPlus": 6.5,
+        "ciMinus": 6.5,
+        "ratingRaw": 1519.7182784451825,
+        "votes": 12042,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 10.903527626163676,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.7-max",
+      "variantLabel": "Qwen3.7-Max (20260517)",
+      "score": 1516,
+      "secondary": {
+        "rank": 86,
+        "rankSpread": null,
+        "ciPlus": 7.4,
+        "ciMinus": 7.4,
+        "ratingRaw": 1516.3153515096246,
+        "votes": 8674,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 14.376993187107548,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.5",
+      "variantLabel": "GPT-5.5 (xHigh, Codex Harness)",
+      "score": 1512,
+      "secondary": {
+        "rank": 87,
+        "rankSpread": null,
+        "ciPlus": 6.0,
+        "ciMinus": 6.0,
+        "ratingRaw": 1512.364635194411,
+        "votes": 15273,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.439905285971099,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5.1",
+      "variantLabel": "GLM-5.1",
+      "score": 1509,
+      "secondary": {
+        "rank": 88,
+        "rankSpread": null,
+        "ciPlus": 6.8,
+        "ciMinus": 6.8,
+        "ratingRaw": 1508.7701691015748,
+        "votes": 10439,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 12.17821018935741,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k2.6",
+      "variantLabel": "Kimi K2.6",
+      "score": 1509,
+      "secondary": {
+        "rank": 89,
+        "rankSpread": null,
+        "ciPlus": 7.3,
+        "ciMinus": 7.3,
+        "ratingRaw": 1508.5989319762941,
+        "votes": 9948,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 13.860096860304651,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "hy3",
+      "variantLabel": "Hy3",
+      "score": 1508,
+      "secondary": {
+        "rank": 90,
+        "rankSpread": null,
+        "ciPlus": 7.5,
+        "ciMinus": 7.5,
+        "ratingRaw": 1507.6143956221672,
+        "votes": 8153,
+        "modelKey": null,
+        "modelOrganization": "tencent",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 14.55627940224828,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.5",
+      "variantLabel": "GPT-5.5 (High, Codex Harness)",
+      "score": 1488,
+      "secondary": {
+        "rank": 94,
+        "rankSpread": null,
+        "ciPlus": 6.0,
+        "ciMinus": 6.0,
+        "ratingRaw": 1487.7924488223925,
+        "votes": 17485,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.270332349431623,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "minimax-m3",
+      "variantLabel": "MiniMax-M3",
+      "score": 1484,
+      "secondary": {
+        "rank": 96,
+        "rankSpread": null,
+        "ciPlus": 5.4,
+        "ciMinus": 5.4,
+        "ratingRaw": 1484.1641429988617,
+        "votes": 20736,
+        "modelKey": null,
+        "modelOrganization": "minimax",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MiniMax Community License",
+        "variance": 7.638199676800292,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.6-max-preview",
+      "variantLabel": "Qwen3.6-Max-Preview",
+      "score": 1481,
+      "secondary": {
+        "rank": 97,
+        "rankSpread": null,
+        "ciPlus": 12.6,
+        "ciMinus": 12.6,
+        "ratingRaw": 1481.4932027056186,
+        "votes": 2673,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 41.197834149762045,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "mimo-v2.5-pro",
+      "variantLabel": "MiMo-V2.5-Pro",
+      "score": 1480,
+      "secondary": {
+        "rank": 98,
+        "rankSpread": null,
+        "ciPlus": 5.3,
+        "ciMinus": 5.3,
+        "ratingRaw": 1479.555098048963,
+        "votes": 21784,
+        "modelKey": null,
+        "modelOrganization": "xiaomi",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 7.2262409053229515,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k2.7-code",
+      "variantLabel": "Kimi K2.7 Code",
+      "score": 1475,
+      "secondary": {
+        "rank": 99,
+        "rankSpread": null,
+        "ciPlus": 9.5,
+        "ciMinus": 9.5,
+        "ratingRaw": 1474.8526281952709,
+        "votes": 4843,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 23.421974874771266,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "qwen3.6-plus",
+      "variantLabel": "Qwen3.6-Plus",
+      "score": 1462,
+      "secondary": {
+        "rank": 102,
+        "rankSpread": null,
+        "ciPlus": 5.6,
+        "ciMinus": 5.6,
+        "ratingRaw": 1462.3752421834918,
+        "votes": 18130,
+        "modelKey": null,
+        "modelOrganization": "alibaba",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 8.28595487339466,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "gpt-5.5",
+      "variantLabel": "GPT-5.5 (Codex Harness)",
+      "score": 1456,
+      "secondary": {
+        "rank": 104,
+        "rankSpread": null,
+        "ciPlus": 5.9,
+        "ciMinus": 5.9,
+        "ratingRaw": 1455.9868094450876,
+        "votes": 15448,
+        "modelKey": null,
+        "modelOrganization": "openai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Proprietary",
+        "variance": 9.175830645555385,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "deepseek-v4-pro",
+      "variantLabel": "DeepSeek-V4-Pro",
+      "score": 1449,
+      "secondary": {
+        "rank": 105,
+        "rankSpread": null,
+        "ciPlus": 6.4,
+        "ciMinus": 6.4,
+        "ratingRaw": 1448.605251037167,
+        "votes": 13675,
+        "modelKey": null,
+        "modelOrganization": "deepseek",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 10.623932934033652,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "mimo-v2.5",
+      "variantLabel": "MiMo-V2.5",
+      "score": 1438,
+      "secondary": {
+        "rank": 110,
+        "rankSpread": null,
+        "ciPlus": 6.1,
+        "ciMinus": 6.1,
+        "ratingRaw": 1438.1691575237041,
+        "votes": 14488,
+        "modelKey": null,
+        "modelOrganization": "xiaomi",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 9.651174677135081,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k2.5",
+      "variantLabel": "Kimi K2.5 (Thinking)",
+      "score": 1436,
+      "secondary": {
+        "rank": 112,
+        "rankSpread": null,
+        "ciPlus": 5.3,
+        "ciMinus": 5.3,
+        "ratingRaw": 1436.3970067318958,
+        "votes": 19664,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 7.31280812268426,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "glm-5",
+      "variantLabel": "GLM-5",
+      "score": 1435,
+      "secondary": {
+        "rank": 115,
+        "rankSpread": null,
+        "ciPlus": 8.2,
+        "ciMinus": 8.2,
+        "ratingRaw": 1434.97088834036,
+        "votes": 7406,
+        "modelKey": null,
+        "modelOrganization": "zai",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "MIT",
+        "variance": 17.648626124117676,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "inkling",
+      "variantLabel": "Inkling",
+      "score": 1415,
+      "secondary": {
+        "rank": 120,
+        "rankSpread": null,
+        "ciPlus": 6.0,
+        "ciMinus": 6.0,
+        "ratingRaw": 1414.575979267257,
+        "votes": 16913,
+        "modelKey": null,
+        "modelOrganization": "thinky",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 9.292180233408464,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "inkling-small",
+      "variantLabel": "Inkling-Small",
+      "score": 1407,
+      "secondary": {
+        "rank": 121,
+        "rankSpread": null,
+        "ciPlus": 9.2,
+        "ciMinus": 9.2,
+        "ratingRaw": 1407.4168435646366,
+        "votes": 5161,
+        "modelKey": null,
+        "modelOrganization": "thinky",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Apache 2.0",
+        "variance": 22.0416905306441,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "kimi-k2.5",
+      "variantLabel": "Kimi K2.5 (Instant)",
+      "score": 1405,
+      "secondary": {
+        "rank": 124,
+        "rankSpread": null,
+        "ciPlus": 12.2,
+        "ciMinus": 12.2,
+        "ratingRaw": 1405.3572805447948,
+        "votes": 3229,
+        "modelKey": null,
+        "modelOrganization": "moonshot",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 38.47751633363557,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "minimax-m2.7",
+      "variantLabel": "MiniMax-M2.7",
+      "score": 1398,
+      "secondary": {
+        "rank": 126,
+        "rankSpread": null,
+        "ciPlus": 5.9,
+        "ciMinus": 5.9,
+        "ratingRaw": 1398.335497651458,
+        "votes": 15586,
+        "modelKey": null,
+        "modelOrganization": "minimax",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 8.96225381278638,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "minimax-m2.5",
+      "variantLabel": "MiniMax-M2.5",
+      "score": 1386,
+      "secondary": {
+        "rank": 132,
+        "rankSpread": null,
+        "ciPlus": 8.4,
+        "ciMinus": 8.4,
+        "ratingRaw": 1386.215232761696,
+        "votes": 7540,
+        "modelKey": null,
+        "modelOrganization": "minimax",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 18.48453486485335,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "boardId": "arena_code",
+      "model": "mistral-medium-3.5",
+      "variantLabel": "Mistral Medium 3.5",
+      "score": 1263,
+      "secondary": {
+        "rank": 161,
+        "rankSpread": null,
+        "ciPlus": 15.0,
+        "ciMinus": 15.0,
+        "ratingRaw": 1263.4728660936175,
+        "votes": 2253,
+        "modelKey": null,
+        "modelOrganization": "mistral",
+        "pricePerM": null,
+        "contextLength": null,
+        "license": "Modified MIT",
+        "variance": 58.257414177547474,
+        "leaderboardPublishDate": "2026-12-23"
+      },
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset?config=webdev&split=latest",
+      "checkedAt": "2026-12-27"
+    }
+  ],
+  "unmappedPublicRows": [
+    {
+      "rank": 2,
+      "model_name": "Claude Opus 5.6 (High)",
+      "rating": 1853
+    },
+    {
+      "rank": 5,
+      "model_name": "Kimi K3.2 Flash (Max)",
+      "rating": 1780
+    },
+    {
+      "rank": 15,
+      "model_name": "MAI-Code-2.1",
+      "rating": 1742
+    },
+    {
+      "rank": 18,
+      "model_name": "Muse Wonder Full (Max)",
+      "rating": 1722
+    },
+    {
+      "rank": 22,
+      "model_name": "GPT-6.1 Terra (Max)",
+      "rating": 1694
+    },
+    {
+      "rank": 28,
+      "model_name": "Seed-2.2-turbo",
+      "rating": 1671
+    },
+    {
+      "rank": 33,
+      "model_name": "Mistral 5 Flash (max)",
+      "rating": 1657
+    },
+    {
+      "rank": 35,
+      "model_name": "Muse Ember 1.1 (Max)",
+      "rating": 1652
+    },
+    {
+      "rank": 43,
+      "model_name": "Qwen3.8-Flash-Next",
+      "rating": 1628
+    },
+    {
+      "rank": 48,
+      "model_name": "Ernie 5.5 Flash Preview",
+      "rating": 1617
+    },
+    {
+      "rank": 54,
+      "model_name": "Mistral 5 Nano (max)",
+      "rating": 1607
+    },
+    {
+      "rank": 55,
+      "model_name": "U2 Flash",
+      "rating": 1604
+    },
+    {
+      "rank": 64,
+      "model_name": "Step 5 Preview (High)",
+      "rating": 1581
+    },
+    {
+      "rank": 67,
+      "model_name": "Mistral Large 4",
+      "rating": 1572
+    },
+    {
+      "rank": 68,
+      "model_name": "Qwen4-35B-A3B",
+      "rating": 1564
+    },
+    {
+      "rank": 69,
+      "model_name": "Inkling 2 Mini",
+      "rating": 1559
+    },
+    {
+      "rank": 70,
+      "model_name": "Claude Opus 4.7 (High)",
+      "rating": 1557
+    },
+    {
+      "rank": 71,
+      "model_name": "Claude Opus 4.7",
+      "rating": 1556
+    },
+    {
+      "rank": 74,
+      "model_name": "Claude Opus 4.6 (High)",
+      "rating": 1546
+    },
+    {
+      "rank": 75,
+      "model_name": "Muse Spark 1.1",
+      "rating": 1541
+    },
+    {
+      "rank": 79,
+      "model_name": "Claude Opus 4.6",
+      "rating": 1537
+    },
+    {
+      "rank": 81,
+      "model_name": "Claude Sonnet 4.6",
+      "rating": 1522
+    },
+    {
+      "rank": 83,
+      "model_name": "Muse Spark Open (Max)",
+      "rating": 1521
+    },
+    {
+      "rank": 85,
+      "model_name": "Seed2.1 Pro Preview",
+      "rating": 1518
+    },
+    {
+      "rank": 91,
+      "model_name": "Gemini 3.5 Flash (High)",
+      "rating": 1499
+    },
+    {
+      "rank": 92,
+      "model_name": "Claude Opus 4.5 (High, 32K, 20251101)",
+      "rating": 1494
+    },
+    {
+      "rank": 93,
+      "model_name": "Gemini 3.5 Flash (Medium)",
+      "rating": 1491
+    },
+    {
+      "rank": 95,
+      "model_name": "Spark-X2.6",
+      "rating": 1487
+    },
+    {
+      "rank": 100,
+      "model_name": "Claude Opus 4.5 (20251101)",
+      "rating": 1469
+    },
+    {
+      "rank": 101,
+      "model_name": "DeepSeek-V4-Pro Preview (High)",
+      "rating": 1464
+    },
+    {
+      "rank": 103,
+      "model_name": "GPT-5.4 (High, Codex Harness)",
+      "rating": 1462
+    },
+    {
+      "rank": 106,
+      "model_name": "Gemini 3.1 Pro Preview",
+      "rating": 1447
+    },
+    {
+      "rank": 107,
+      "model_name": "GPT-5.4 (Medium, Codex Harness)",
+      "rating": 1442
+    },
+    {
+      "rank": 108,
+      "model_name": "Gemini 3 Pro",
+      "rating": 1441
+    },
+    {
+      "rank": 109,
+      "model_name": "Gemini 3 Flash",
+      "rating": 1440
+    },
+    {
+      "rank": 111,
+      "model_name": "Beam 1.0 501B A23B",
+      "rating": 1438
+    },
+    {
+      "rank": 113,
+      "model_name": "GLM-4.7",
+      "rating": 1436
+    },
+    {
+      "rank": 114,
+      "model_name": "Gemini 3.5 Flash-Lite",
+      "rating": 1435
+    },
+    {
+      "rank": 116,
+      "model_name": "MiMo-V2-Pro",
+      "rating": 1435
+    },
+    {
+      "rank": 117,
+      "model_name": "DeepSeek-V4-Flash Preview (High)",
+      "rating": 1431
+    },
+    {
+      "rank": 118,
+      "model_name": "GPT-5.2",
+      "rating": 1419
+    },
+    {
+      "rank": 119,
+      "model_name": "GPT-5 (Medium)",
+      "rating": 1418
+    },
+    {
+      "rank": 122,
+      "model_name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
+      "rating": 1407
+    },
+    {
+      "rank": 123,
+      "model_name": "GPT-5.3-Codex (Codex Harness)",
+      "rating": 1406
+    },
+    {
+      "rank": 125,
+      "model_name": "Qwen3.5-397B-A17B",
+      "rating": 1400
+    },
+    {
+      "rank": 127,
+      "model_name": "GPT-5.4",
+      "rating": 1398
+    },
+    {
+      "rank": 128,
+      "model_name": "GPT-5.4 mini (High)",
+      "rating": 1398
+    },
+    {
+      "rank": 129,
+      "model_name": "GPT-5.1 (Medium)",
+      "rating": 1397
+    },
+    {
+      "rank": 130,
+      "model_name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
+      "rating": 1394
+    },
+    {
+      "rank": 131,
+      "model_name": "Claude Opus 4.1 (20250805)",
+      "rating": 1391
+    },
+    {
+      "rank": 133,
+      "model_name": "Claude Sonnet 4.5 (20250929)",
+      "rating": 1385
+    },
+    {
+      "rank": 134,
+      "model_name": "Gemini 3 Flash (Minimal)",
+      "rating": 1385
+    },
+    {
+      "rank": 135,
+      "model_name": "MiniMax-M2.1 Preview",
+      "rating": 1384
+    },
+    {
+      "rank": 136,
+      "model_name": "Grok 4.20 Beta (Reasoning, 0309)",
+      "rating": 1377
+    },
+    {
+      "rank": 137,
+      "model_name": "GPT-5.3-Codex (Codex Harness)",
+      "rating": 1371
+    },
+    {
+      "rank": 138,
+      "model_name": "Gemma 4 31B",
+      "rating": 1371
+    },
+    {
+      "rank": 139,
+      "model_name": "Solar Pro 4",
+      "rating": 1370
+    },
+    {
+      "rank": 140,
+      "model_name": "DeepSeek-V3.2 (Thinking)",
+      "rating": 1362
+    },
+    {
+      "rank": 141,
+      "model_name": "Qwen3.5-122B-A10B",
+      "rating": 1360
+    },
+    {
+      "rank": 142,
+      "model_name": "Hy3 preview",
+      "rating": 1358
+    },
+    {
+      "rank": 143,
+      "model_name": "Qwen3.5-27B",
+      "rating": 1358
+    },
+    {
+      "rank": 144,
+      "model_name": "Grok 4.3",
+      "rating": 1358
+    },
+    {
+      "rank": 145,
+      "model_name": "Gemma 4 26B A4B",
+      "rating": 1357
+    },
+    {
+      "rank": 146,
+      "model_name": "Muse Glimmer",
+      "rating": 1352
+    },
+    {
+      "rank": 147,
+      "model_name": "Laguna M.1",
+      "rating": 1350
+    },
+    {
+      "rank": 148,
+      "model_name": "GPT-5.1",
+      "rating": 1343
+    },
+    {
+      "rank": 149,
+      "model_name": "GLM-4.6",
+      "rating": 1342
+    },
+    {
+      "rank": 150,
+      "model_name": "GPT-5.2-Codex",
+      "rating": 1339
+    },
+    {
+      "rank": 151,
+      "model_name": "GPT-5.1-Codex",
+      "rating": 1338
+    },
+    {
+      "rank": 152,
+      "model_name": "MiMo-V2-Flash (Non-Thinking)",
+      "rating": 1332
+    },
+    {
+      "rank": 153,
+      "model_name": "Claude Haiku 4.5 (20251001)",
+      "rating": 1330
+    },
+    {
+      "rank": 154,
+      "model_name": "DeepSeek-V3.2",
+      "rating": 1326
+    },
+    {
+      "rank": 155,
+      "model_name": "Kimi K2 Thinking Turbo",
+      "rating": 1322
+    },
+    {
+      "rank": 156,
+      "model_name": "Laguna XS.2",
+      "rating": 1304
+    },
+    {
+      "rank": 157,
+      "model_name": "MiniMax-M2",
+      "rating": 1299
+    },
+    {
+      "rank": 158,
+      "model_name": "MiMo-V2-Flash (Thinking)",
+      "rating": 1291
+    },
+    {
+      "rank": 159,
+      "model_name": "Qwen3-Coder-480B-A35B-Instruct",
+      "rating": 1274
+    },
+    {
+      "rank": 160,
+      "model_name": "DeepSeek-V3.2-Exp",
+      "rating": 1272
+    },
+    {
+      "rank": 162,
+      "model_name": "KAT-Coder-Pro V1",
+      "rating": 1257
+    },
+    {
+      "rank": 163,
+      "model_name": "Gemini 3.1 Flash-Lite Preview",
+      "rating": 1256
+    },
+    {
+      "rank": 164,
+      "model_name": "Qwen3.5-35B-A3B",
+      "rating": 1253
+    },
+    {
+      "rank": 165,
+      "model_name": "GPT-5.1-Codex-Mini",
+      "rating": 1244
+    },
+    {
+      "rank": 166,
+      "model_name": "Qwen3.5-Flash",
+      "rating": 1242
+    },
+    {
+      "rank": 167,
+      "model_name": "Grok 4.1 Fast (Reasoning)",
+      "rating": 1242
+    },
+    {
+      "rank": 168,
+      "model_name": "Trinity Large Thinking",
+      "rating": 1236
+    },
+    {
+      "rank": 169,
+      "model_name": "Mistral Large 3",
+      "rating": 1234
+    },
+    {
+      "rank": 170,
+      "model_name": "Gemini 2.5 Pro",
+      "rating": 1227
+    },
+    {
+      "rank": 171,
+      "model_name": "Grok 4.1 (Thinking)",
+      "rating": 1216
+    },
+    {
+      "rank": 172,
+      "model_name": "Devstral 2",
+      "rating": 1195
+    },
+    {
+      "rank": 173,
+      "model_name": "Granite 4.1 8B",
+      "rating": 1192
+    },
+    {
+      "rank": 174,
+      "model_name": "Mercury 2",
+      "rating": 1169
+    },
+    {
+      "rank": 175,
+      "model_name": "Grok Code Fast 1",
+      "rating": 1166
+    },
+    {
+      "rank": 176,
+      "model_name": "Grok 4 Fast (Reasoning)",
+      "rating": 1159
+    },
+    {
+      "rank": 177,
+      "model_name": "Devstral Medium (2507)",
+      "rating": 1074
+    }
+  ]
+}

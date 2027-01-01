@@ -33,6 +33,28 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "claude-fable-5.2": {
+    "model_id": "claude-fable-5.2",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "claude-haiku-5.5": {
+    "model_id": "claude-haiku-5.5",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "claude-opus-4.8": {
     "model_id": "claude-opus-4.8",
     "deepswe_status": "available",
@@ -90,6 +112,17 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "claude-opus-5.6": {
+    "model_id": "claude-opus-5.6",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "claude-sonnet-5": {
     "model_id": "claude-sonnet-5",
     "deepswe_status": "available",
@@ -112,6 +145,28 @@
       "Max": 53.8
     },
     "note": "DeepSWE v1.1 data available across 5 tier(s); baseline = Medium"
+  },
+  "claude-sonnet-5.5": {
+    "model_id": "claude-sonnet-5.5",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "claude-sonnet-5.6": {
+    "model_id": "claude-sonnet-5.6",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
   "composer-2.5": {
     "model_id": "composer-2.5",
@@ -150,6 +205,17 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "deepseek-v4-flash-vision-exp": {
+    "model_id": "deepseek-v4-flash-vision-exp",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "deepseek-v4-pro": {
     "model_id": "deepseek-v4-pro",
     "deepswe_status": "available",
@@ -175,6 +241,65 @@
     "all_tiers": {},
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "deepseek-v4.1-flash-eco": {
+    "model_id": "deepseek-v4.1-flash-eco",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "deepseek-v4.1-flash-fast": {
+    "model_id": "deepseek-v4.1-flash-fast",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "deepseek-v4.1-flash-ultrafast": {
+    "model_id": "deepseek-v4.1-flash-ultrafast",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "ergo-1.0": {
+    "model_id": "ergo-1.0",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-3.6-flash": {
+    "model_id": "gemini-3.6-flash",
+    "deepswe_status": "available",
+    "benchmarked_name": "Gemini 3.6 Flash",
+    "default_tier": "High",
+    "default_output_tokens_per_task": 86727,
+    "default_score_pct": 46.7,
+    "all_tiers": {
+      "High": 86727
+    },
+    "all_scores": {
+      "High": 46.7
+    },
+    "note": "DeepSWE v1.1 data available across 1 tier(s); baseline = High (nearest to Medium)"
   },
   "gemini-3.7-flash": {
     "model_id": "gemini-3.7-flash",
@@ -211,6 +336,83 @@
       "High": 73.8
     },
     "note": "DeepSWE v1.1 data available across 2 tier(s); baseline = Medium"
+  },
+  "gemini-4-argon": {
+    "model_id": "gemini-4-argon",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-4-argon-contributor": {
+    "model_id": "gemini-4-argon-contributor",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-4-carbon": {
+    "model_id": "gemini-4-carbon",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-4-helium": {
+    "model_id": "gemini-4-helium",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-4-hydrogen": {
+    "model_id": "gemini-4-hydrogen",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gemini-4-neon": {
+    "model_id": "gemini-4-neon",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "glm-5": {
+    "model_id": "glm-5",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
   "glm-5.1": {
     "model_id": "glm-5.1",
@@ -280,6 +482,28 @@
       "Max": 63.4
     },
     "note": "DeepSWE v1.1 data available across 1 tier(s); baseline = Max (nearest to Medium)"
+  },
+  "glm-5.3-flashx": {
+    "model_id": "glm-5.3-flashx",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "glm-5.4": {
+    "model_id": "glm-5.4",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
   "gpt-5.5": {
     "model_id": "gpt-5.5",
@@ -416,6 +640,50 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "gpt-6.1-sol": {
+    "model_id": "gpt-6.1-sol",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gpt-6.2-astra": {
+    "model_id": "gpt-6.2-astra",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gpt-6.2-sol": {
+    "model_id": "gpt-6.2-sol",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "gpt-6.3-astra": {
+    "model_id": "gpt-6.3-astra",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "grok-4.5": {
     "model_id": "grok-4.5",
     "deepswe_status": "available",
@@ -474,6 +742,28 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "hy4": {
+    "model_id": "hy4",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "hy4-flash": {
+    "model_id": "hy4-flash",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "hy4-preview": {
     "model_id": "hy4-preview",
     "deepswe_status": "pending",
@@ -496,8 +786,30 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "inkling-2-small": {
+    "model_id": "inkling-2-small",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "inkling-small": {
     "model_id": "inkling-small",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "kimi-k2.5": {
+    "model_id": "kimi-k2.5",
     "deepswe_status": "pending",
     "benchmarked_name": null,
     "default_tier": null,
@@ -544,6 +856,17 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "kimi-k2.8": {
+    "model_id": "kimi-k2.8",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "kimi-k3": {
     "model_id": "kimi-k3",
     "deepswe_status": "available",
@@ -559,8 +882,74 @@
     },
     "note": "DeepSWE v1.1 data available across 1 tier(s); baseline = Max (nearest to Medium)"
   },
+  "kimi-k3.1-pro": {
+    "model_id": "kimi-k3.1-pro",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "kimi-k3.1-pro-highspeed": {
+    "model_id": "kimi-k3.1-pro-highspeed",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "kimi-k3.2-flash": {
+    "model_id": "kimi-k3.2-flash",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "ling-3.1-flash": {
+    "model_id": "ling-3.1-flash",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "ling-3.1-flash-1019": {
+    "model_id": "ling-3.1-flash-1019",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "longcat-2.0": {
     "model_id": "longcat-2.0",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "longcat-2.5": {
+    "model_id": "longcat-2.5",
     "deepswe_status": "pending",
     "benchmarked_name": null,
     "default_tier": null,
@@ -658,6 +1047,61 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "minimax-m3.1-flash": {
+    "model_id": "minimax-m3.1-flash",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "minimax-m3.1-flash-preview": {
+    "model_id": "minimax-m3.1-flash-preview",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "minimax-m4": {
+    "model_id": "minimax-m4",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "mistral-medium-3.5": {
+    "model_id": "mistral-medium-3.5",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "muse-ember": {
+    "model_id": "muse-ember",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "muse-spark-1.2": {
     "model_id": "muse-spark-1.2",
     "deepswe_status": "available",
@@ -706,6 +1150,17 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "muse-wonder": {
+    "model_id": "muse-wonder",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "nemotron-3-ultra": {
     "model_id": "nemotron-3-ultra",
     "deepswe_status": "pending",
@@ -717,8 +1172,8 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
-  "omen-alpha": {
-    "model_id": "omen-alpha",
+  "qwen3.6-max-preview": {
+    "model_id": "qwen3.6-max-preview",
     "deepswe_status": "pending",
     "benchmarked_name": null,
     "default_tier": null,
@@ -730,6 +1185,17 @@
   },
   "qwen3.6-plus": {
     "model_id": "qwen3.6-plus",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "qwen3.7-flash": {
+    "model_id": "qwen3.7-flash",
     "deepswe_status": "pending",
     "benchmarked_name": null,
     "default_tier": null,
@@ -809,6 +1275,28 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
+  "qwen3.8-omni-flash": {
+    "model_id": "qwen3.8-omni-flash",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
+  "qwen4-max": {
+    "model_id": "qwen4-max",
+    "deepswe_status": "pending",
+    "benchmarked_name": null,
+    "default_tier": null,
+    "default_output_tokens_per_task": null,
+    "default_score_pct": null,
+    "all_tiers": {},
+    "all_scores": {},
+    "note": "Not evaluated on DeepSWE v1.1; marked pending"
+  },
   "step-3.5-flash": {
     "model_id": "step-3.5-flash",
     "deepswe_status": "pending",
@@ -831,8 +1319,8 @@
     "all_scores": {},
     "note": "Not evaluated on DeepSWE v1.1; marked pending"
   },
-  "step-5-preview": {
-    "model_id": "step-5-preview",
+  "step-5": {
+    "model_id": "step-5",
     "deepswe_status": "pending",
     "benchmarked_name": null,
     "default_tier": null,

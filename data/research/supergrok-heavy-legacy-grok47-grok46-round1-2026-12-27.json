@@ -1,0 +1,439 @@
+{
+  "schema_version": "magpie-single-model-weekly-v2",
+  "collected_at": "2026-12-27",
+  "observation_cutoff": "2026-12-21T16:05:02Z",
+  "statistical_window": {
+    "start_utc": "2026-12-04T14:14:17Z",
+    "end_utc": "2026-12-21T16:04:33Z",
+    "reporting_window_cst": "2026-12-04 22:14 to 2026-12-22 00:04 Asia/Shanghai (two complete 100pp full weekly exhaustions prior to 2026-12-21 plan restructuring)"
+  },
+  "title": "Legacy SuperGrok Heavy ($300/month, pre-2026-12-21) x grok-4.7 & grok-4.6 — two 100pp full weekly exhaustions (local + US Magpie merged)",
+  "series": "magpie-single-model-weekly",
+  "resolves_exclusion_in": "data/research/magpie-single-model-weekly-round5-2026-12-22.json (PR #338 excluded SG01 because only VPS logs were inspected while 93%-100% of SG01 traffic ran on local Magpie)",
+  "adoption_status": "research_only_not_adopted",
+  "adoption_reason": "Research-only evidence PR; adds dated data/research JSON evidence without modifying data/adopted.csv, derived outputs, charts, scripts, or conventions. Note legacy pre-2026-12-21 tier status for maintainer disposition.",
+  "reference_repository": "https://github.com/Fei-Craft/real-api-pricing",
+  "sources": {
+    "quota": "Local Magpie quota history (7 days window, integer remaining %) on account SG01 (cross-checked with US VPS quota history for Cycle 2).",
+    "usage": "Merged deduplicated HTTP-200 local Magpie + US VPS Magpie usage logs (0 US calls in grok-4.7 cycle; 1,296 US calls merged in grok-4.6 cycle).",
+    "pricing": "Official xAI Grok 4.7 / 4.6 API list prices: input $2.00 / cache_read $0.50 / output $6.00 per MTok (standardTokenMix = $0.565/MTok)."
+  },
+  "qualification_policy": {
+    "version": "delta_sample_stability_v1",
+    "high": {
+      "delta_pp": 30,
+      "model_calls": 200,
+      "effective_segments": 4,
+      "weighted_cv": 0.25,
+      "leave_one_out_change": 0.15,
+      "rounding_ratio": 0.1
+    },
+    "medium": {
+      "delta_pp": 10,
+      "model_calls": 30,
+      "effective_segments": 1.5,
+      "weighted_cv": 0.5,
+      "leave_one_out_change": 0.35,
+      "rounding_ratio": 0.25
+    },
+    "gap_fraction_medium_cap": 0.25,
+    "interpretation": "Local evidence rubric for partial-delta extrapolation; complete 0%->100% full-burn exhaustions directly observe total cycle capacity without extrapolation (CONVENTIONS section 3)."
+  },
+  "key_findings": [
+    "grok-4.7 (2026-12-04..08, 100pp full exhaustion): $1260.29/week -> 89.22 yi/month standard mix (raw 67.77 yi/month; 10x10pp bins wCV=0.0977, LOO=0.0262).",
+    "grok-4.6 (2026-12-18..21, 100pp full exhaustion, local+US merged): $1201.78/week -> 85.08 yi/month standard mix (raw 68.87 yi/month; 10x10pp bins wCV=0.1400, LOO=0.0428).",
+    "Both full-burn cycles agree within 4.6% ($1,260 vs $1,202/week) and are ~55%-65% higher than adopted.csv's current medium derived values (57.2 yi for grok-4.7 and 51.6 yi for grok-4.6, derived from $30 SuperGrok x 250/25). Account SG01 transitioned off legacy Heavy to the new $30 SuperGrok Premium tier after 2026-12-21."
+  ],
+  "measurements": [
+    {
+      "id": "supergrok-heavy-legacy-sg01-grok47-full-2026-12-08",
+      "account_ref": "SG01",
+      "provider": "Grok (SuperGrok Heavy Legacy $300/month, pre-2026-12-21 restructuring)",
+      "gateways_merged": [
+        "local-magpie"
+      ],
+      "plan": "supergrok_heavy (legacy $300/month before 2026-12-21 restructuring)",
+      "model": "grok-4.7",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "legacy_plan_flag": true,
+      "scope": "single_account_full_weekly_exhaustion_legacy_tier",
+      "cycle_start_utc": "2026-12-04T14:14:17Z",
+      "first_reading_utc": "2026-12-04T14:15:32Z",
+      "end_reading_utc": "2026-12-08T07:40:50Z",
+      "delta_pp": 100.0,
+      "calls": 18322,
+      "calls_by_telemetry_model": {
+        "grok-4.7": 18322
+      },
+      "gap_fraction_unlogged_quota_drops": 0.0,
+      "post_zero_successful_calls": 0,
+      "reference_rates_usd_per_MTok": {
+        "input": 2.0,
+        "cache_read": 0.5,
+        "output": 6.0,
+        "standard_mix_blend": 0.565
+      },
+      "observed_token_counts": {
+        "input": 141834809,
+        "cache_read": 1515876480,
+        "cache_write": 0,
+        "output": 36447641,
+        "reasoning_subset_of_output": 32889979,
+        "total_in_cache_out": 1694158930,
+        "cache_hit_rate": 0.914439
+      },
+      "weekly_official_api_equivalent_usd": 1260.29,
+      "monthly_official_api_equivalent_usd_4wk": 5041.17,
+      "standard_load_monthly_yi": 89.22,
+      "raw_monthly_yi_4wk": 67.77,
+      "real_usd_per_mtok_at_300": 0.033623,
+      "confidence_assessment": {
+        "grade": "high",
+        "bins_10pp_stability": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 1260.294,
+          "effective_segments": 10.0,
+          "weighted_cv": 0.0977,
+          "leave_one_out_max_relative_change": 0.0262,
+          "rounding_delta_relative_error": 0.1
+        },
+        "note": "Complete 0%->100% exhaustion with 0 unlogged step drops; 10x10pp bins wCV=0.0977, LOO=0.0262. Zero US VPS traffic during this window."
+      },
+      "bins_10pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-04T14:14:17Z",
+          "end_utc": "2026-12-05T04:02:55Z",
+          "remaining_pct": [
+            100.0,
+            90.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 2282,
+          "worth_usd": 133.0,
+          "usd_per_pp": 13.3
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-05T04:02:55Z",
+          "end_utc": "2026-12-05T15:36:42Z",
+          "remaining_pct": [
+            90.0,
+            80.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1779,
+          "worth_usd": 130.49,
+          "usd_per_pp": 13.05
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-05T15:36:42Z",
+          "end_utc": "2026-12-06T08:35:06Z",
+          "remaining_pct": [
+            80.0,
+            70.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1515,
+          "worth_usd": 111.15,
+          "usd_per_pp": 11.12
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-06T08:35:06Z",
+          "end_utc": "2026-12-06T12:54:46Z",
+          "remaining_pct": [
+            70.0,
+            60.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1640,
+          "worth_usd": 127.58,
+          "usd_per_pp": 12.76
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-06T12:54:46Z",
+          "end_utc": "2026-12-06T15:35:14Z",
+          "remaining_pct": [
+            60.0,
+            50.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1872,
+          "worth_usd": 134.17,
+          "usd_per_pp": 13.42
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-06T15:35:14Z",
+          "end_utc": "2026-12-06T20:12:58Z",
+          "remaining_pct": [
+            50.0,
+            40.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1968,
+          "worth_usd": 138.67,
+          "usd_per_pp": 13.87
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-06T20:12:58Z",
+          "end_utc": "2026-12-07T02:16:50Z",
+          "remaining_pct": [
+            40.0,
+            30.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1799,
+          "worth_usd": 127.67,
+          "usd_per_pp": 12.77
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-07T02:16:50Z",
+          "end_utc": "2026-12-07T03:20:04Z",
+          "remaining_pct": [
+            30.0,
+            20.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 2038,
+          "worth_usd": 136.65,
+          "usd_per_pp": 13.67
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-07T03:20:04Z",
+          "end_utc": "2026-12-07T07:17:58Z",
+          "remaining_pct": [
+            20.0,
+            10.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1689,
+          "worth_usd": 124.58,
+          "usd_per_pp": 12.46
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-07T07:17:58Z",
+          "end_utc": "2026-12-08T07:40:50Z",
+          "remaining_pct": [
+            10.0,
+            0.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1740,
+          "worth_usd": 96.34,
+          "usd_per_pp": 9.63
+        }
+      ]
+    },
+    {
+      "id": "supergrok-heavy-legacy-sg01-grok46-full-2026-12-21",
+      "account_ref": "SG01",
+      "provider": "Grok (SuperGrok Heavy Legacy $300/month, pre-2026-12-21 restructuring)",
+      "gateways_merged": [
+        "local-magpie",
+        "us-vps-magpie"
+      ],
+      "plan": "supergrok_heavy (legacy $300/month before 2026-12-21 restructuring)",
+      "model": "grok-4.6",
+      "quota_window": "7 days (4 weeks/month)",
+      "adopted": false,
+      "normalized": false,
+      "pr_eligible_capacity": true,
+      "evidence_grade": "high",
+      "legacy_plan_flag": true,
+      "scope": "single_account_full_weekly_exhaustion_legacy_tier",
+      "cycle_start_utc": "2026-12-18T14:14:17Z",
+      "first_reading_utc": "2026-12-18T15:32:23Z",
+      "end_reading_utc": "2026-12-21T16:04:33Z",
+      "delta_pp": 100.0,
+      "calls": 16962,
+      "calls_by_telemetry_model": {
+        "grok-4.6": 16714,
+        "grok-4.7": 248
+      },
+      "gap_fraction_unlogged_quota_drops": 0.0,
+      "post_zero_successful_calls": 0,
+      "reference_rates_usd_per_MTok": {
+        "input": 2.0,
+        "cache_read": 0.5,
+        "output": 6.0,
+        "standard_mix_blend": 0.565
+      },
+      "observed_token_counts": {
+        "input": 129013840,
+        "cache_read": 1566007680,
+        "cache_write": 0,
+        "output": 26791017,
+        "reasoning_subset_of_output": 23829728,
+        "total_in_cache_out": 1721812537,
+        "cache_hit_rate": 0.923887
+      },
+      "weekly_official_api_equivalent_usd": 1201.78,
+      "monthly_official_api_equivalent_usd_4wk": 4807.11,
+      "standard_load_monthly_yi": 85.08,
+      "raw_monthly_yi_4wk": 68.87,
+      "real_usd_per_mtok_at_300": 0.03526,
+      "confidence_assessment": {
+        "grade": "high",
+        "bins_10pp_stability": {
+          "segments": 10,
+          "total_delta_pp": 100.0,
+          "pooled_per_100pp": 1201.778,
+          "effective_segments": 10.0,
+          "weighted_cv": 0.14,
+          "leave_one_out_max_relative_change": 0.0428,
+          "rounding_delta_relative_error": 0.1
+        },
+        "note": "Complete 0%->100% exhaustion merging local (15,666 calls) + US VPS (1,296 calls; 99.24% grok-4.6-build, 0.76% grok-4.7-build) with 0 unlogged step drops; 10x10pp bins wCV=0.1400, LOO=0.0428. Bin 1 (100%->90%) measured $7.39/pp vs bins 2-10 mean $12.53/pp (which matches grok-4.7's $12.60/pp to 0.6%)."
+      },
+      "bins_10pp": [
+        {
+          "bin": 1,
+          "start_utc": "2026-12-18T14:14:17Z",
+          "end_utc": "2026-12-21T03:40:37Z",
+          "remaining_pct": [
+            100.0,
+            90.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1188,
+          "worth_usd": 73.92,
+          "usd_per_pp": 7.39
+        },
+        {
+          "bin": 2,
+          "start_utc": "2026-12-21T03:40:37Z",
+          "end_utc": "2026-12-21T04:47:17Z",
+          "remaining_pct": [
+            90.0,
+            80.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1668,
+          "worth_usd": 124.11,
+          "usd_per_pp": 12.41
+        },
+        {
+          "bin": 3,
+          "start_utc": "2026-12-21T04:47:17Z",
+          "end_utc": "2026-12-21T06:26:25Z",
+          "remaining_pct": [
+            80.0,
+            70.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 2034,
+          "worth_usd": 137.11,
+          "usd_per_pp": 13.71
+        },
+        {
+          "bin": 4,
+          "start_utc": "2026-12-21T06:26:25Z",
+          "end_utc": "2026-12-21T07:51:14Z",
+          "remaining_pct": [
+            70.0,
+            60.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1645,
+          "worth_usd": 120.55,
+          "usd_per_pp": 12.06
+        },
+        {
+          "bin": 5,
+          "start_utc": "2026-12-21T07:51:14Z",
+          "end_utc": "2026-12-21T09:01:20Z",
+          "remaining_pct": [
+            60.0,
+            50.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1917,
+          "worth_usd": 130.44,
+          "usd_per_pp": 13.04
+        },
+        {
+          "bin": 6,
+          "start_utc": "2026-12-21T09:01:20Z",
+          "end_utc": "2026-12-21T10:07:10Z",
+          "remaining_pct": [
+            50.0,
+            40.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1790,
+          "worth_usd": 127.44,
+          "usd_per_pp": 12.74
+        },
+        {
+          "bin": 7,
+          "start_utc": "2026-12-21T10:07:10Z",
+          "end_utc": "2026-12-21T11:09:57Z",
+          "remaining_pct": [
+            40.0,
+            30.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1387,
+          "worth_usd": 111.16,
+          "usd_per_pp": 11.12
+        },
+        {
+          "bin": 8,
+          "start_utc": "2026-12-21T11:09:57Z",
+          "end_utc": "2026-12-21T12:08:59Z",
+          "remaining_pct": [
+            30.0,
+            20.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1913,
+          "worth_usd": 125.19,
+          "usd_per_pp": 12.52
+        },
+        {
+          "bin": 9,
+          "start_utc": "2026-12-21T12:08:59Z",
+          "end_utc": "2026-12-21T13:37:51Z",
+          "remaining_pct": [
+            20.0,
+            10.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1836,
+          "worth_usd": 131.35,
+          "usd_per_pp": 13.14
+        },
+        {
+          "bin": 10,
+          "start_utc": "2026-12-21T13:37:51Z",
+          "end_utc": "2026-12-21T16:04:33Z",
+          "remaining_pct": [
+            10.0,
+            0.0
+          ],
+          "delta_pp": 10.0,
+          "calls": 1584,
+          "worth_usd": 120.51,
+          "usd_per_pp": 12.05
+        }
+      ]
+    }
+  ],
+  "verification_summary": {
+    "independent_recalculation": "SG01 grok-4.7 100pp: $1260.29/wk -> 89.22 yi/mo. SG01 grok-4.6 100pp: $1201.78/wk -> 85.08 yi/mo. Step-level unlogged drops = 0.0pp on both cycles.",
+    "pii_scan": "Zero emails, account identifiers, IP addresses, API keys, tokens, hostnames, or local paths."
+  }
+}

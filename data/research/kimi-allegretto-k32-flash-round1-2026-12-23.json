@@ -1,0 +1,619 @@
+{
+  "collectedAt": "2026-12-23",
+  "collectionMethod": "Contributor's own paid legacy Kimi membership (Allegretto, CNY 199 tier), the same account and method as kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json. Controlled probes against the Kimi Code API (https://api.kimi.com/coding/v1, streaming chat completions), polling GET /coding/v1/usages after every request until two consecutive readings agree, then logging used_ratio (4 decimals). Three request types: (1) uncached input: a fresh random prefix plus a short question, 32 output tokens; (2) cache hits: the same prefix re-sent, 16 output tokens; (3) long output: a short prompt, 2048 output tokens. Token counts come from the API usage fields. Fit: a linear program (HiGHS) with one constraint per checkpoint, |u0 + sum(cumulative tokens x coefficient) - reading| <= 0.5e-4, one free starting value u0 per log, no prior on the input / cache / output ratios. Research-only: no adopted row is generated and no adopted value is changed.",
+  "sources": [
+    "Contributor probe logs, JSON Lines, one record per request, 2026-12-22 and 2026-12-23 (Beijing time). Raw logs are private; all 26 k3.2-flash steps are reproduced under observed.steps.",
+    "Linux Do thread by the contributor: https://linux.do/t/topic/3405450",
+    "Previous round, same account and method: kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json."
+  ],
+  "scope": "Per-token quota coefficients of k3.2-flash on a legacy v1 Allegretto account, the current 5-hour / month window ratio, and the monthly allowance they imply at the project standard workload. Prompts are at most ~98K tokens; longer contexts were not tested.",
+  "adoptionStatus": "research-only; not adopted. adopted.csv has no kimi_allegretto_cn x kimi-k3.2-flash row. A suggested row is under proposedForMaintainer.",
+  "target": {
+    "plan": "Legacy Kimi membership, CNY 199 per month (Allegretto, v1)",
+    "subscription": "paid, not gifted (contributor statement)",
+    "planIdCandidate": "kimi_allegretto_cn",
+    "apiModel": "k3.2-flash",
+    "label": "K3.2 Flash",
+    "servedModelCandidate": "kimi-k3.2-flash",
+    "servedModelBasis": "ID spelling follows opencode-go-kimi-k32-flash-round1-2026-12-23.json"
+  },
+  "windowChange": {
+    "summary": "The 5-hour window of this legacy account now holds 8% of the monthly quota (month = 12.5 x 5-hour). It was 4% (month = 25 x 5-hour) in the previous round. Do not apply the previous 25x multiplier to the coefficients in this file.",
+    "2026-12-22": "5-hour and 7-day windows both doubled relative to the month. k3.1-pro cost [0.4980, 0.5022]x its previous 5-hour share for the same tokens, while the per-request monthly percentages in the web console did not halve: a ~41K-token k3.1-pro input shows 0.05% of the month on both 2026-12-21 and 2026-12-22. So this is a larger window, not a discount or a larger monthly quota.",
+    "2026-12-23": "The 7-day limit is gone from /coding/v1/usages on this legacy account; the API returns 5-hour and monthly readings. Over one 40-request batch (four models) 5-hour usage rose 6.07 points and monthly usage 0.49 points: 8.07%, rounding envelope [7.90%, 8.24%], which contains 8%.",
+    "flashOnly": "k3.2-flash alone consumed 0.04 monthly points on 2026-12-23, so its own 5-hour / month ratio is only bounded to [10.00, 14.86]. The web console shows 0.03% of the month for the 98,328-token input on 2026-12-22; 8% predicts 0.03%, 4% predicts 0.02%.",
+    "effectOnPreviousRows": "None on monthly allowance. In the new window k3.1-pro is 0.1405 / 0.0007035 / 1.1235 and K2.8 Preview 0.1000 / 0.000500 / 1.000 (input / cache read / output), half the previous 5-hour coefficients. With 12.5x they give the same 12.74 and 15.65 yi per month as the adopted rows."
+  },
+  "observed": {
+    "unit": "fraction of one 5-hour window consumed per 1M tokens (window as of 2026-12-22 and later)",
+    "tokenSemantics": {
+      "uncachedInput": "prompt_tokens - cached_tokens",
+      "cacheRead": "cached_tokens",
+      "output": "completion_tokens, reasoning tokens included",
+      "cacheWrite": "not reported separately by the API; any cache-write cost is folded into the fitted input coefficient"
+    },
+    "stated": {
+      "input": 0.04,
+      "cacheRead": 0.0008,
+      "output": 0.16
+    },
+    "statedBasis": "Round values inside every fitted interval below. They reproduce all 26 five-hour readings within rounding.",
+    "pooledFit": {
+      "logs": "2 logs, 2026-12-22 and 2026-12-23",
+      "requests": 26,
+      "fiveHourConsumedPercent": 1.06,
+      "tokens": {
+        "uncachedInput": 181517,
+        "cacheRead": 1671168,
+        "output": 12640
+      },
+      "inputInterval": [
+        0.03948,
+        0.04012
+      ],
+      "cacheReadInterval": [
+        0.000777,
+        0.000838
+      ],
+      "outputInterval": [
+        0.1508,
+        0.1654
+      ],
+      "scaleVsStated": [
+        0.9926,
+        1.0002
+      ]
+    },
+    "perDateFit": {
+      "2026-12-22": {
+        "requests": 16,
+        "fiveHourConsumedPercent": 0.59,
+        "inputInterval": [
+          0.03917,
+          0.04012
+        ],
+        "cacheReadInterval": [
+          0.000777,
+          0.000838
+        ],
+        "outputInterval": [
+          0.1508,
+          0.1666
+        ],
+        "scaleVsStated": [
+          0.9909,
+          1.0002
+        ]
+      },
+      "2026-12-23": {
+        "requests": 10,
+        "fiveHourConsumedPercent": 0.47,
+        "inputInterval": [
+          0.03923,
+          0.04102
+        ],
+        "cacheReadInterval": [
+          0.00077,
+          0.000938
+        ],
+        "outputInterval": [
+          0.1437,
+          0.1655
+        ],
+        "scaleVsStated": [
+          0.9926,
+          1.0221
+        ]
+      }
+    },
+    "structure": "Output is 4x input and cache read is input / 50. These are the same ratios as the published API list price (CNY 2 / 0.04 / 8, USD 0.30 / 0.006 / 1.20). The other Kimi models measured on this plan charge cache read at about input / 200.",
+    "steps": {
+      "note": "Readings are used_ratio fractions (0.0039 = 0.39% of the window).",
+      "2026-12-22": [
+        {
+          "step": "uncached input",
+          "timeBeijing": "2026-12-22 10:22:33",
+          "uncachedInput": 98328,
+          "cacheRead": 0,
+          "output": 32,
+          "reasoningTokensWithinOutput": 29,
+          "fiveHour": [
+            0.0,
+            0.0039
+          ],
+          "sevenDay": [
+            0.0,
+            0.0008
+          ],
+          "delta5hObserved": 0.0039,
+          "delta5hPredictedFromCoefficients": 0.003938
+        },
+        {
+          "step": "cache hit 1",
+          "timeBeijing": "2026-12-22 10:22:37",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0039,
+            0.004
+          ],
+          "sevenDay": [
+            0.0008,
+            0.0008
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 2",
+          "timeBeijing": "2026-12-22 10:22:44",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.004,
+            0.0041
+          ],
+          "sevenDay": [
+            0.0008,
+            0.0008
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 3",
+          "timeBeijing": "2026-12-22 10:22:48",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0041,
+            0.0042
+          ],
+          "sevenDay": [
+            0.0008,
+            0.0008
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 4",
+          "timeBeijing": "2026-12-22 10:22:52",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0042,
+            0.0043
+          ],
+          "sevenDay": [
+            0.0008,
+            0.0009
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 5",
+          "timeBeijing": "2026-12-22 10:22:57",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0043,
+            0.0043
+          ],
+          "sevenDay": [
+            0.0009,
+            0.0009
+          ],
+          "delta5hObserved": 0.0,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 6",
+          "timeBeijing": "2026-12-22 10:23:01",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0043,
+            0.0044
+          ],
+          "sevenDay": [
+            0.0009,
+            0.0009
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 7",
+          "timeBeijing": "2026-12-22 10:23:06",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0044,
+            0.0045
+          ],
+          "sevenDay": [
+            0.0009,
+            0.0009
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 8",
+          "timeBeijing": "2026-12-22 10:23:11",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0045,
+            0.0046
+          ],
+          "sevenDay": [
+            0.0009,
+            0.0009
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 9",
+          "timeBeijing": "2026-12-22 10:23:15",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0046,
+            0.0047
+          ],
+          "sevenDay": [
+            0.0009,
+            0.0009
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 10",
+          "timeBeijing": "2026-12-22 10:23:20",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0047,
+            0.0048
+          ],
+          "sevenDay": [
+            0.0009,
+            0.001
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 11",
+          "timeBeijing": "2026-12-22 10:23:24",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0048,
+            0.0048
+          ],
+          "sevenDay": [
+            0.001,
+            0.001
+          ],
+          "delta5hObserved": 0.0,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "cache hit 12",
+          "timeBeijing": "2026-12-22 10:23:28",
+          "uncachedInput": 24,
+          "cacheRead": 98304,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0048,
+            0.0049
+          ],
+          "sevenDay": [
+            0.001,
+            0.001
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 8.2e-05
+        },
+        {
+          "step": "long output 1",
+          "timeBeijing": "2026-12-22 10:23:42",
+          "uncachedInput": 136,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 2045,
+          "fiveHour": [
+            0.0049,
+            0.0053
+          ],
+          "sevenDay": [
+            0.001,
+            0.0011
+          ],
+          "delta5hObserved": 0.0004,
+          "delta5hPredictedFromCoefficients": 0.000333
+        },
+        {
+          "step": "long output 2",
+          "timeBeijing": "2026-12-22 10:23:55",
+          "uncachedInput": 140,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 744,
+          "fiveHour": [
+            0.0053,
+            0.0056
+          ],
+          "sevenDay": [
+            0.0011,
+            0.0011
+          ],
+          "delta5hObserved": 0.0003,
+          "delta5hPredictedFromCoefficients": 0.000333
+        },
+        {
+          "step": "long output 3",
+          "timeBeijing": "2026-12-22 10:24:08",
+          "uncachedInput": 137,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 1413,
+          "fiveHour": [
+            0.0056,
+            0.0059
+          ],
+          "sevenDay": [
+            0.0011,
+            0.0012
+          ],
+          "delta5hObserved": 0.0003,
+          "delta5hPredictedFromCoefficients": 0.000333
+        }
+      ],
+      "2026-12-23": [
+        {
+          "step": "uncached input",
+          "timeBeijing": "2026-12-23 18:51:14",
+          "uncachedInput": 81942,
+          "cacheRead": 0,
+          "output": 32,
+          "reasoningTokensWithinOutput": 23,
+          "fiveHour": [
+            0.0413,
+            0.0446
+          ],
+          "month": [
+            0.1111,
+            0.1114
+          ],
+          "delta5hObserved": 0.0033,
+          "delta5hPredictedFromCoefficients": 0.003283
+        },
+        {
+          "step": "cache hit 1",
+          "timeBeijing": "2026-12-23 18:51:19",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0446,
+            0.0447
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "cache hit 2",
+          "timeBeijing": "2026-12-23 18:51:23",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0447,
+            0.0447
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "cache hit 3",
+          "timeBeijing": "2026-12-23 18:51:28",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0447,
+            0.0448
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "cache hit 4",
+          "timeBeijing": "2026-12-23 18:51:32",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0448,
+            0.0449
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "cache hit 5",
+          "timeBeijing": "2026-12-23 18:51:37",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.0449,
+            0.045
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0001,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "cache hit 6",
+          "timeBeijing": "2026-12-23 18:51:41",
+          "uncachedInput": 22,
+          "cacheRead": 81920,
+          "output": 16,
+          "reasoningTokensWithinOutput": 13,
+          "fiveHour": [
+            0.045,
+            0.045
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0,
+          "delta5hPredictedFromCoefficients": 6.9e-05
+        },
+        {
+          "step": "long output 1",
+          "timeBeijing": "2026-12-23 18:52:03",
+          "uncachedInput": 139,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 2045,
+          "fiveHour": [
+            0.045,
+            0.0454
+          ],
+          "month": [
+            0.1114,
+            0.1114
+          ],
+          "delta5hObserved": 0.0004,
+          "delta5hPredictedFromCoefficients": 0.000333
+        },
+        {
+          "step": "long output 2",
+          "timeBeijing": "2026-12-23 18:52:24",
+          "uncachedInput": 138,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 2045,
+          "fiveHour": [
+            0.0454,
+            0.0457
+          ],
+          "month": [
+            0.1114,
+            0.1115
+          ],
+          "delta5hObserved": 0.0003,
+          "delta5hPredictedFromCoefficients": 0.000333
+        },
+        {
+          "step": "long output 3",
+          "timeBeijing": "2026-12-23 18:52:45",
+          "uncachedInput": 137,
+          "cacheRead": 0,
+          "output": 2048,
+          "reasoningTokensWithinOutput": 2045,
+          "fiveHour": [
+            0.0457,
+            0.046
+          ],
+          "month": [
+            0.1115,
+            0.1115
+          ],
+          "delta5hObserved": 0.0003,
+          "delta5hPredictedFromCoefficients": 0.000333
+        }
+      ]
+    }
+  },
+  "calculation": {
+    "formula": "monthly tokens = 12.5 / (0.025 x input + 0.97 x cacheRead + 0.005 x output) x 1M, using the standardTokenMix in conventions.json",
+    "blendedCoefficientPerMTok": 0.002576,
+    "fiveHourTokens": 388200000,
+    "monthlyTokens": 4852000000,
+    "monthlyYi": 48.52,
+    "monthlyYiRangeFromPooledFit": [
+      47.8,
+      49.04
+    ],
+    "rangeBasis": "Minimum and maximum of the blended coefficient over the whole pooled feasible region, with the window ratio fixed at 12.5. The ratio itself is bounded to [12.14, 12.66] by the 2026-12-23 batch.",
+    "usdPerMTokAt39": 0.008038,
+    "listPriceWorth": "At USD 0.30 / 0.006 / 1.20 the month is worth about USD 93.75 for any token mix, because the in-plan ratios equal the list-price ratios."
+  },
+  "proposedForMaintainer": [
+    {
+      "plan_id": "kimi_allegretto_cn",
+      "served_model": "kimi-k3.2-flash",
+      "monthly_tokens": 4852000000,
+      "monthly_yi": 48.52,
+      "real_usd_per_mtok": 0.008038,
+      "workload": "standard",
+      "data_date": "2026-12-23",
+      "data_date_kind": "sample",
+      "confidenceSuggestion": "high (controlled probes on 2 dates, 26 requests, every 5-hour reading reproduced within rounding); maintainer to grade"
+    }
+  ],
+  "limitations": [
+    "Measured on launch day (2026-12-22) and the day after; these are the rates in effect on those dates.",
+    "Only the legacy Allegretto tier was measured. Whether other legacy tiers or the v2 plans have the same window ratio or Flash coefficients is unknown."
+  ],
+  "basis": "contributor_controlled_probe + api_usage_readings",
+  "redaction": "No API key, account identifier, prompt or response text. Probe prompts are random filler."
+}

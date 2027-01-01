@@ -35,13 +35,13 @@ python3 scripts/build_web_data.py
 
 ## Generated Assets
 
-- `data/adopted.csv`: 285 plan × model points (266 subscription + 19 metered API); 19-column schema incl. `unmetered`/`promo_until`/`plan_gen`/`workload`/`plan_name_en`.
+- `data/adopted.csv`: 514 plan × model points (479 subscription + 35 metered API; 496 synced from upstream plus 18 local-only GLM Coding Plan global USD rows); 22-column schema incl. `data_date`/`data_date_kind`/`data_date_from`, `unmetered`/`promo_until`, `plan_gen`, `workload`, `plan_name_en`.
 - `data/deepswe.json`: Verbatim DeepSWE v1.1 leaderboard artifact (70 configurations, 28 models).
 - `data/deepswe-configs.json`: Normalized per-config records — median output tokens/task, Pass@1, mean cost, mean steps — with repo-convention model ids and effort labels.
-- `data/model-token-consumption.json`: Canonical model mapping with reasoning tiers and unbenchmarked placeholders (baseline = Medium tier, or nearest available).
-- `derived/task-ranking.json` & `derived/task-ranking.csv`: Full task-adjusted rankings and metrics (138 plan × model points).
-- `derived/task-ranking-all-efforts.json` & `derived/task-ranking-all-efforts.csv`: All 291 plan × reasoning-effort combinations.
-- `derived/unbenchmarked-models.json` & `derived/unbenchmarked-models.csv`: Catalog of models awaiting DeepSWE evaluation (incl. the `unmetered` Devin Pro × SWE-2 promo row, expires 2026-10-31).
+- `data/model-token-consumption.json`: Canonical model mapping with reasoning tiers and unbenchmarked placeholders (106 models: 23 available on DeepSWE, 83 pending; baseline = Medium tier, or nearest available).
+- `derived/task-ranking.json` & `derived/task-ranking.csv`: Full task-adjusted rankings and metrics (172 plan × model points).
+- `derived/task-ranking-all-efforts.json` & `derived/task-ranking-all-efforts.csv`: All 356 plan × reasoning-effort combinations.
+- `derived/unbenchmarked-models.json` & `derived/unbenchmarked-models.csv`: 342 unbenchmarked rows (models awaiting DeepSWE evaluation, incl. the standing `unmetered` Devin Pro × SWE-2 row with no expiry; a stale docs page still lists 2026-11-30).
 
 ## Deploying the web page
 

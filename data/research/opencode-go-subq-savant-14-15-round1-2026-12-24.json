@@ -1,0 +1,357 @@
+{
+  "collectedAt": "2026-12-24",
+  "collectionMethod": "Manual capture around 10:35 Beijing time / 02:35Z on 2026-12-24 (response date Thu, 24 Dec 2026 02:34:59 GMT) of the official OpenCode Go documentation (https://opencode.ai/docs/console/go), the documentation markdown export (https://opencode.ai/docs/console/go.md), the Go landing page (https://opencode.ai/console/go), the OpenCode console changelog RSS feed (https://opencode.ai/console/changelog/rss.xml) and the model catalog endpoint (https://opencode.ai/inference/go/v1/models). https://opencode.ai/docs/go redirects to /docs/console/go/ and https://opencode.ai/go redirects to /console/go. https://opencode.ai/v1/docs/v2/docs/console/go still returns 404. All surfaces were compared against the 2026-12-23 captures of the same URLs. Every price, limit, estimate and sentence is transcribed as published. Research-only — no adopted row generated, no adopted value changed, no script changed, no chart or site change.",
+  "sources": [
+    "https://opencode.ai/console/go",
+    "https://opencode.ai/docs/console/go",
+    "https://opencode.ai/docs/console/go.md",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/console/changelog/rss.xml"
+  ],
+  "scope": "OpenCode Go official catalog only. On 2026-12-24 the models API catalog grows from 41 to 42 entries with two new paid chat models and one removal: id 'subq-savant-1.4' (name 'SubQ Savant 1.4', canonical_id subquadratic/subq-savant-1.4, family subq-savant, status beta, open_weights false, release_date / last_updated 2026-12-22, limit context 4194304 / output 4194304, cost input $0.10 / output $0.50 / cache read $0.01 per 1M tokens, go.monthly_usage go 30 / go-plus 120 / go-teams 35, go.training false, go.zdr false, go.limited_regions true, go.featured false) and id 'subq-savant-1.5' (name 'SubQ Savant 1.5', canonical_id subquadratic/subq-savant-1.5, family subq-savant, status beta, open_weights false, release_date / last_updated 2026-12-22, limit context 4194304 / output 4194304, cost input $0.10 / output $0.50 / cache read $0.01 per 1M tokens, go.monthly_usage go 30 / go-plus 120 / go-teams 35, go.training false, go.zdr false, go.limited_regions true, go.featured true). Both models appear on the /console/go landing page (rows 'SubQ Savant 1.4 Limited regions' and 'SubQ Savant 1.5 New Limited regions', 5-hour estimates 7,020 / 28,100, monthly limits $30 / $120) and in the official documentation data-retention table ('SubQ Savant 1.5 | 30 days' and 'SubQ Savant 1.4 | 30 days'). The limited-time free model 'subq-savant-1.4-free' is removed on the same day from the models API, the /console/go landing page and the documentation, so the landing counter moves 33 → 34 and the models API catalog count moves 41 → 42, while no price or go.monthly_usage changes on any of the 40 retained models. Research-only — not adopted.",
+  "previousCapture": {
+    "capturedAt": "2026-12-23",
+    "file": "opencode-go-kimi-k32-flash-round1-2026-12-23.json",
+    "note": "The most recent OpenCode Go research file in data/research/ is opencode-go-kimi-k32-flash-round1-2026-12-23.json. The comparison baseline used for today's capture is the 2026-12-23 official capture of the same URLs: on that capture the models API had 41 entries with neither subq-savant-1.4 nor subq-savant-1.5 but with subq-savant-1.4-free present, the landing page had 33 data-model rows with the counters 'Go · Go Plus · 33 models' and 'View all 33 models' and with the SubQ Savant 1.4 Free row still published, the footer legend read 'Limited regions · Limited time', and the documentation retention table listed 'SubQ Savant 1.4 Free | Not ZDR'.",
+    "baselineValues": {
+      "subqSavant14InModelsApi": false,
+      "subqSavant15InModelsApi": false,
+      "subqSavant14FreeInModelsApi": true,
+      "modelsApiCatalogCount": 41,
+      "landingPageModelRowCount": 33,
+      "landingPageCounters": [
+        "Go · Go Plus · 33 models",
+        "View all 33 models"
+      ]
+    }
+  },
+  "adoptionStatus": "research-only; not adopted; data/adopted.csv has 29 opencode_go rows and none of them carries the served_model value subq-savant-1.4, subq-savant-1.5 or subq-savant-1.4-free — grep -E 'opencode_go.*subq-savant-1\\.4' returns 0 matches, grep -E 'opencode_go.*subq-savant-1\\.5' returns 0 matches and grep -E 'opencode_go.*subq-savant-1\\.4-free' returns 0 matches. The only 'savant' occurrences in data/adopted.csv are the evidence filenames of two command_code_goat rows (goat-inkling-m4-savant-round1-2026-12-04.json), not OpenCode Go rows. Whether and how to adopt SubQ Savant 1.4 and SubQ Savant 1.5 is left to maintainer review. This file changes no adopted row.",
+  "observed": {
+    "newPaidModels": [
+      {
+        "change": "The official models API publishes one new paid chat model on 2026-12-24: 'subq-savant-1.4'. The same model appears on the /console/go landing page and in the official documentation data-retention table.",
+        "id": "subq-savant-1.4",
+        "name": "SubQ Savant 1.4",
+        "canonicalId": "subquadratic/subq-savant-1.4",
+        "ownedBy": "opencode",
+        "type": "chat",
+        "family": "subq-savant",
+        "status": "beta",
+        "openWeights": false,
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "releaseDate": "2026-12-22",
+        "lastUpdated": "2026-12-22",
+        "created": 1798079699,
+        "createdNote": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field.",
+        "modalities": {
+          "input": [
+            "text",
+            "image/png",
+            "image/jpeg",
+            "image/webp",
+            "application/pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "capabilities": {
+          "tools": {
+            "supported": true
+          },
+          "reasoning": {
+            "supported": true,
+            "default": {
+              "type": "effort",
+              "value": "high"
+            },
+            "effort": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "cache": {
+            "implicit": true
+          },
+          "structured_output": true,
+          "temperature": false,
+          "top_p": true,
+          "top_k": false,
+          "system_updates": false,
+          "effort_updates": false
+        },
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "recommendedApi": "responses",
+        "fourPartPrice": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 0.1,
+          "outputPerMTokUsd": 0.5,
+          "cachedReadPerMTokUsd": 0.01,
+          "note": "Transcribed from the 2026-12-24 models API cost block; the published capabilities.cache.implicit is true, no cache write price and no multipliers entry are published."
+        },
+        "monthlyUsage": {
+          "go": 30,
+          "go-plus": 120,
+          "go-teams": 35
+        },
+        "goFlags": {
+          "training": false,
+          "zdr": false,
+          "limitedRegions": true,
+          "featured": false
+        },
+        "landingPage": {
+          "rowLabel": "SubQ Savant 1.4 Limited regions",
+          "rowAsPublished": "SubQ Savant 1.4 Limited regions | 7,020 28,100 | Go: 7,020; Go Plus: 28,100 | $30 $120 | Go: $30; Go Plus: $120",
+          "landingEstimatedRequests5h": {
+            "go": 7020,
+            "goPlus": 28100
+          },
+          "landingMonthlyLimit": {
+            "go": 30,
+            "goPlus": 120
+          },
+          "rowPosition": "Immediately after the GLM-5.3-Flash row and before the LongCat-2.5 row.",
+          "note": "The landing page publishes the Go and Go Plus columns only; the Go Teams figure is published on the models API. The row carries no 'New' badge."
+        },
+        "documentation": {
+          "retentionRow": "SubQ Savant 1.4 | 30 days",
+          "retentionRowMarkdown": "| SubQ Savant 1.4            | 30 days        |",
+          "retentionRowHtml": "<tr><td>SubQ Savant 1.4</td><td>30 days</td></tr>",
+          "files": [
+            "https://opencode.ai/docs/console/go.md",
+            "https://opencode.ai/docs/go.md"
+          ],
+          "rowPosition": "Immediately after the SubQ Savant 1.5 row and before the Beam Contributor row in the data-retention table.",
+          "note": "The retention row is the only documentation change for this model; the model has no separate documentation note or setup section, and the shared documentation footnote reads '- **SubQ Savant 1.5 / SubQ Savant 1.4:** No data training: your prompts and completions are not used to train models. Data is retained for 30 days; content flagged for safety review may be kept longer.'"
+        },
+        "listedOn": {
+          "modelsApi": true,
+          "landingPage": true,
+          "documentation": true
+        },
+        "listedOnNote": "The documentation listing is the data-retention table row plus the shared SubQ Savant footnote only.",
+        "sources": [
+          "https://opencode.ai/inference/go/v1/models — full entry for subq-savant-1.4",
+          "https://opencode.ai/console/go — SubQ Savant 1.4 row",
+          "https://opencode.ai/docs/console/go.md — SubQ Savant 1.4 retention row and footnote"
+        ]
+      },
+      {
+        "change": "The official models API publishes one new paid chat model on 2026-12-24: 'subq-savant-1.5'. The same model appears on the /console/go landing page and in the official documentation data-retention table.",
+        "id": "subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "canonicalId": "subquadratic/subq-savant-1.5",
+        "ownedBy": "opencode",
+        "type": "chat",
+        "family": "subq-savant",
+        "status": "beta",
+        "openWeights": false,
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "releaseDate": "2026-12-22",
+        "lastUpdated": "2026-12-22",
+        "created": 1798079699,
+        "createdNote": "Catalog-wide created timestamp shared by every entry in this capture; not a quota or price field.",
+        "modalities": {
+          "input": [
+            "text",
+            "image/png",
+            "image/jpeg",
+            "image/webp",
+            "application/pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "capabilities": {
+          "tools": {
+            "supported": true
+          },
+          "reasoning": {
+            "supported": true,
+            "default": {
+              "type": "effort",
+              "value": "high"
+            },
+            "effort": [
+              "low",
+              "high",
+              "max"
+            ]
+          },
+          "cache": {
+            "implicit": true
+          },
+          "structured_output": true,
+          "temperature": false,
+          "top_p": true,
+          "top_k": false,
+          "system_updates": false,
+          "effort_updates": false
+        },
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "recommendedApi": "responses",
+        "fourPartPrice": {
+          "unit": "USD / MTok",
+          "inputPerMTokUsd": 0.1,
+          "outputPerMTokUsd": 0.5,
+          "cachedReadPerMTokUsd": 0.01,
+          "note": "Transcribed from the 2026-12-24 models API cost block; the published capabilities.cache.implicit is true, no cache write price and no multipliers entry are published."
+        },
+        "monthlyUsage": {
+          "go": 30,
+          "go-plus": 120,
+          "go-teams": 35
+        },
+        "goFlags": {
+          "training": false,
+          "zdr": false,
+          "limitedRegions": true,
+          "featured": true
+        },
+        "landingPage": {
+          "rowLabel": "SubQ Savant 1.5 New Limited regions",
+          "rowAsPublished": "SubQ Savant 1.5 New Limited regions | 7,020 28,100 | Go: 7,020; Go Plus: 28,100 | $30 $120 | Go: $30; Go Plus: $120",
+          "landingEstimatedRequests5h": {
+            "go": 7020,
+            "goPlus": 28100
+          },
+          "landingMonthlyLimit": {
+            "go": 30,
+            "goPlus": 120
+          },
+          "rowPosition": "Immediately after the SubQ Savant 1.4 row and before the LongCat-2.5 row.",
+          "note": "The landing page publishes the Go and Go Plus columns only; the Go Teams figure is published on the models API. The row carries a 'New' badge."
+        },
+        "documentation": {
+          "retentionRow": "SubQ Savant 1.5 | 30 days",
+          "retentionRowMarkdown": "| SubQ Savant 1.5            | 30 days        |",
+          "retentionRowHtml": "<tr><td>SubQ Savant 1.5</td><td>30 days</td></tr>",
+          "files": [
+            "https://opencode.ai/docs/console/go.md",
+            "https://opencode.ai/docs/go.md"
+          ],
+          "rowPosition": "Between the Step 5 row and the SubQ Savant 1.4 row in the data-retention table.",
+          "note": "The retention row is the only documentation change for this model; the model has no separate documentation note or setup section, and the shared documentation footnote reads '- **SubQ Savant 1.5 / SubQ Savant 1.4:** No data training: your prompts and completions are not used to train models. Data is retained for 30 days; content flagged for safety review may be kept longer.'"
+        },
+        "listedOn": {
+          "modelsApi": true,
+          "landingPage": true,
+          "documentation": true
+        },
+        "listedOnNote": "The documentation listing is the data-retention table row plus the shared SubQ Savant footnote only.",
+        "sources": [
+          "https://opencode.ai/inference/go/v1/models — full entry for subq-savant-1.5",
+          "https://opencode.ai/console/go — SubQ Savant 1.5 row",
+          "https://opencode.ai/docs/console/go.md — SubQ Savant 1.5 retention row and footnote"
+        ]
+      }
+    ],
+    "removedFreeModelSubqSavant14Free": {
+      "change": "The limited-time free model 'subq-savant-1.4-free' is completely removed on 2026-12-24 from the official models API, from the /console/go landing page and from the official documentation.",
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "canonicalId": "subquadratic/subq-savant-1.4",
+      "ownedBy": "opencode",
+      "type": "chat",
+      "family": "subq-savant",
+      "status": "beta",
+      "openWeights": false,
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "releaseDate": "2026-12-06",
+      "lastUpdated": "2026-12-06",
+      "created": 1797993406,
+      "createdNote": "Catalog-wide created timestamp of the 2026-12-23 capture; not a quota or price field.",
+      "costOn20261223": {
+        "unit": "USD / MTok",
+        "inputPerMTokUsd": 0,
+        "outputPerMTokUsd": 0,
+        "cachedReadPerMTokUsd": 0,
+        "note": "Transcribed from the 2026-12-23 models API cost block; the free entry published price 0 for input, cache read and output."
+      },
+      "monthlyUsage": null,
+      "goFlags": {
+        "training": false,
+        "zdr": false,
+        "limitedRegions": true,
+        "featured": true
+      },
+      "landingPage": {
+        "rowLabel": "SubQ Savant 1.4 Free Limited regions Limited time",
+        "rowAsPublished": "SubQ Savant 1.4 Free Limited regions Limited time | ∞ ∞ | Go: ∞; Go Plus: ∞ | ∞ ∞ | Go: ∞; Go Plus: ∞",
+        "landingEstimatedRequests5h": {
+          "go": null,
+          "goPlus": null
+        },
+        "landingMonthlyLimit": {
+          "go": null,
+          "goPlus": null
+        },
+        "rowPosition": "Immediately after the Iceman Contributor row and before the footer legend on the 2026-12-23 landing page.",
+        "presentOn20261224LandingPage": false
+      },
+      "documentation": {
+        "retentionRow": "SubQ Savant 1.4 Free | Not ZDR",
+        "retentionRowMarkdown": "| SubQ Savant 1.4 Free       | Not ZDR        |",
+        "retentionRowHtml": "<tr><td>SubQ Savant 1.4 Free</td><td>Not ZDR</td></tr>",
+        "note": "The documentation carried the paragraph note '**SubQ Savant 1.4 Free:** Free for a limited time.' and the retention footnote '- **SubQ Savant 1.4 Free:** Free for a limited time. No data training: your prompts and completions are not used to train models, but requests are retained and may be reviewed by the provider to detect misuse.'",
+        "presentOn20261224Documentation": false
+      },
+      "removalNote": "The free limited-time period ended and the paid models 'subq-savant-1.4' and 'subq-savant-1.5' launched on the same day. The entry is absent from the 2026-12-24 models API, absent from the 2026-12-24 /console/go landing page (the footer legend also drops the 'Limited time' item, while the Beam Contributor and Iceman Contributor rows keep their 'Limited time' badges) and absent from the 2026-12-24 documentation, where the retention row and the free-for-a-limited-time note are replaced by the SubQ Savant 1.5 / SubQ Savant 1.4 rows and footnote.",
+      "adoptedNote": "data/adopted.csv has no opencode_go row for subq-savant-1.4-free, so no adopted row needs a delisting decision from this file; this file changes no adopted row.",
+      "sources": [
+        "https://opencode.ai/inference/go/v1/models — subq-savant-1.4-free entry present on 2026-12-23 and absent on 2026-12-24",
+        "https://opencode.ai/console/go — SubQ Savant 1.4 Free row present on 2026-12-23 and absent on 2026-12-24",
+        "https://opencode.ai/docs/console/go.md — 'SubQ Savant 1.4 Free | Not ZDR' row and free-for-a-limited-time note present on 2026-12-23 and absent on 2026-12-24"
+      ]
+    }
+  },
+  "otherObservations": [
+    {
+      "topic": "Landing page model count, build hash and footer legend",
+      "observation": "The Go landing page counters move from 'Go · Go Plus · 33 models' to 'Go · Go Plus · 34 models' and from 'View all 33 models' to 'View all 34 models'. The landing page carries 34 data-model rows on 2026-12-24 against 33 on 2026-12-23: two rows are added (SubQ Savant 1.4 and SubQ Savant 1.5) and one row is removed (SubQ Savant 1.4 Free). The front-end build hash moves data-build 8a2005cf1aa2 → 351d33965e2a. The footer legend changes from 'Limited regions · Limited time' to 'Limited regions'.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Models API catalog count and field changes",
+      "observation": "The models API catalog moves from 41 to 42 entries: subq-savant-1.4 and subq-savant-1.5 are added and subq-savant-1.4-free is removed, so the net change is +2 added and -1 removed. The catalog-wide created timestamp moves 1797993406 → 1798079699. After stripping that catalog-wide field, the only substantive field change on any retained model is glm-5.4 open_weights false → true, with its price and go.monthly_usage unchanged; the remaining changes are minor api and capabilities metadata updates (an api.capabilities.system_updates entry on the retained entries and a reasoning default effort value on claude-haiku-5.5). All 40 retained models keep an unchanged cost block and an unchanged go.monthly_usage.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Documentation Gateways link added",
+      "observation": "The documentation markdown export (docs/console/go.md) adds a '[Gateways](/console/gateways)' link alongside the existing Harnesses link: 'See [Harnesses](/console/harnesses) to set up Go in Claude Code, Codex, Hermes, OpenClaw, Pi, and Raycast, or [Gateways](/console/gateways) to route Go through LiteLLM, Bifrost, Portkey, or Kong AI Gateway.' Apart from that link and the SubQ Savant retention table rows and notes, the documentation is unchanged; the /docs/console/go/ HTML page served for docs/go.md carries the matching retention rows only.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "Changelog RSS unchanged",
+      "observation": "The OpenCode console changelog RSS feed (https://opencode.ai/console/changelog/rss.xml) is byte-identical to the 2026-12-23 capture (md5 54657d3b65a5178c50a1095fcd42c2a1 on both days); no changelog item was added, removed or edited.",
+      "note": "Recorded only; no adopted value changed."
+    },
+    {
+      "topic": "docs/v2/docs/console/go still 404",
+      "observation": "https://opencode.ai/docs/v2/docs/console/go still returns 404 — HTTP/2 302 to /v1/docs/v2/docs/console/go followed by HTTP/2 404 'Not found'. https://opencode.ai/docs/go redirects with HTTP/2 301 to /docs/console/go/.",
+      "note": "Recorded only; no adopted value changed."
+    }
+  ],
+  "notAdopted": {
+    "reason": "Research-only; no adopted.csv change. SubQ Savant 1.4 and SubQ Savant 1.5 are new paid OpenCode Go chat models published consistently by the official models API, the Go landing page and the official documentation retention table, and the limited-time free 'subq-savant-1.4-free' has been delisted from all three surfaces; whether and how to adopt SubQ Savant 1.4 and SubQ Savant 1.5 is left to maintainer review. The delisting of subq-savant-1.4-free affects no adopted row because data/adopted.csv carries no opencode_go row for that model.",
+    "scriptsChangeRequired": false,
+    "adoptedValueWouldChange": false
+  },
+  "computationNote": "This file computes no monthlyYi, no blended per-MTok price, no derived allowance and no adopted value; all numbers are transcribed as published in the official OpenCode Go models API, the Go landing page and the official documentation.",
+  "relatedFiles": [
+    "opencode-go-kimi-k32-flash-round1-2026-12-23.json",
+    "goat-sonnet56-savant15-ergo-cache-write-round1-2026-12-22.json"
+  ],
+  "confidence": "medium",
+  "confidenceNote": "Both new paid models are published consistently across the official models API, the /console/go landing page and the official documentation retention table, with the same price and the same go.monthly_usage on every surface. Medium because they are newly launched paid beta models whose adoption treatment is left to maintainer review.",
+  "basis": "official"
+}
